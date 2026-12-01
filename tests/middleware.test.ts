@@ -134,3 +134,17 @@ test("legacy WooCommerce book tags reach matching Vercel book pages with query p
   assert.equal(current.location, null);
   assert.ok(current.rewrite?.endsWith("/store/product/purpose-activation-toolkit"));
 });
+
+test("the Toolkit Meta loader is private and withheld for restricted or unknown visitor regions", () => {
+  for (const [country, expected] of [["DE", 204], ["IS", 204], ["CH", 204], ["GF", 204], ["", 204], ["XX", 204], ["US", 200], ["CA", 200]] as const) {
+    const host = "toolkit.truthjblue.com";
+    const headers: Record<string, string> = { host };
+    if (country) headers["x-vercel-ip-country"] = country;
+    const response = middleware(new NextRequest("https://" + host + "/tjb-meta.js", { headers }));
+    assert.equal(response.status, expected, country);
+    assert.equal(response.headers.get("cache-control"), "private, no-store");
+    assert.equal(response.headers.get("vercel-cdn-cache-control"), "no-store");
+  }
+  assert.equal(visit(STORE, "/tjb-meta.js").passes, true);
+  assert.equal(visit("toolkit.truthjblue.com", "/").passes, true);
+});
