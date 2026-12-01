@@ -16,40 +16,18 @@
 //              -> GHL_ORDER_WEBHOOK_SECRET (any long random string, same value
 //                 pasted into the HighLevel action)
 //
-// Decisions, and why:
-//   1. First payment only. A subscription's renewals are skipped. Reporting
-//      each renewal would tell Meta one customer was twelve, and the bidding
-//      algorithm would scale spend against revenue that is one person paying
-//      on time. (Jeremiah, 2026-09-05: "first payment only, ignore renewals".)
-//   2. No Meta database. (Toolkit access is the one write: since Nov 20, 2026
-//      the buyer's email is reconciled against HighLevel's transaction record
-//      and the entitlement row written, as /api/entitlement-sync does.)
-//      Meta deduplicates on event_id for 48 hours, and the event
-//      id here is the HighLevel order id, so a redelivery cannot double-count.
-//      This keeps the store lane out of the EOS Supabase tables entirely.
-//   3. Unsigned requests are never processed. Anyone who could post here could
-//      invent revenue, and ad spend decisions are downstream of this number.
-//   4. A downstream failure still returns 2xx. A bad Meta token must not turn
-//      into a HighLevel retry storm that double-reports once the token is fixed.
-//   5. Not lib/eosMeasurement.sendMetaEvent. That helper labels every event
-//      "Empowerment OS" with empowerment.software as the source URL; sending
-//      store purchases through it would file Truth J Blue revenue under the
-//      wrong brand in Events Manager.
-//
-// The HighLevel payload shape is not documented well enough to trust a single
-// field name, so extraction below is tolerant. The first real order should be
-// checked in Vercel's logs (every accepted event is logged with its mapping)
-// and the field list tightened once the actual shape is known.
+// The notification identifies the order. HighLevel supplies the confirmed payment,
+// amount, currency and timestamp. Access reconciliation runs independently.
 
 import { toolkitAccessFromOrder } from "@/lib/access/orderWebhookAccess";
 import { sha256Hex } from "@/lib/eosMeasurement";
+import { verifyMetaPurchase } from "@/lib/verifiedMetaPurchase";
 import { META_PIXEL_ID } from "@/lib/metaPixel";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const META_GRAPH_VERSION = process.env.META_GRAPH_VERSION || "v23.0";
-const STORE_URL = "https://store.truthjblue.com/";
 
 type Json = Record<string, unknown>;
 
@@ -99,7 +77,7 @@ function isRenewal(body: Json): boolean {
   const flags = [body.isRenewal, body.renewal, body.is_renewal, sub?.isRenewal, sub?.renewal];
   if (flags.some((f) => f === true || f === "true")) return true;
 
-  const idx = firstNumber(body, ["chargeNumber", "paymentNumber", "invoiceNumber", "cycle"])
+  const idx = firstNumber(body, ["chargeNumber", "paymentNumber", "cycle"])
     ?? firstNumber(sub, ["chargeNumber", "paymentNumber", "cycle"]);
   if (idx !== null && idx > 1) return true;
 
@@ -140,84 +118,31 @@ export async function POST(req: Request): Promise<Response> {
     return Response.json({ ok: true, ignored: "renewal", access });
   }
 
-  // --- extract the order ----------------------------------------------------
-  const order = asObject(body.order) ?? asObject(body.transaction) ?? asObject(body.payment) ?? body;
-  const orderId = firstString(order, ["id", "orderId", "order_id", "transactionId", "transaction_id", "invoiceId", "paymentId", "chargeId"])
-    ?? firstString(body, ["id", "orderId", "order_id", "transactionId", "transaction_id"]);
-  if (!orderId) {
-    // Without a stable id there is no dedupe key, and an undeduplicated
-    // Purchase is worse than none. Log it so the mapping can be fixed.
-    console.error("[ghl-order-webhook] no order id in payload; keys:", Object.keys(body).join(","));
-    return Response.json({ ok: false, error: "No order id.", access }, { status: 400 });
+  const verified = await verifyMetaPurchase(body);
+  if (verified.kind !== "confirmed") {
+    const retry = verified.kind === "unavailable";
+    return Response.json({ ok: !retry, sent: false, reason: verified.reason, access }, { status: retry ? 503 : 200 });
   }
-
-  let amount = firstNumber(order, ["amount", "total", "totalAmount", "value", "price", "grandTotal"])
-    ?? firstNumber(body, ["amount", "total", "totalAmount", "value"]);
-  const cents = firstNumber(order, ["amountInCents", "amount_cents", "totalInCents"]);
-  if (amount === null && cents !== null) amount = cents / 100;
-  if (amount === null || amount <= 0) {
-    // A $0 (100%-coupon) order is a real order with nothing to report to Meta.
-    // 2xx so HighLevel does not retry; access was already handled above.
-    console.warn("[ghl-order-webhook] no positive amount for order", orderId);
-    return Response.json({ ok: true, sent: false, reason: "no-positive-amount", access });
-  }
-
-  const currency = (firstString(order, ["currency", "currencyCode"]) ?? firstString(body, ["currency"]) ?? "USD").toUpperCase();
-  const productName = firstString(order, ["productName", "product_name", "name", "title", "description"])
-    ?? firstString(body, ["productName", "product_name"]) ?? "Truth J Blue Store";
-  const productId = firstString(order, ["productId", "product_id", "priceId", "price_id"]) ?? undefined;
-
-  const who = buyer(body);
-  const email = firstString(who, ["email", "emailAddress", "email_address"]);
-  const firstName = firstString(who, ["firstName", "first_name", "firstname"]);
-  const lastName = firstString(who, ["lastName", "last_name", "lastname"]);
-  const phone = firstString(who, ["phone", "phoneNumber", "phone_number"]);
-
-  const eventId = `ghl:${orderId}`;
-  const eventTime = Math.floor(Date.now() / 1000);
 
   const token = process.env.META_CAPI_ACCESS_TOKEN?.trim();
-  if (!token) {
-    console.warn("[ghl-order-webhook] META_CAPI_ACCESS_TOKEN not set; Purchase not sent", { eventId, amount, currency });
-    return Response.json({ ok: true, sent: false, reason: "meta-not-configured", eventId, access });
-  }
+  if (!token) return Response.json({ ok: false, sent: false, reason: "meta-not-configured", access }, { status: 503 });
 
-  // --- build the Purchase --------------------------------------------------
-  const userData: Record<string, unknown> = {};
-  if (email) userData.em = [await sha256Hex(email)];
-  if (firstName) userData.fn = [await sha256Hex(firstName)];
-  if (lastName) userData.ln = [await sha256Hex(lastName)];
-  if (phone) userData.ph = [await sha256Hex(phone.replace(/[^0-9]/g, ""))];
-
+  const { eventId, eventTime, value, currency, sourceUrl, email, contentIds } = verified.purchase;
   const payload: Record<string, unknown> = {
-    data: [
-      {
-        event_name: "Purchase",
-        event_time: eventTime,
-        event_id: eventId,
-        action_source: "website",
-        event_source_url: STORE_URL,
-        user_data: userData,
-        custom_data: {
-          value: amount,
-          currency,
-          content_name: productName,
-          content_type: "product",
-          content_category: "Truth J Blue Store",
-          order_id: orderId,
-          ...(productId ? { content_ids: [productId] } : {}),
-        },
-      },
-    ],
+    data: [{
+      event_name: "Purchase",
+      event_time: eventTime,
+      event_id: eventId,
+      action_source: "website",
+      event_source_url: sourceUrl,
+      user_data: { em: [await sha256Hex(email)] },
+      custom_data: { value, currency, content_type: "product", content_ids: contentIds },
+    }],
     access_token: token,
   };
-
-  // Present only while validating in Events Manager -> Test Events. With it
-  // set, Meta routes the event to that tab instead of counting it.
   const testCode = process.env.META_TEST_EVENT_CODE?.trim();
   if (testCode) payload.test_event_code = testCode;
 
-  let outcome: string;
   try {
     const res = await fetch(`https://graph.facebook.com/${META_GRAPH_VERSION}/${META_PIXEL_ID}/events`, {
       method: "POST",
@@ -225,24 +150,14 @@ export async function POST(req: Request): Promise<Response> {
       body: JSON.stringify(payload),
       cache: "no-store",
     });
-    if (res.ok) {
-      outcome = "sent";
-    } else {
-      const detail = (await res.text()).slice(0, 300);
-      console.error("[ghl-order-webhook] Meta CAPI failed:", res.status, detail);
-      outcome = `error:meta-${res.status}`;
+    const receipt = res.ok ? await res.json() : null;
+    if (res.ok && receipt?.events_received === 1) {
+      return Response.json({ ok: true, sent: true, outcome: "sent", eventId, access });
     }
-  } catch (err) {
-    console.error("[ghl-order-webhook] Meta CAPI network error:", err);
-    outcome = "error:meta-network";
+    console.error("[ghl-order-webhook] Meta did not accept the event", res.status);
+  } catch {
+    console.error("[ghl-order-webhook] Meta delivery failed");
   }
-
-  console.log("[ghl-order-webhook] Purchase", {
-    eventId, amount, currency, productName, productId: productId ?? null,
-    hasEmail: !!email, test: !!testCode, outcome,
-  });
-
-  // Always 2xx from here: the order is real regardless of whether Meta accepted
-  // the report, and a non-2xx would only make HighLevel resend it.
-  return Response.json({ ok: true, sent: outcome === "sent", outcome, eventId, access });
+  // Reuse the ledger's event ID and timestamp if HighLevel redelivers.
+  return Response.json({ ok: false, sent: false, reason: "meta-delivery-failed", eventId, access }, { status: 503 });
 }
