@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
 const source = readFileSync('public/created-to-serve/analytics.js', 'utf8');
-function setup(url: string, embedded = false) {
+const metaSource = readFileSync('public/tjb-meta.js', 'utf8');
+function setup(url: string, embedded = false, referrer = 'https://example.org/') {
   const callbacks: Record<string, (event: any) => void> = {};
   const scripts: any[] = [];
   const sender = {};
@@ -12,10 +13,11 @@ function setup(url: string, embedded = false) {
   const win: any = { addEventListener: (type: string, cb: any) => { callbacks[type] = cb; } };
   win.self = win; win.top = embedded ? {} : win;
   const context = vm.createContext({ window: win, location: new URL(url), URL, URLSearchParams,
-    document: { referrer: 'https://example.org/?email=private@example.org',
+    document: { referrer,
       createElement: () => ({}), head: { appendChild(script: any) { scripts.push(script); } },
       getElementById: () => frame,
       addEventListener: (type: string, cb: any) => { callbacks[type] = cb; } } });
+  vm.runInContext(metaSource, context);
   vm.runInContext(source, context);
   return { win, context, sender, frame, callbacks, scripts,
     ga: () => Array.from(win.dataLayer ?? [], (x: any) => Array.from(x as any[])),
@@ -52,7 +54,7 @@ test('ChatGPT pixel initializes once on the public funnel and leaves the campaig
 });
 
 test('product views, real checkout links and downloads carry accurate values without query data', () => {
-  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email&email=private@example.org');
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email&email=private@example.org', false, 'https://example.org/?email=private@example.org');
   const config: any = s.ga().find((x: any) => x[0] === 'config')![2];
   assert.equal(config.page_location, 'https://www.truthjblue.com/created-to-serve/toolkit');
   assert.equal(config.page_referrer, 'https://example.org/');
