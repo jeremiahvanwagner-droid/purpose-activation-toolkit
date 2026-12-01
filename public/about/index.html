@@ -9,25 +9,7 @@
         }
       } catch (e) {}
     })();
-  </script><!--
-    Meta Pixel, dataset "Truth J Blue" (815130848255492). The Next.js app mounts
-    the same base code in app/layout.tsx via components/MetaPixel.tsx; these
-    pages are built here and vendored into that app's public/ as static HTML,
-    so they never pass through that layout and need the code themselves. Keep
-    the id in step with lib/metaPixel.ts over there. The noscript beacon is
-    only ever fetched by a visitor with scripting off.
-  --><script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window,document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '815130848255492');
-    fbq('track', 'PageView');
-  </script><noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=815130848255492&ev=PageView&noscript=1"></noscript><!--
+  </script><!-- Shared TJB public-page tracking. --><script src="/tjb-meta.js"></script><!--
     GA4, brand property (G-4TF57DLDBH) — the same tag the Next app prints in
     app/layout.tsx for its www pages and /start carries in its own head. These
     pages bypass that layout, so until 2026-09-21 they sent nothing to GA4.

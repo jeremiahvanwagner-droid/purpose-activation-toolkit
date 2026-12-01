@@ -7,20 +7,7 @@
         }
       } catch (e) {}
     })();
-  </script><!-- Meta Pixel, dataset "Truth J Blue" (815130848255492) — the same block
-       BaseLayout.astro carries; this page builds its own head, so it needs it
-       too. Keep the id in step with purpose-activation-toolkit/lib/metaPixel.ts. --><script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window,document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '815130848255492');
-    fbq('track', 'PageView');
-  </script><noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=815130848255492&ev=PageView&noscript=1" data-astro-cid-6vq2egjc></noscript><!-- GA4, brand property. The Next app tags its own pages in app/layout.tsx;
+  </script><!-- Shared TJB public-page tracking. --><script src="/tjb-meta.js"></script><!-- GA4, brand property. The Next app tags its own pages in app/layout.tsx;
        this page builds its own head, so it carries the tag itself. Plain
        script tags, so a fetch of the HTML proves the tag is there. --><script async src="https://www.googletagmanager.com/gtag/js?id=G-4TF57DLDBH"></script><script>
     window.dataLayer = window.dataLayer || [];
@@ -79,7 +66,7 @@ See the work
         utm_content: 'audit-slot0'
       };
       try {
-        if (typeof window.fbq === 'function') {
+        if (window.tjbMeta && window.tjbMeta.canTrack() && typeof window.fbq === 'function') {
           window.fbq('trackCustom', 'StartHubAuditClick', detail);
         }
       } catch (_) {}

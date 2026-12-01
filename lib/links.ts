@@ -19,6 +19,7 @@ export const BEYOND_THE_VEIL_URL = "https://beyondtheveil.support";
  *  record as `entitySourceId`), so the checkout URL and the entitlement matcher
  *  in /api/entitlement-sync can never drift apart. */
 export const TOOLKIT_PAYMENT_LINK_ID = "696ec80453f21b434dfae38d";
+export const TOOLKIT_GHL_PRODUCT_ID = "696d7f574f705f240b0875fd";
 
 /** GHL payment link for the $247 Purpose Activation Toolkit. */
 export const CHECKOUT_URL = `https://site.truthjblue.com/payment-link/${TOOLKIT_PAYMENT_LINK_ID}`;

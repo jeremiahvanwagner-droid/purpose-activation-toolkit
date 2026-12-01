@@ -5,7 +5,7 @@
   // Vercel preview domains and localhost must not report production conversions.
   if (!['www.truthjblue.com', 'truthjblue.com'].includes(location.hostname)) return;
   window.__ywctsAnalytics = true;
-  var GA = 'G-4TF57DLDBH', PIXEL = '815130848255492';
+  var GA = 'G-4TF57DLDBH';
   var clean = function (raw) {
     try { var u = new URL(raw, location.href); return u.origin + u.pathname; }
     catch (_) { return ''; }
@@ -38,20 +38,11 @@
   gaScript.async = true;
   gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
   document.head.appendChild(gaScript);
-  if (!window.fbq) {
-    var n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
-    n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
-    var metaScript = document.createElement('script');
-    metaScript.async = true; metaScript.src = 'https://connect.facebook.net/en_US/fbevents.js';
-    document.head.appendChild(metaScript);
-    window.fbq('set', 'autoConfig', false, PIXEL);
-    window.fbq('init', PIXEL);
-  }
-  window.fbq('track', 'PageView');
   function ga(name, details) {
     try { window.gtag('event', name, Object.assign({ funnel_name: 'ywcts', page_location: clean(location.href) }, details)); } catch (_) {}
   }
   function meta(name, details, custom, options) {
+    if (!window.tjbMeta || !window.tjbMeta.canTrack()) return;
     try {
       var method = custom ? 'trackCustom' : 'track';
       if (options) window.fbq(method, name, details, options);

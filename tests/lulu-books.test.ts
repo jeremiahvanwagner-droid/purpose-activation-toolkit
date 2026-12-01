@@ -571,11 +571,11 @@ test("what the book pages say about returns is what the published policy says", 
 // ── P01 / P03 ───────────────────────────────────────────────────────────────
 
 test("the pixel still switches automatic configuration off before it initialises", () => {
-  const pixel = readFileSync("components/MetaPixel.tsx", "utf8");
+  const pixel = readFileSync("public/tjb-meta.js", "utf8");
   const off = pixel.indexOf("fbq('set', 'autoConfig', false");
   const init = pixel.indexOf("fbq('init'");
   assert.ok(off > -1 && init > -1 && off < init);
-  assert.ok(pixel.includes("snippetAlreadySentOne"));
+  assert.ok(pixel.includes("lastPath !== location.pathname"));
 });
 
 test("the Buy Button is Lulu's own script, loaded under one id", async () => {

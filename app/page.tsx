@@ -99,9 +99,9 @@ export default function Landing() {
           <Link href="https://store.truthjblue.com/product/inner-alignment-audit" className="mk-nav-link">
             <span className="mk-nav-long">Take the </span>Audit
           </Link>
-          <Link href="/toolkit" className="mk-nav-link">
+          <a href="/toolkit" className="mk-nav-link">
             <span className="mk-nav-long">Enter the </span>Toolkit
-          </Link>
+          </a>
         </div>
       </nav>
 
@@ -307,9 +307,9 @@ export default function Landing() {
           </div>
           <p className="mk-assist">
             Already have access?{" "}
-            <Link href="/toolkit" style={{ color: "inherit", textDecoration: "underline" }}>
+            <a href="/toolkit" style={{ color: "inherit", textDecoration: "underline" }}>
               Sign in to continue your work
-            </Link>
+            </a>
             .
           </p>
         </div>
@@ -328,7 +328,7 @@ export default function Landing() {
           <div className="mk-foot-links">
             <a href="/created-to-serve">Free eBook</a>
             <Link href="https://store.truthjblue.com/product/inner-alignment-audit">Inner Alignment Audit</Link>
-            <Link href="/toolkit">Enter the Toolkit</Link>
+            <a href="/toolkit">Enter the Toolkit</a>
             <a href={BEYOND_THE_VEIL_URL} target="_blank" rel="noreferrer">Beyond the Veil</a>
           </div>
           <p className="mk-foot-fine">

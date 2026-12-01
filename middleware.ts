@@ -88,8 +88,33 @@ const GHL_ID = /^[0-9a-f]{24}$/;
 
 const PUBLIC_EBOOK_PDF = "/downloads/You-Were-Created-to-Serve.pdf";
 
+// Meta's published European Region also includes territories with their own
+// ISO codes. Azores/Madeira, the Canary Islands and the Cyprus bases use
+// their parent country codes. Country comes from Vercel's edge, not a buyer field.
+// https://opensource.fb.com/legal/privacy/
+const META_EUROPEAN_REGION = new Set(
+  "AD AT AX BE BG BL CH CY CZ DE DK EE ES FI FR GF GG GP GR HR HU IE IM IS IT JE LI LT LU LV MC MF MQ MT NL NO PL PT RE RO SE SI SK SM VA YT".split(" ")
+);
+const META_BOOTSTRAP_PATH = "/tjb-meta.js";
+
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
+  const host = (req.headers.get("host") ?? "").toLowerCase().split(":")[0];
+
+  // All Meta entry points on the flagged hostname share this first-party
+  // script. Suppress it before the vendor receives even a PageView.
+  if (pathname === META_BOOTSTRAP_PATH) {
+    if (host !== "toolkit.truthjblue.com") return NextResponse.next();
+    const country = req.headers.get("x-vercel-ip-country")?.toUpperCase() ?? "";
+    const blocked = !/^[A-Z]{2}$/.test(country) || country === "XX" || country === "ZZ" || META_EUROPEAN_REGION.has(country);
+    const response = blocked
+      ? new NextResponse(null, { status: 204 })
+      : NextResponse.next();
+    response.headers.set("Cache-Control", "private, no-store");
+    response.headers.set("Vercel-CDN-Cache-Control", "no-store");
+    return response;
+  }
+
 
   if (pathname === PUBLIC_EBOOK_PDF) {
     const destination = new URL("/created-to-serve/access", req.url);
@@ -118,8 +143,6 @@ export function middleware(req: NextRequest) {
   if (LEGACY_PRODUCT_PATHS.has(legacyProductPath) || pathname.startsWith(LEGACY_TAG_PREFIX)) {
     return NextResponse.redirect(new URL("https://store.truthjblue.com/"), 301);
   }
-
-  const host = (req.headers.get("host") ?? "").toLowerCase().split(":")[0];
 
   if (host === SHOP_HOST) {
     return NextResponse.redirect(new URL(`${pathname}${req.nextUrl.search}`, STORE_ORIGIN), 308);
@@ -155,5 +178,6 @@ export const config = {
   matcher: [
     "/((?!_next/|api/|.*\\.[a-zA-Z0-9]+$).*)",
     "/downloads/You-Were-Created-to-Serve.pdf",
+    "/tjb-meta.js",
   ],
 };
