@@ -6,9 +6,10 @@ import sitemap from "../app/sitemap.ts";
 const html = readFileSync("public/workshop/index.html", "utf8");
 const pageview = readFileSync("public/workshop/pageview.js", "utf8");
 
-test("the workshop page uses the approved copy, form embed, and noindex", () => {
+test("the workshop page uses the approved copy, form embed, and is indexable", () => {
   assert.match(html, /<title>Purpose Activation: a free live workshop<\/title>/);
-  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+  assert.equal(html.includes("noindex"), false);
+  assert.equal(html.includes("CONDITIONAL"), false);
   assert.match(html, /alt="Purpose Activation\. Free live workshop\. Tue Dec 8, 7 PM CT"/);
   assert.match(html, /<h1>Purpose Activation: a free live workshop<\/h1>/);
   assert.match(html, /Tuesday, December 8, 7:00 PM CT, live on Microsoft Teams\. For readers of <em>You Were Created to Serve<\/em>\./);
@@ -18,9 +19,9 @@ test("the workshop page uses the approved copy, form embed, and noindex", () => 
   assert.match(html, /Name one ordinary place this week where what we've been given can serve someone\./);
   assert.match(html, /Bring your questions to the live chat and Q&amp;A\./);
   assert.match(html, /Free\. No purchase required\. Your join link arrives by email when you register\./);
-  assert.match(html, /<!-- CONDITIONAL: MIC\/CAM -->Attendee cameras and mics stay off; chat is open\.<!-- \/CONDITIONAL -->/);
-  assert.match(html, /<!-- CONDITIONAL: LOBBY -->You'll wait briefly in the lobby until we let everyone in\.<!-- \/CONDITIONAL -->/);
-  assert.match(html, /<!-- CONDITIONAL: TOOLKIT -->At the end we'll mention one optional next step, the Purpose Activation Toolkit \(\$247 USD, one-time\)\. You don't need to buy anything to attend\.<!-- \/CONDITIONAL -->/);
+  assert.match(html, /<p class="workshop-small">Attendee cameras and mics stay off; chat is open\.<\/p>/);
+  assert.match(html, /<p class="workshop-small">You'll wait briefly in the lobby until we let everyone in\.<\/p>/);
+  assert.match(html, /<p class="workshop-small">At the end we'll mention one optional next step, the Purpose Activation Toolkit \(\$247 USD, one-time\)\. You don't need to buy anything to attend\.<\/p>/);
   assert.match(html, /Truth J Blue LLC, 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114/);
   assert.match(html, /support@truthjblue\.com/);
   assert.match(html, /href="\/legal#privacy"/);
