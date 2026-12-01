@@ -23,6 +23,7 @@ type Fbq = (...args: unknown[]) => void;
 declare global {
   interface Window {
     fbq?: Fbq;
+    tjbMeta?: { canTrack(): boolean; pageView(): void };
   }
 }
 
@@ -38,7 +39,7 @@ export function track(
   params?: Record<string, unknown>,
   options?: { eventID?: string }
 ): void {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || !window.tjbMeta?.canTrack()) return;
   try {
     if (options?.eventID) window.fbq?.("track", event, params, { eventID: options.eventID });
     else window.fbq?.("track", event, params);
