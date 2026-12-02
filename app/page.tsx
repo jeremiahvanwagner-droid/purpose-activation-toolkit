@@ -39,17 +39,17 @@ function Glyph() {
 const PILLARS = [
   {
     kicker: "Module 1",
-    title: "The Purpose Activation Framework",
+    title: "Purpose Activation Framework",
     body: "Discover the God-given design already knit into you. Rank your core values, map your six life domains, and craft a purpose statement that becomes the compass of the whole toolkit.",
   },
   {
     kicker: "Module 2",
-    title: "The 7-Step Divine Decision Matrix",
+    title: "7-Step Divine Decision Matrix",
     body: "Trade reactive choices for stewardship. Walk any decision through seven clear steps and a scored Values-Based Grid — weighed with prayer, counsel, and peace.",
   },
   {
     kicker: "Module 3",
-    title: "The Alignment-to-Action Roadmap",
+    title: "Alignment-to-Action Roadmap",
     body: "Close the gap between what you know and what you live. Design your daily ritual and build a practical plan for bringing your intentions into daily practice.",
   },
   {
@@ -61,8 +61,8 @@ const PILLARS = [
 
 const DIFF = [
   {
-    title: "Interactive, not a PDF.",
-    body: "Every exercise is fillable. Every answer saves the instant you write it. Nothing is lost, ever.",
+    title: "",
+    body: "Every exercise is fillable. Every answer saves as you write it.",
   },
   {
     title: "Yours to keep.",
@@ -179,7 +179,7 @@ export default function Landing() {
             <div className="mk-promise-body">
               <p className="mk-body">
                 The Purpose Activation Toolkit is the guided path from wondering to walking. Not another
-                course to consume — a working workbook you complete once and revisit forever.
+                course to consume — a working workbook you complete once and return to.
               </p>
               <p className="mk-body">
                 Discover your design. Align your inner life with your Higher Self in Christ. Translate that
@@ -219,12 +219,12 @@ export default function Landing() {
           <h2 className="mk-h2">A workbook that actually works with you.</h2>
           <div className="mk-diff-grid">
             {DIFF.map((d) => (
-              <div className="mk-diff-item" key={d.title}>
+              <div className="mk-diff-item" key={d.title || d.body}>
                 <div className="mk-diff-mark" aria-hidden="true">
                   <Glyph />
                 </div>
                 <div>
-                  <h4 className="mk-diff-title">{d.title}</h4>
+                  {d.title ? <h4 className="mk-diff-title">{d.title}</h4> : null}
                   <p className="mk-diff-body">{d.body}</p>
                 </div>
               </div>
@@ -276,7 +276,7 @@ export default function Landing() {
                 <h3 className="mk-step-title">Export your keepsake.</h3>
                 <p className="mk-step-body">
                   When you finish, download your completed workbook as a beautifully typeset PDF — cover
-                  page, Alignment Profile, all your answers, every signed commitment. Yours forever.
+                  page, Alignment Profile, all your answers, every signed commitment. The finished workbook is yours to keep.
                 </p>
               </div>
             </li>
@@ -300,7 +300,7 @@ export default function Landing() {
               Explore the paid Audit →
               <span className="mk-btn-note">Optional starting point</span>
             </Link>
-            <CheckoutLink className="mk-btn mk-btn-ghost">
+            <CheckoutLink className="mk-btn mk-btn-ghost" href="https://store.truthjblue.com/product/purpose-activation-toolkit">
               Get the Toolkit
               <span className="mk-btn-note">$247 · Lifetime access</span>
             </CheckoutLink>
