@@ -19,14 +19,16 @@ import { CURRENCY, TOOLKIT_PRICE, track } from "@/lib/metaPixel";
 export default function CheckoutLink({
   className,
   children,
+  href = CHECKOUT_URL,
 }: {
   className?: string;
   children: React.ReactNode;
+  href?: string;
 }) {
   return (
     <a
       className={className}
-      href={CHECKOUT_URL}
+      href={href}
       target="_blank"
       rel="noreferrer"
       onClick={() =>

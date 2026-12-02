@@ -32,6 +32,22 @@ test('toolkit view and checkout click are counted first-party, without query dat
   assert.equal(s.beacons.some(([, b]) => b.includes('private')), false);
 });
 
+test('the toolkit store product counts as checkout, and the payment link still does', () => {
+  const s = run('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=fb');
+  const store = 'https://store.truthjblue.com/product/purpose-activation-toolkit';
+  s.click(store, { checkout: 'toolkit' });
+  s.click(store + '/?utm_source=email', { checkout: 'toolkit' });
+  s.click('https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d', { checkout: 'toolkit' });
+  assert.deepEqual(s.beacons.slice(1).map(([, b]) => JSON.parse(b).event), ['checkout_click', 'checkout_click', 'checkout_click']);
+  assert.deepEqual(s.beacons.slice(1).map(([, b]) => JSON.parse(b).product), ['toolkit', 'toolkit', 'toolkit']);
+  const before = s.beacons.length;
+  s.click(store, { checkout: 'audit' });
+  s.click('https://store.truthjblue.com/product/inner-alignment-audit', { checkout: 'toolkit' });
+  s.click(store, {});
+  s.click('https://unrelated.example/product/purpose-activation-toolkit', { checkout: 'toolkit' });
+  assert.equal(s.beacons.length, before);
+});
+
 test('no counter on preview hosts, unknown pages, or without sendBeacon', () => {
   assert.equal(run('https://preview.vercel.app/created-to-serve/toolkit').beacons.length, 0);
   assert.equal(run('https://www.truthjblue.com/created-to-serve/unknown').beacons.length, 0);

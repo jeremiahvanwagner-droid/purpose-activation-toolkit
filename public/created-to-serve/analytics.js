@@ -84,11 +84,15 @@
     if (!a) return;
     var url;
     try { url = new URL(a.href, location.href); } catch (_) { return; }
-    var product = products[a.dataset.checkout];
-    if (product && url.origin === 'https://site.truthjblue.com' && url.pathname === '/payment-link/' + product.payment) {
+    var key = a.dataset.checkout;
+    var product = products[key];
+    // Toolkit buy buttons now open the store product. Older payment links still count.
+    var paymentLink = product && url.origin === 'https://site.truthjblue.com' && url.pathname === '/payment-link/' + product.payment;
+    var toolkitStore = key === 'toolkit' && url.origin === 'https://store.truthjblue.com' && url.pathname.replace(/\/+$/, '') === '/product/purpose-activation-toolkit';
+    if (product && (paymentLink || toolkitStore)) {
       ga('begin_checkout', { currency: 'USD', value: product.value, items: [item(product)] });
       meta('InitiateCheckout', { content_ids: [product.id], content_name: product.name, content_type: 'product', currency: 'USD', value: product.value, num_items: 1 });
-      count('checkout_click', a.dataset.checkout);
+      count('checkout_click', key);
     }
     var format = a.dataset.download;
     var pdf = format === 'pdf' && url.origin === location.origin && (url.pathname === '/downloads/You-Were-Created-to-Serve.pdf' || (url.pathname === '/api/ebook' && url.searchParams.get('f') === 'pdf'));
