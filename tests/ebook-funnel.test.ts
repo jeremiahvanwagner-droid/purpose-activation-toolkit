@@ -64,8 +64,9 @@ test('product views, real checkout links and downloads carry accurate values wit
   assert.equal(s.ga().filter((x: any) => x[0] === 'config').length, 1);
   s.click('https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d', { checkout: 'toolkit' });
   s.click('https://site.truthjblue.com/payment-link/696e9d90b112a056c6a3f6c5', { checkout: 'audit' });
+  s.click('https://store.truthjblue.com/product/purpose-activation-toolkit', { checkout: 'toolkit' });
   const checkouts = s.ga().filter((x: any) => x[1] === 'begin_checkout');
-  assert.deepEqual(checkouts.map((x: any) => x[2].value), [247, 97]);
+  assert.deepEqual(checkouts.map((x: any) => x[2].value), [247, 97, 247]);
   s.click('https://www.truthjblue.com/downloads/You-Were-Created-to-Serve.pdf', { download: 'pdf' });
   s.click('https://aagqvfwuixpxtdcrdxmv.supabase.co/storage/v1/object/public/project-assets/truth-j-blue/you-were-created-to-serve.epub', { download: 'epub' });
   s.click('https://www.truthjblue.com/api/ebook?f=pdf', { download: 'pdf' });
@@ -76,6 +77,25 @@ test('product views, real checkout links and downloads carry accurate values wit
   assert.equal(s.ga().length, count);
   assert.equal(s.meta().some((x: any) => /Purchase|Lead/.test(String(x[1]))), false);
   assert.equal(s.openai().some((x: any) => x[0] === 'measure'), false);
+});
+
+test('a toolkit store click reports checkout, and a lookalike link does not', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email');
+  const store = 'https://store.truthjblue.com/product/purpose-activation-toolkit';
+  s.click(store, { checkout: 'toolkit' });
+  s.click('https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d?utm_source=email', { checkout: 'toolkit' });
+  const checkouts = s.ga().filter((x: any) => x[1] === 'begin_checkout');
+  assert.deepEqual(checkouts.map((x: any) => x[2].items[0].item_id), ['696d7f574f705f240b0875fd', '696d7f574f705f240b0875fd']);
+  const pixel = s.meta().filter((x: any) => x[1] === 'InitiateCheckout');
+  assert.equal(pixel.length, 2);
+  assert.equal(pixel[0][2].value, 247);
+  assert.equal(pixel[0][2].content_ids[0], '696d7f574f705f240b0875fd');
+  const before = s.ga().length;
+  s.click(store, { checkout: 'audit' });
+  s.click('https://store.truthjblue.com/product/inner-alignment-audit', { checkout: 'toolkit' });
+  s.click(store, {});
+  assert.equal(s.ga().length, before);
+  assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 2);
 });
 
 test('only a successful message from the exact form can report a lead, once', () => {
