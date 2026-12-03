@@ -5,25 +5,51 @@ import vm from 'node:vm';
 
 const source = readFileSync('public/created-to-serve/analytics.js', 'utf8');
 const metaSource = readFileSync('public/tjb-meta.js', 'utf8');
+const campaignSource = readFileSync('public/tjb-campaign.js', 'utf8');
 function setup(url: string, embedded = false, referrer = 'https://example.org/') {
   const callbacks: Record<string, (event: any) => void> = {};
+  const listeners: Record<string, ((event: any) => void)[]> = {};
+  const addEventListener = (type: string, cb: any) => {
+    (listeners[type] ??= []).push(cb);
+    callbacks[type] = (event: any) => listeners[type].forEach(listener => listener(event));
+  };
   const scripts: any[] = [];
+  const beacons: { url: string; body: any }[] = [];
+  const storage = new Map<string, string>();
+  let clock = 1_000_000;
   const sender = {};
   const frame = { id: 'inline-ABcYghQi26TIMoynS0YC', contentWindow: sender };
-  const win: any = { addEventListener: (type: string, cb: any) => { callbacks[type] = cb; } };
+  const loc = new URL(url);
+  const doc: any = { referrer,
+    createElement: () => ({}), head: { appendChild(script: any) { scripts.push(script); } },
+    getElementById: () => frame, querySelectorAll: () => [],
+    addEventListener, removeEventListener() {},
+  };
+  const win: any = { addEventListener, removeEventListener() {}, location: loc, document: doc,
+    navigator: { sendBeacon(target: string, body: string) { beacons.push({ url: target, body: JSON.parse(body) }); return true; } },
+    sessionStorage: { getItem: (key: string) => storage.get(key) ?? null,
+      setItem: (key: string, value: string) => storage.set(key, value), removeItem: (key: string) => storage.delete(key) },
+  };
   win.self = win; win.top = embedded ? {} : win;
-  const context = vm.createContext({ window: win, location: new URL(url), URL, URLSearchParams,
-    document: { referrer,
-      createElement: () => ({}), head: { appendChild(script: any) { scripts.push(script); } },
-      getElementById: () => frame,
-      addEventListener: (type: string, cb: any) => { callbacks[type] = cb; } } });
+  const context = vm.createContext({ window: win, location: loc, document: doc, URL, URLSearchParams,
+    Date: class extends Date { static now() { return clock; } },
+  });
   vm.runInContext(metaSource, context);
+  vm.runInContext(campaignSource, context);
   vm.runInContext(source, context);
-  return { win, context, sender, frame, callbacks, scripts,
+  const activate = (type: string, href: string, dataset: Record<string, string>, options: Record<string, unknown> = {}) => {
+    const anchor: any = { href, dataset, getAttribute: (name: string) => name === 'href' ? anchor.href : null,
+      setAttribute: (name: string, value: string) => { if (name === 'href') anchor.href = value; } };
+    callbacks[type]?.({ target: { closest: () => anchor }, type, button: type === 'auxclick' ? 1 : 0, ...options });
+    return anchor;
+  };
+  return { win, context, sender, frame, callbacks, scripts, beacons,
+    advance: (ms: number) => { clock += ms; },
     ga: () => Array.from(win.dataLayer ?? [], (x: any) => Array.from(x as any[])),
     meta: () => Array.from(win.fbq?.queue ?? [], (x: any) => Array.from(x as any[])),
     openai: () => Array.from(win.oaiq?.q ?? [], (x: any) => Array.from(x as any[])),
-    click: (href: string, dataset: Record<string, string>) => callbacks.click?.({ target: { closest: () => ({ href, dataset }) } }),
+    click: (href: string, dataset: Record<string, string>, options: Record<string, unknown> = {}) => activate('click', href, dataset, options),
+    auxclick: (href: string, dataset: Record<string, string>, options: Record<string, unknown> = {}) => activate('auxclick', href, dataset, options),
   };
 }
 
@@ -58,7 +84,7 @@ test('product views, real checkout links and downloads carry accurate values wit
   const config: any = s.ga().find((x: any) => x[0] === 'config')![2];
   assert.equal(config.page_location, 'https://www.truthjblue.com/created-to-serve/toolkit');
   assert.equal(config.page_referrer, 'https://example.org/');
-  assert.equal(config.campaign_source, 'email');
+  assert.equal(config.campaign_source, undefined, 'an unsafe source URL does not contribute campaign labels');
   assert.equal(s.ga().filter((x: any) => x[1] === 'view_item').length, 1);
   vm.runInContext(source, s.context);
   assert.equal(s.ga().filter((x: any) => x[0] === 'config').length, 1);
@@ -66,7 +92,8 @@ test('product views, real checkout links and downloads carry accurate values wit
   s.click('https://site.truthjblue.com/payment-link/696e9d90b112a056c6a3f6c5', { checkout: 'audit' });
   s.click('https://store.truthjblue.com/product/purpose-activation-toolkit', { checkout: 'toolkit' });
   const checkouts = s.ga().filter((x: any) => x[1] === 'begin_checkout');
-  assert.deepEqual(checkouts.map((x: any) => x[2].value), [247, 97, 247]);
+  assert.deepEqual(checkouts.map((x: any) => x[2].value), [247, 97]);
+  assert.equal(s.ga().filter((x: any) => x[1] === 'store_product_click').length, 1);
   s.click('https://www.truthjblue.com/downloads/You-Were-Created-to-Serve.pdf', { download: 'pdf' });
   s.click('https://aagqvfwuixpxtdcrdxmv.supabase.co/storage/v1/object/public/project-assets/truth-j-blue/you-were-created-to-serve.epub', { download: 'epub' });
   s.click('https://www.truthjblue.com/api/ebook?f=pdf', { download: 'pdf' });
@@ -77,17 +104,32 @@ test('product views, real checkout links and downloads carry accurate values wit
   assert.equal(s.ga().length, count);
   assert.equal(s.meta().some((x: any) => /Purchase|Lead/.test(String(x[1]))), false);
   assert.equal(s.openai().some((x: any) => x[0] === 'measure'), false);
+  assert.equal(JSON.stringify([s.ga(), s.meta(), s.openai(), s.beacons]).includes('private@example.org'), false);
 });
 
-test('a toolkit store click reports checkout, and a lookalike link does not', () => {
+test('a Toolkit store click is product navigation; only the actual payment handoff starts checkout', () => {
   const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email');
   const store = 'https://store.truthjblue.com/product/purpose-activation-toolkit';
-  s.click(store, { checkout: 'toolkit' });
+  const storeLink = s.click(store, { checkout: 'toolkit' });
+  assert.equal(new URL(storeLink.href).searchParams.get('utm_source'), 'email');
+  assert.equal(s.ga().filter((x: any) => x[1] === 'begin_checkout').length, 0);
+  assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 0);
+  assert.equal(s.beacons.filter(x => x.body.event === 'checkout_click').length, 0);
+  const navigation = s.ga().filter((x: any) => x[1] === 'store_product_click');
+  assert.equal(navigation.length, 1);
+  assert.equal(navigation[0][2].items[0].item_id, '696d7f574f705f3755087612');
+  const productClicks = s.beacons.filter(x => x.body.event === 'store_product_click');
+  assert.deepEqual(productClicks.map(x => x.body), [{
+    event: 'store_product_click', page: 'toolkit', measurement_version: 2, product: 'toolkit',
+    utm_source: 'email', referrer_host: 'example.org',
+  }]);
   s.click('https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d?utm_source=email', { checkout: 'toolkit' });
   const checkouts = s.ga().filter((x: any) => x[1] === 'begin_checkout');
-  assert.deepEqual(checkouts.map((x: any) => x[2].items[0].item_id), ['696d7f574f705f240b0875fd', '696d7f574f705f240b0875fd']);
+  assert.deepEqual(checkouts.map((x: any) => x[2].items[0].item_id), ['696d7f574f705f3755087612']);
+  assert.equal(checkouts[0][2].checkout_observation, 'handoff');
+  assert.equal(checkouts[0][2].measurement_version, 2);
   const pixel = s.meta().filter((x: any) => x[1] === 'InitiateCheckout');
-  assert.equal(pixel.length, 2);
+  assert.equal(pixel.length, 1);
   assert.equal(pixel[0][2].value, 247);
   assert.equal(pixel[0][2].content_ids[0], '696d7f574f705f240b0875fd');
   const before = s.ga().length;
@@ -95,7 +137,112 @@ test('a toolkit store click reports checkout, and a lookalike link does not', ()
   s.click('https://store.truthjblue.com/product/inner-alignment-audit', { checkout: 'toolkit' });
   s.click(store, {});
   assert.equal(s.ga().length, before);
+  assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 1);
+  assert.equal(s.beacons.filter(x => x.body.event === 'checkout_click').length, 1);
+});
+
+test('rapid duplicate activations count once per action, while a later deliberate action still counts', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit');
+  const store = 'https://store.truthjblue.com/product/purpose-activation-toolkit';
+  const payment = 'https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d';
+  s.click(store, { checkout: 'toolkit' });
+  s.click(store + '/', { checkout: 'toolkit' });
+  s.click(payment, { checkout: 'toolkit' });
+  s.click(payment + '?utm_source=email', { checkout: 'toolkit' });
+  assert.equal(s.ga().filter((x: any) => x[1] === 'store_product_click').length, 1);
+  assert.equal(s.ga().filter((x: any) => x[1] === 'begin_checkout').length, 1);
+  assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 1);
+  assert.equal(s.beacons.filter(x => x.body.event === 'checkout_click').length, 1);
+  s.advance(751);
+  s.click(payment, { checkout: 'toolkit' });
+  assert.equal(s.ga().filter((x: any) => x[1] === 'begin_checkout').length, 2);
   assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 2);
+  assert.equal(s.beacons.filter(x => x.body.event === 'checkout_click').length, 2);
+  assert.equal(s.openai().some((call: any) => call[0] === 'measure'), false);
+});
+
+test('middle-button auxclick is one handoff, while right-button and cancelled activations are not', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email');
+  const payment = 'https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d';
+  s.click(payment, { checkout: 'toolkit' }, { button: 1 });
+  s.auxclick(payment, { checkout: 'toolkit' }, { button: 2 });
+  s.auxclick(payment, { checkout: 'toolkit' }, { button: 1, defaultPrevented: true });
+  assert.equal(s.ga().some((x: any) => x[1] === 'begin_checkout'), false);
+  const handoff = s.auxclick(payment, { checkout: 'toolkit' });
+  s.auxclick(payment, { checkout: 'toolkit' });
+  assert.equal(new URL(handoff.href).searchParams.get('utm_source'), 'email');
+  assert.equal(s.ga().filter((x: any) => x[1] === 'begin_checkout').length, 1);
+  assert.equal(s.meta().filter((x: any) => x[1] === 'InitiateCheckout').length, 1);
+  assert.equal(s.beacons.filter(x => x.body.event === 'checkout_click').length, 1);
+  s.auxclick('https://store.truthjblue.com/product/purpose-activation-toolkit', { checkout: 'toolkit' });
+  assert.equal(s.ga().filter((x: any) => x[1] === 'store_product_click').length, 1);
+  assert.equal(s.ga().filter((x: any) => x[1] === 'begin_checkout').length, 1);
+});
+
+test('an activation does not restore expired labels from the page initialization cache', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email');
+  s.context.location.search = '';
+  s.advance(31 * 60 * 1000);
+  const anchor = s.click('https://store.truthjblue.com/product/purpose-activation-toolkit', { checkout: 'toolkit' });
+  assert.equal(new URL(anchor.href).searchParams.has('utm_source'), false);
+  const click = s.beacons.find(x => x.body.event === 'store_product_click');
+  assert.ok(click);
+  assert.equal(click.body.utm_source, undefined);
+  assert.equal(s.ga().find((x: any) => x[1] === 'store_product_click')![2].campaign_source, '');
+});
+
+test('GA and anonymous events use the current campaign after a same-path query change', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email&utm_campaign=old-campaign');
+  s.context.location.search = '?utm_source=social&utm_campaign=new-campaign';
+  const anchor = s.click('https://store.truthjblue.com/product/purpose-activation-toolkit', { checkout: 'toolkit' });
+  assert.equal(new URL(anchor.href).searchParams.get('utm_campaign'), 'new-campaign');
+  const ga: any = s.ga().find((x: any) => x[1] === 'store_product_click')![2];
+  assert.equal(ga.campaign_source, 'social');
+  assert.equal(ga.campaign_name, 'new-campaign');
+  assert.equal(ga.campaign_medium, '');
+  const counter = s.beacons.find(x => x.body.event === 'store_product_click')!.body;
+  assert.equal(counter.utm_source, 'social');
+  assert.equal(counter.utm_campaign, 'new-campaign');
+});
+
+test('cancelled, nonprimary, untagged, mismatched and unsafe destinations are not checkout', () => {
+  const s = setup('https://www.truthjblue.com/created-to-serve/toolkit');
+  const payment = 'https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d';
+  s.click(payment, { checkout: 'toolkit' }, { defaultPrevented: true });
+  s.click(payment, { checkout: 'toolkit' }, { button: 1 });
+  s.click(payment, {});
+  s.click(payment, { checkout: 'audit' });
+  for (const href of [
+    payment.replace('site.truthjblue.com', 'site.truthjblue.com.example.org'),
+    payment.replace('https:', 'http:'),
+    payment.replace('https://', 'https://private:credential@'),
+    payment + '/extra', payment + '/index.html', payment + '#checkout',
+    payment + '?email=private@example.org', payment + '?firstName=Private',
+    payment + '?utm_source=private%40example.org', payment + '?utm_source=email&utm_source=other',
+    payment + '?utm_campaign=1234567890', payment + '?utm_campaign=customer1234567890',
+    'https://store.truthjblue.com/product/inner-alignment-audit',
+  ]) s.click(href, { checkout: 'toolkit' });
+  assert.equal(s.ga().some((x: any) => x[1] === 'begin_checkout' || x[1] === 'store_product_click'), false);
+  assert.equal(s.meta().some((x: any) => x[1] === 'InitiateCheckout'), false);
+  assert.equal(s.beacons.some(x => x.body.event !== 'view'), false);
+  assert.equal(JSON.stringify([s.ga(), s.meta(), s.beacons]).includes('private@example.org'), false);
+});
+
+test('static URL variants share the correct page and preserve the PR42 Meta exclusions', () => {
+  for (const path of ['/created-to-serve/toolkit/', '/created-to-serve/toolkit/index.html']) {
+    const s = setup('https://www.truthjblue.com' + path);
+    assert.equal(s.ga().filter((x: any) => x[1] === 'view_item').length, 1);
+    assert.equal(s.beacons[0].body.page, 'toolkit');
+    assert.equal(s.beacons[0].body.measurement_version, 2);
+    const productView = s.ga().find((x: any) => x[1] === 'view_item')![2];
+    assert.equal(productView.items[0].item_id, '696d7f574f705f3755087612');
+    assert.equal(productView.measurement_version, 2);
+  }
+  for (const referrer of ['https://www.truthjblue.com/toolkit', 'https://www.truthjblue.com/created-to-serve/purchase-support']) {
+    const s = setup('https://www.truthjblue.com/created-to-serve/toolkit', false, referrer);
+    s.click('https://site.truthjblue.com/payment-link/696ec80453f21b434dfae38d', { checkout: 'toolkit' });
+    assert.equal(s.meta().length, 0, 'a checkout action does not bypass the existing private-referrer guard');
+  }
 });
 
 test('only a successful message from the exact form can report a lead, once', () => {
@@ -164,4 +311,20 @@ test('the free eBook is the main entry on /start, listed in the sitemap, and no 
   assert.ok(audit.includes('href="/created-to-serve"'));
   const { default: sitemap } = await import('../app/sitemap.ts');
   assert.ok(sitemap().map((e: { url: string }) => e.url).includes('https://www.truthjblue.com/created-to-serve'));
+});
+
+test('every static funnel document loads the shared campaign helper before analytics', () => {
+  for (const page of ['', 'audit/', 'community/', 'purchase-support/', 'resource/', 'toolkit/']) {
+    const html = readFileSync(`public/created-to-serve/${page}index.html`, 'utf8');
+    assert.match(html, /<script src="\/tjb-campaign\.js" defer><\/script><script src="\/created-to-serve\/analytics\.js" defer><\/script>/);
+  }
+  assert.match(readFileSync('lib/ebook/accessPage.ts', 'utf8'), /<script src="\/tjb-campaign\.js" defer><\/script><script src="\/created-to-serve\/analytics\.js" defer><\/script>/);
+  const toolkit = readFileSync('public/created-to-serve/toolkit/index.html', 'utf8');
+  assert.match(toolkit, /\$247/);
+  const checkoutLinks = [...toolkit.matchAll(/<a\b[^>]*data-checkout="toolkit"[^>]*>/g)];
+  assert.equal(checkoutLinks.length, 2);
+  for (const link of checkoutLinks) assert.match(link[0], /href="https:\/\/store\.truthjblue\.com\/product\/purpose-activation-toolkit"/);
+  const signup = readFileSync('public/created-to-serve/index.html', 'utf8');
+  assert.match(signup, /href="https:\/\/www\.truthjblue\.com\/created-to-serve\/toolkit" data-placement="toolkit-next-step"/);
+  assert.doesNotMatch(signup, /utm_source=site|utm_medium=thank-you/);
 });

@@ -5,6 +5,13 @@
   // Vercel preview domains and localhost must not report production conversions.
   if (!['www.truthjblue.com', 'truthjblue.com'].includes(location.hostname)) return;
   window.__ywctsAnalytics = true;
+  var campaign = {};
+  try {
+    if (window.tjbCampaign) {
+      window.tjbCampaign.install(window);
+      campaign = window.tjbCampaign.current(window);
+    }
+  } catch (_) {}
   var GA = 'G-4TF57DLDBH';
   var clean = function (raw) {
     try { var u = new URL(raw, location.href); return u.origin + u.pathname; }
@@ -27,10 +34,9 @@
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   var gaConfig = { page_location: clean(location.href), page_referrer: clean(document.referrer), allow_google_signals: false, allow_ad_personalization_signals: false };
-  var params = new URLSearchParams(location.search);
   [['utm_source', 'campaign_source'], ['utm_medium', 'campaign_medium'], ['utm_campaign', 'campaign_name'], ['utm_content', 'campaign_content'], ['utm_term', 'campaign_term']].forEach(function (pair) {
-    var v = params.get(pair[0]);
-    if (v && /^[a-zA-Z0-9 _.-]{1,100}$/.test(v)) gaConfig[pair[1]] = v;
+    var v = campaign[pair[0]];
+    if (v) gaConfig[pair[1]] = v;
   });
   window.gtag('js', new Date());
   window.gtag('config', GA, gaConfig);
@@ -39,7 +45,12 @@
   gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
   document.head.appendChild(gaScript);
   function ga(name, details) {
-    try { window.gtag('event', name, Object.assign({ funnel_name: 'ywcts', page_location: clean(location.href) }, details)); } catch (_) {}
+    var context = { funnel_name: 'ywcts', page_location: clean(location.href) };
+    // Use this action's labels, not only the config captured at page load.
+    [['utm_source', 'campaign_source'], ['utm_medium', 'campaign_medium'], ['utm_campaign', 'campaign_name'], ['utm_content', 'campaign_content'], ['utm_term', 'campaign_term']].forEach(function (pair) {
+      context[pair[1]] = campaign[pair[0]] || '';
+    });
+    try { window.gtag('event', name, Object.assign(context, details)); } catch (_) {}
   }
   function meta(name, details, custom, options) {
     if (!window.tjbMeta || !window.tjbMeta.canTrack()) return;
@@ -50,12 +61,12 @@
     } catch (_) {}
   }
   var products = {
-    toolkit: { id: '696d7f574f705f240b0875fd', name: 'Purpose Activation Toolkit', value: 247, payment: '696ec80453f21b434dfae38d' },
+    toolkit: { id: '696d7f574f705f240b0875fd', googleId: '696d7f574f705f3755087612', name: 'Purpose Activation Toolkit', value: 247, payment: '696ec80453f21b434dfae38d' },
     audit: { id: '696d7e4ab83430aa974a7746', name: 'Inner Alignment Audit', value: 97, payment: '696e9d90b112a056c6a3f6c5' }
   };
-  function item(p) { return { item_id: p.id, item_name: p.name, price: p.value, quantity: 1 }; }
-  var step = location.pathname.replace(/\/$/, '').split('/').pop();
-  // First-party count of funnel page views and checkout clicks (public.funnel_events
+  function item(p) { return { item_id: p.googleId || p.id, item_name: p.name, price: p.value, quantity: 1 }; }
+  var step = location.pathname.replace(/\/index\.html\/?$/, '').replace(/\/+$/, '').split('/').pop();
+  // First-party count of page views, product navigation and checkout handoffs (public.funnel_events
   // via /api/funnel-event), readable without GA4 access. Sends the page name,
   // the same UTM values GA receives, and the referrer host. No contact fields.
   var countedPages = ['created-to-serve', 'toolkit', 'audit', 'resource', 'access', 'purchase-support', 'community'];
@@ -63,11 +74,11 @@
     try {
       var nav = window.navigator;
       if (!nav || typeof nav.sendBeacon !== 'function' || countedPages.indexOf(step) < 0) return;
-      var body = { event: name, page: step };
+      var body = { event: name, page: step, measurement_version: 2 };
       if (product) body.product = product;
       ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
-        var v = params.get(k);
-        if (v && /^[a-zA-Z0-9 _.-]{1,100}$/.test(v)) body[k] = v;
+        var v = campaign[k];
+        if (v) body[k] = v;
       });
       try { if (document.referrer) body.referrer_host = new URL(document.referrer).hostname; } catch (_) {}
       nav.sendBeacon('/api/funnel-event', JSON.stringify(body));
@@ -76,21 +87,58 @@
   count('view');
   if (products[step]) {
     var p = products[step];
-    ga('view_item', { currency: 'USD', value: p.value, items: [item(p)] });
+    ga('view_item', { currency: 'USD', value: p.value, items: [item(p)], measurement_version: 2 });
     meta('ViewContent', { content_ids: [p.id], content_name: p.name, content_type: 'product', currency: 'USD', value: p.value });
   }
-  document.addEventListener('click', function (event) {
-    var a = event.target.closest && event.target.closest('a');
+  // A rapid repeat activation is one handoff attempt. This in-memory guard does
+  // not identify visitors, survive a reload, or turn event counts into people.
+  var lastActions = Object.create(null);
+  function firstActivation(name, key, url) {
+    var action = name + ':' + key + ':' + url.origin + url.pathname.replace(/\/+$/, '');
+    var now = Date.now();
+    if (lastActions[action] !== undefined && now - lastActions[action] >= 0 && now - lastActions[action] < 750) return false;
+    lastActions[action] = now;
+    return true;
+  }
+  function safeCommerceUrl(url) {
+    if (url.username || url.password || url.hash) return false;
+    var valid = true;
+    url.searchParams.forEach(function (value, key) {
+      if (!/^utm_(source|medium|campaign|content|term)$/.test(key)
+        || url.searchParams.getAll(key).length !== 1
+        || !window.tjbCampaign || typeof window.tjbCampaign.validLabel !== 'function'
+        || !window.tjbCampaign.validLabel(value)) valid = false;
+    });
+    return valid;
+  }
+  function activation(event) {
+    if (event.defaultPrevented) return;
+    // A middle-button auxclick opens a link; a nonprimary click or a context
+    // menu does not. Registering both types never counts one activation twice.
+    if (event.type === 'auxclick' ? event.button !== 1 : event.type !== 'click' || (typeof event.button === 'number' && event.button !== 0)) return;
+    var a = event.target && event.target.closest && event.target.closest('a');
     if (!a) return;
+    try {
+      if (window.tjbCampaign) {
+        campaign = window.tjbCampaign.current(window);
+        a.href = window.tjbCampaign.withCampaign(a.href, location.href, campaign);
+      }
+    } catch (_) {}
     var url;
     try { url = new URL(a.href, location.href); } catch (_) { return; }
     var key = a.dataset.checkout;
     var product = products[key];
-    // Toolkit buy buttons now open the store product. Older payment links still count.
-    var paymentLink = product && url.origin === 'https://site.truthjblue.com' && url.pathname === '/payment-link/' + product.payment;
-    var toolkitStore = key === 'toolkit' && url.origin === 'https://store.truthjblue.com' && url.pathname.replace(/\/+$/, '') === '/product/purpose-activation-toolkit';
-    if (product && (paymentLink || toolkitStore)) {
-      ga('begin_checkout', { currency: 'USD', value: product.value, items: [item(product)] });
+    // A store arrival is still product discovery. Only activation of the exact
+    // approved HighLevel payment link starts the checkout handoff.
+    var safe = safeCommerceUrl(url);
+    var paymentLink = product && safe && url.origin === 'https://site.truthjblue.com' && url.pathname.replace(/\/+$/, '') === '/payment-link/' + product.payment;
+    var toolkitStore = key === 'toolkit' && safe && url.origin === 'https://store.truthjblue.com' && url.pathname.replace(/\/+$/, '') === '/product/purpose-activation-toolkit';
+    if (toolkitStore && firstActivation('store_product_click', key, url)) {
+      ga('store_product_click', { currency: 'USD', value: product.value, items: [item(product)], measurement_version: 2 });
+      count('store_product_click', key);
+    }
+    if (paymentLink && firstActivation('checkout_click', key, url)) {
+      ga('begin_checkout', { currency: 'USD', value: product.value, items: [item(product)], measurement_version: 2, checkout_observation: 'handoff' });
       meta('InitiateCheckout', { content_ids: [product.id], content_name: product.name, content_type: 'product', currency: 'USD', value: product.value, num_items: 1 });
       count('checkout_click', key);
     }
@@ -101,7 +149,9 @@
       ga('ebook_download', { book_title: 'You Were Created to Serve', file_format: format });
       meta('EbookDownload', { content_name: 'You Were Created to Serve', file_format: format }, true);
     }
-  });
+  }
+  document.addEventListener('click', activation);
+  document.addEventListener('auxclick', activation);
   // The vendor embed marks leadCollected from this specific message contract.
   // The form posts the embedded_iframe_ shape only after a successful submit,
   // which is also when it shows the thank-you state. Its load-time sticky sync

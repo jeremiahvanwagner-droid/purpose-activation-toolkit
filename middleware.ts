@@ -1,4 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
+import campaign from "./public/tjb-campaign.js";
+import { TOOLKIT_GHL_PRODUCT_ID } from "./lib/links";
 
 /**
  * Host routing for the storefront.
@@ -125,7 +127,15 @@ export function middleware(req: NextRequest) {
   if (pathname.startsWith(GHL_STORE_PRODUCT_PREFIX)) {
     const id = pathname.slice(GHL_STORE_PRODUCT_PREFIX.length).replace(/\/+$/, "");
     if (GHL_ID.test(id)) {
-      return NextResponse.redirect(new URL(`/product/${id}`, STORE_ORIGIN), 301);
+      const destination = new URL(`/product/${id}`, STORE_ORIGIN);
+      // Keep the approved product route and drop variant/buyer/click-id data.
+      // Only validated campaign labels survive the legacy Toolkit redirect.
+      if (id === TOOLKIT_GHL_PRODUCT_ID) {
+        for (const [key, value] of Object.entries(campaign.read(req.url))) {
+          if (value) destination.searchParams.set(key, value);
+        }
+      }
+      return NextResponse.redirect(destination, 301);
     }
   }
 

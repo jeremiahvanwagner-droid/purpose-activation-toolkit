@@ -51,6 +51,21 @@ test("only a HighLevel product id is redirected from that shape, never an arbitr
   assert.equal(visit(WWW, "/product-details/product/not-an-id").passes, true);
 });
 
+test("legacy Toolkit redirects preserve only safe campaign labels, with the approved product route unchanged", () => {
+  const path = "/product-details/product/696d7f574f705f240b0875fd";
+  const query = "variant=696d7f574f705f3755087612&utm_source=google&utm_medium=paid&utm_campaign=toolkit-launch&email=synthetic%40example.invalid&gclid=synthetic-click&am_id=synthetic-partner";
+  for (const host of [STORE, WWW, "shop.truthjblue.com"]) {
+    const response = visit(host, `${path}?${query}`);
+    assert.equal(response.status, 301);
+    assert.equal(response.location, "https://store.truthjblue.com/product/696d7f574f705f240b0875fd?utm_source=google&utm_medium=paid&utm_campaign=toolkit-launch");
+    assert.doesNotMatch(response.location!, /variant|example.invalid|synthetic|gclid|am_id|email/);
+  }
+  for (const query of ["utm_source=email&utm_source=social", "utm_campaign=synthetic%40example.invalid", "utm_source=call-15555551234"])
+    assert.equal(visit(STORE, `${path}?${query}`).location, "https://store.truthjblue.com/product/696d7f574f705f240b0875fd");
+  assert.equal(visit(STORE, "/product-details/product/696d7e4ab83430aa974a7746?utm_source=email").location,
+    "https://store.truthjblue.com/product/696d7e4ab83430aa974a7746", "unrelated product redirects retain prior behavior");
+});
+
 test("the store host serves clean paths, and sends the prefixed form to the clean one", () => {
   assert.ok(visit(STORE, "/").rewrite?.endsWith("/store"));
   assert.ok(visit(STORE, "/books").rewrite?.endsWith("/store/books"));
