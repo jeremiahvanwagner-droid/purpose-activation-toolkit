@@ -3,18 +3,15 @@
 /**
  * The "$247 Toolkit" button.
  *
- * Exists so the two surfaces that sell the Toolkit — the marketing landing and
- * the paywall — report InitiateCheckout identically and can't drift apart, the
- * same reason the URL itself lives in lib/links.
- *
- * Checkout completes off-site on the GHL payment link, so this is the last
- * moment this app can observe. The matching Purchase has to come from GHL or
- * from the Conversions API in /api/entitlement-sync, which already sees the
- * payment record.
+ * Public marketing links distinguish a store visit from a checkout handoff.
+ * The private paywall keeps its approved direct payment link and is excluded
+ * from this public measurement. Toolkit purchases and buyer reporting remain
+ * exclusively in HighLevel; this component never sends a Purchase event.
  */
 
-import { CHECKOUT_URL, TOOLKIT_PAYMENT_LINK_ID } from "@/lib/links";
-import { CURRENCY, TOOLKIT_PRICE, track } from "@/lib/metaPixel";
+import { useEffect, useState, type MouseEvent } from "react";
+import { CHECKOUT_URL } from "@/lib/links";
+import { toolkitDestinationHref, trackToolkitAction } from "@/lib/toolkitMeasurement";
 
 export default function CheckoutLink({
   className,
@@ -25,21 +22,23 @@ export default function CheckoutLink({
   children: React.ReactNode;
   href?: string;
 }) {
+  const [destination, setDestination] = useState(href);
+  useEffect(() => { setDestination(toolkitDestinationHref(href)); }, [href]);
+  const onActivate = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.defaultPrevented || (event.type === "auxclick" ? event.button !== 1 : event.button !== 0)) return;
+    // Rebuild from the approved prop, so an earlier auto-decorated campaign
+    // cannot masquerade as an intentional destination campaign after expiry.
+    event.currentTarget.href = toolkitDestinationHref(href);
+    trackToolkitAction(event.currentTarget.href);
+  };
   return (
     <a
       className={className}
-      href={href}
+      href={destination}
       target="_blank"
       rel="noreferrer"
-      onClick={() =>
-        track("InitiateCheckout", {
-          content_name: "Purpose Activation Toolkit",
-          content_ids: [TOOLKIT_PAYMENT_LINK_ID],
-          content_type: "product",
-          value: TOOLKIT_PRICE,
-          currency: CURRENCY,
-        })
-      }
+      onClick={onActivate}
+      onAuxClick={onActivate}
     >
       {children}
     </a>

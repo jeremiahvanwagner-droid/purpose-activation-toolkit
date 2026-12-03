@@ -13,8 +13,11 @@
  * applications. Purchases themselves are recorded by HighLevel.
  */
 
+import { useEffect, useState, type MouseEvent } from "react";
 import { CURRENCY, track } from "@/lib/metaPixel";
 import { trackGoogleEcommerce } from "@/lib/ga4Ecommerce";
+import { TOOLKIT_GHL_PRODUCT_ID } from "@/lib/links";
+import { toolkitDestinationHref, trackToolkitAction } from "@/lib/toolkitMeasurement";
 
 export type CheckoutAction =
   | { kind: "buy"; href: string; label: string }
@@ -39,6 +42,13 @@ export default function CheckoutButton({
   note?: string;
   className?: string;
 }) {
+  const href = action.kind === "pending" ? "" : action.href;
+  const toolkitBuy = action.kind === "buy" && productId === TOOLKIT_GHL_PRODUCT_ID;
+  const [destination, setDestination] = useState(href);
+  useEffect(() => {
+    setDestination(toolkitBuy ? toolkitDestinationHref(href) : href);
+  }, [href, toolkitBuy]);
+
   if (action.kind === "pending") {
     return (
       <span className={`${className} st-btn-disabled`} aria-disabled="true">
@@ -48,7 +58,13 @@ export default function CheckoutButton({
     );
   }
 
-  const onClick = () => {
+  const onClick = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.defaultPrevented || (event.type === "auxclick" ? event.button !== 1 : event.button !== 0)) return;
+    if (toolkitBuy) {
+      event.currentTarget.href = toolkitDestinationHref(href);
+      trackToolkitAction(event.currentTarget.href);
+      return;
+    }
     const params = {
       content_name: productName,
       content_ids: [productId],
@@ -65,7 +81,7 @@ export default function CheckoutButton({
   };
 
   return (
-    <a className={className} href={action.href} target="_blank" rel="noreferrer" onClick={onClick}>
+    <a className={className} href={toolkitBuy ? destination : href} target="_blank" rel="noreferrer" onClick={onClick} onAuxClick={toolkitBuy ? onClick : undefined}>
       {action.label}
       {note ? <span className="st-btn-note">{note}</span> : null}
     </a>

@@ -1,4 +1,6 @@
 /** Pre-purchase ecommerce events for the existing Google tags. */
+import campaign from "../public/tjb-campaign.js";
+
 export const GA4_BRAND = "G-4TF57DLDBH";
 export const GA4_STORE = "G-JP0HS6X4S8";
 
@@ -60,11 +62,43 @@ export function ecommerceParams(product: EcommerceProduct, quantity = 1): Ecomme
 }
 
 /** A click, cart change, or completion message must never invent a purchase. */
-export type PrePurchaseEvent = "view_item" | "add_to_cart" | "begin_checkout";
-const EVENTS = new Set<string>(["view_item", "add_to_cart", "begin_checkout"]);
+export type PrePurchaseEvent = "view_item" | "add_to_cart" | "begin_checkout" | "store_product_click";
+const EVENTS = new Set<string>(["view_item", "add_to_cart", "begin_checkout", "store_product_click"]);
 type GoogleWindow = Window & {
-  gtag?: (command: "event", event: PrePurchaseEvent, params: EcommerceParams & { send_to: string }) => void;
+  gtag?: (command: "event", event: PrePurchaseEvent, params: EcommerceParams & Record<string, unknown>) => void;
 };
+
+function cleanUrl(raw: string): string {
+  try {
+    const url = new URL(raw);
+    const path = decodeURIComponent(url.pathname);
+    if (!/^https?:$/.test(url.protocol) || url.username || url.password || /[@%]/.test(path)
+      || /^\/(?:store\/)?(?:audit|blueprint|course-access|toolkit|gift|module|workbook|auth|api)(?:\/|$)/i.test(path)
+      || /^\/created-to-serve\/purchase-support(?:\/|$)/i.test(path)) return "";
+    return url.origin + url.pathname;
+  } catch {
+    return "";
+  }
+}
+
+/** Snapshot the click's public context without query strings or buyer fields. */
+function eventContext(win: Window): Record<string, unknown> {
+  const context: Record<string, unknown> = {
+    measurement_version: 2,
+    page_location: cleanUrl(win.location.href),
+    page_referrer: cleanUrl(win.document?.referrer ?? ""),
+  };
+  const labels = campaign.current(win);
+  const fields = {
+    utm_source: "campaign_source", utm_medium: "campaign_medium",
+    utm_campaign: "campaign_name", utm_content: "campaign_content", utm_term: "campaign_term",
+  } as const;
+  for (const [key, name] of Object.entries(fields)) {
+    const value = labels[key as keyof typeof fields];
+    context[name] = value || "";
+  }
+  return context;
+}
 
 /**
  * Use the already installed tag, waiting at most five seconds for its bootstrap.
@@ -80,11 +114,15 @@ export function trackGoogleEcommerce(
   const target = ecommerceMeasurementId(window.location.hostname);
   if (!target) return () => {};
   const googleWindow = window as GoogleWindow;
+  const context = {
+    ...eventContext(googleWindow),
+    ...(event === "begin_checkout" ? { checkout_observation: "handoff" } : {}),
+  };
   let attempts = 0;
   let timer: ReturnType<typeof setTimeout>;
   const send = () => {
     if (typeof googleWindow.gtag === "function") {
-      try { googleWindow.gtag("event", event, { ...params, send_to: target }); } catch { /* analytics cannot break buying */ }
+      try { googleWindow.gtag("event", event, { ...params, ...context, send_to: target }); } catch { /* analytics cannot break buying */ }
     } else if (++attempts < 20) {
       timer = setTimeout(send, 250);
     }

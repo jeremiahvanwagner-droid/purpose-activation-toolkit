@@ -50,9 +50,11 @@ test("amounts and quantities distinguish a free item from an unknown price", () 
 test("dispatch waits for the existing tag, sends once to the right property, and cancels a discarded view", async () => {
   const calls: unknown[][] = [];
   const prior = Object.getOwnPropertyDescriptor(globalThis, "window");
-  const fakeWindow: { location: { hostname: string }; gtag?: (...args: unknown[]) => void } = {
-    location: { hostname: "store.truthjblue.com" },
+  const fakeWindow: any = {
+    location: new URL("https://store.truthjblue.com/product/purpose-activation-toolkit?utm_source=email&utm_campaign=toolkit-launch"),
+    document: { referrer: "https://www.truthjblue.com/created-to-serve/toolkit?utm_source=email" },
   };
+  fakeWindow.top = fakeWindow.self = fakeWindow;
   Object.defineProperty(globalThis, "window", { configurable: true, value: fakeWindow });
   try {
     const cancel = trackGoogleEcommerce("view_item", toolkit);
@@ -60,21 +62,52 @@ test("dispatch waits for the existing tag, sends once to the right property, and
     trackGoogleEcommerce("begin_checkout", toolkit);
     await new Promise((resolve) => setTimeout(resolve, 20));
     assert.equal(calls.length, 0);
-    fakeWindow.gtag = (...args) => { calls.push(args); };
+    fakeWindow.gtag = (...args: unknown[]) => { calls.push(args); };
     await new Promise((resolve) => setTimeout(resolve, 300));
     assert.equal(calls.length, 1);
     assert.equal(calls[0][0], "event");
     assert.equal(calls[0][1], "begin_checkout");
-    const sent = calls[0][2] as { send_to: string; items: { item_id: string }[] };
+    const sent = calls[0][2] as { send_to: string; items: { item_id: string }[]; page_location: string; page_referrer: string; campaign_source: string; measurement_version: number };
     assert.equal(sent.send_to, "G-JP0HS6X4S8");
     assert.equal(sent.items[0].item_id, "696d7f574f705f3755087612");
+    assert.equal(sent.page_location, "https://store.truthjblue.com/product/purpose-activation-toolkit");
+    assert.equal(sent.page_referrer, "https://www.truthjblue.com/created-to-serve/toolkit");
+    assert.equal(sent.campaign_source, "email");
+    assert.equal(sent.measurement_version, 2);
     // Even an untyped caller cannot turn this pre-purchase lane into revenue.
     // @ts-expect-error purchase is deliberately not an accepted event
     trackGoogleEcommerce("purchase", toolkit);
-    fakeWindow.location.hostname = "localhost";
+    fakeWindow.location = new URL("http://localhost/");
     trackGoogleEcommerce("view_item", toolkit);
     await new Promise((resolve) => setTimeout(resolve, 20));
     assert.equal(calls.length, 1);
+  } finally {
+    if (prior) Object.defineProperty(globalThis, "window", prior);
+    else Reflect.deleteProperty(globalThis, "window");
+  }
+});
+
+test("store navigation has its own custom event and unsafe referrer URLs are omitted", async () => {
+  const calls: unknown[][] = [];
+  const prior = Object.getOwnPropertyDescriptor(globalThis, "window");
+  const fakeWindow: any = {
+    location: new URL("https://www.truthjblue.com/?utm_source=chatgpt&utm_medium=paid&utm_campaign=toolkit"),
+    document: { referrer: "https://www.truthjblue.com/auth/callback?token=synthetic-secret" },
+    gtag: (...args: unknown[]) => { calls.push(args); },
+  };
+  fakeWindow.top = fakeWindow.self = fakeWindow;
+  Object.defineProperty(globalThis, "window", { configurable: true, value: fakeWindow });
+  try {
+    trackGoogleEcommerce("store_product_click", toolkit);
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0][1], "store_product_click");
+    const context = calls[0][2] as Record<string, unknown>;
+    assert.equal(context.send_to, "G-4TF57DLDBH");
+    assert.equal(context.page_location, "https://www.truthjblue.com/");
+    assert.equal(context.page_referrer, "");
+    assert.equal(context.campaign_source, "chatgpt");
+    assert.doesNotMatch(JSON.stringify(calls), /synthetic-secret|token=|auth\/callback/);
   } finally {
     if (prior) Object.defineProperty(globalThis, "window", prior);
     else Reflect.deleteProperty(globalThis, "window");
