@@ -102,7 +102,7 @@ export async function getStore(): Promise<StoreData> {
 
   const items = PRODUCTS.map((meta) => {
     const product = byId.get(meta.id);
-    if (!product || !product.availableInStore) return null;
+    if (meta.hidden || !product || !product.availableInStore) return null;
     return toItem(product, meta);
   })
     .filter((x): x is StoreItem => x !== null)
@@ -142,6 +142,8 @@ export function actionWord(item: StoreItem): string {
   switch (item.meta.checkout.kind) {
     case "buy":
       // Page item 7 (Nov 12): no "instant access" for the Toolkit until the paid-access test passes.
+      // New Education Center items use their own button label (brand: no "instant access").
+      if (item.collection.key === "courses-workbooks" && item.meta.order >= 10) return item.meta.checkout.label;
       return item.id === "696d7f574f705f240b0875fd" ? item.meta.checkout.label : "Instant access";
     case "book":
     case "apply":

@@ -91,6 +91,8 @@ export type ProductMeta = {
   /** Which GHL price to display; default is the highest one-time price. */
   priceId?: string;
   priceNote?: string;
+  /** Hidden from every storefront surface until its copy is approved. */
+  hidden?: boolean;
   checkout: CheckoutAction;
   /** Small line under the checkout button. */
   note?: string;
@@ -176,6 +178,133 @@ export const PRODUCTS: ProductMeta[] = [
       "Secure checkout on HighLevel, our payments platform.",
       "Open your Blueprint at truthjblue.com/store/blueprint and sign in with the same email — it is written from your Audit answers.",
       "Read it, save it as a PDF, and walk the seven days.",
+    ],
+  },
+
+  // ── Education Center courses and collections (HELD) ─────────────────
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b11e9b450e0ed3fd5d4cee1",
+    collection: "courses-workbooks",
+    order: 10,
+    kicker: "Four workshops · one learner",
+    tagline: "One learner seat for Introduction, Epigenetics, Geopolitics and Cognitive Bias.",
+    priceId: "6b11e9b73d04320eb9b77b52",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b120cd721a48a3872d2beaf", label: "Get workshops 01–04" },
+    art: { kind: "plate", title: "From Evidence", accent: "to Eloquence 01–04", variant: 1 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b11e9b385489e9b5cf02f48",
+    collection: "courses-workbooks",
+    order: 11,
+    kicker: "Four workshops · one learner",
+    tagline: "One learner seat for Metacognition, Procrastination, Decision Making, Finance and Economics.",
+    priceId: "6b11e9b6390193d7d896f1e1",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b120d1121a48a3872d2beb0", label: "Get workshops 05–08" },
+    art: { kind: "plate", title: "From Evidence", accent: "to Eloquence 05–08", variant: 2 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b11e9ad7098833eb2124e1e",
+    collection: "courses-workbooks",
+    order: 12,
+    kicker: "Two courses · one learner",
+    tagline: "One learner seat for Raising Conscious Humans and Authority Self-Study.",
+    priceId: "6b11e9b11c81d3e093a4ee89",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b120d47906a8b62055dc60b", label: "Get both courses" },
+    art: { kind: "plate", title: "Raising", accent: "and Authority", variant: 3 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b12ea46e36cd5923ad3f9ae",
+    collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 20,
+    kicker: "Mindset Labs · self-paced",
+    tagline: "COPY NEEDED — no approved description exists",
+    priceId: "6b12ea46e36cd5923ad3f9b6",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb27906a8b62055dc8a2", label: "Get Purpose Activation" },
+    art: { kind: "plate", title: "Mindset Labs", accent: "Purpose Activation", variant: 1 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b12eae5d961ae166f52aa02",
+    collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 21,
+    kicker: "Mindset Labs · self-paced",
+    tagline: "COPY NEEDED — no approved description exists",
+    priceId: "6b12eae5d961ae166f52aa0a",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb3f906a8b62055dc8a4", label: "Get Daily Momentum" },
+    art: { kind: "plate", title: "Mindset Labs", accent: "Daily Momentum", variant: 2 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b12ea278b91e2b47913081b",
+    collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 22,
+    kicker: "Mindset Labs · self-paced",
+    tagline: "COPY NEEDED — no approved description exists",
+    priceId: "6b12ea278b91e2b479130823",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb7321a48a3872d2c148", label: "Get Confident Identity" },
+    art: { kind: "plate", title: "Mindset Labs", accent: "Confident Identity", variant: 3 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b12eae1594efff123e4e92e",
+    collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 23,
+    kicker: "Mindset Labs · self-paced",
+    tagline: "COPY NEEDED — no approved description exists",
+    priceId: "6b12eae1594efff123e4e936",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12ebac21a48a3872d2c14c", label: "Get Financial Rhythm" },
+    art: { kind: "plate", title: "Mindset Labs", accent: "Financial Rhythm", variant: 1 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
+    ],
+  },
+  {
+    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
+    id: "6b12eb00594efff123e4edd3",
+    collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 24,
+    kicker: "Mindset Labs · self-paced",
+    tagline: "COPY NEEDED — no approved description exists",
+    priceId: "6b12eb00594efff123e4eddb",
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12ebda21a48a3872d2c151", label: "Get Clear Message" },
+    art: { kind: "plate", title: "Mindset Labs", accent: "Clear Message", variant: 2 },
+    steps: [
+      "Secure checkout on HighLevel, our payments platform.",
+      "Your access details arrive by email right after purchase.",
     ],
   },
 
