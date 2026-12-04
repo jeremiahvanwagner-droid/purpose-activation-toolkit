@@ -12,7 +12,7 @@ test("the workshop page uses the approved copy, form embed, and is indexable", (
   assert.equal(html.includes("CONDITIONAL"), false);
   assert.match(html, /alt="Purpose Activation\. Free live workshop\. Tue Dec 8, 7 PM CT"/);
   assert.match(html, /<h1>Purpose Activation: a free live workshop<\/h1>/);
-  assert.match(html, /Tuesday, December 8, 7:00 PM CT, live on Microsoft Teams\. For readers of <em>You Were Created to Serve<\/em>\./);
+  assert.match(html, /Tuesday, December 8, 7:00 PM CT, live on Microsoft Teams\. Built on the ideas in <em>You Were Created to Serve<\/em>\./);
   assert.match(html, /<h2>What we'll do together:<\/h2>/);
   assert.match(html, /Work through the eBook's three movements together: identity before activity, recognizing our gifts, and serving through love\./);
   assert.match(html, /Pause for short reflection prompts\. Bring a pen and paper; nothing is shared unless you choose to\./);
