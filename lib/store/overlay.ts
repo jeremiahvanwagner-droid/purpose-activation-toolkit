@@ -91,6 +91,8 @@ export type ProductMeta = {
   /** Which GHL price to display; default is the highest one-time price. */
   priceId?: string;
   priceNote?: string;
+  /** Hidden from every storefront surface until its copy is approved. */
+  hidden?: boolean;
   checkout: CheckoutAction;
   /** Small line under the checkout button. */
   note?: string;
@@ -229,6 +231,7 @@ export const PRODUCTS: ProductMeta[] = [
     // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12ea46e36cd5923ad3f9ae",
     collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 20,
     kicker: "Mindset Labs · self-paced",
     tagline: "COPY NEEDED — no approved description exists",
@@ -244,6 +247,7 @@ export const PRODUCTS: ProductMeta[] = [
     // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eae5d961ae166f52aa02",
     collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 21,
     kicker: "Mindset Labs · self-paced",
     tagline: "COPY NEEDED — no approved description exists",
@@ -259,6 +263,7 @@ export const PRODUCTS: ProductMeta[] = [
     // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12ea278b91e2b47913081b",
     collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 22,
     kicker: "Mindset Labs · self-paced",
     tagline: "COPY NEEDED — no approved description exists",
@@ -274,6 +279,7 @@ export const PRODUCTS: ProductMeta[] = [
     // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eae1594efff123e4e92e",
     collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 23,
     kicker: "Mindset Labs · self-paced",
     tagline: "COPY NEEDED — no approved description exists",
@@ -289,6 +295,7 @@ export const PRODUCTS: ProductMeta[] = [
     // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eb00594efff123e4edd3",
     collection: "courses-workbooks",
+    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 24,
     kicker: "Mindset Labs · self-paced",
     tagline: "COPY NEEDED — no approved description exists",

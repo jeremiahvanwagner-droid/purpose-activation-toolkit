@@ -102,7 +102,7 @@ export async function getStore(): Promise<StoreData> {
 
   const items = PRODUCTS.map((meta) => {
     const product = byId.get(meta.id);
-    if (!product || !product.availableInStore) return null;
+    if (meta.hidden || !product || !product.availableInStore) return null;
     return toItem(product, meta);
   })
     .filter((x): x is StoreItem => x !== null)
