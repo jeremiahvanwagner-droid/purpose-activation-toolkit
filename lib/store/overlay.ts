@@ -130,9 +130,9 @@ export const PRODUCTS: ProductMeta[] = [
     order: 1,
     kicker: "Self-diagnostic · four domains",
     tagline:
-      "Twenty-eight honest statements across four domains of alignment and clear scoring.",
+      "Twenty-eight statements across four domains of alignment, with clear scoring.",
     checkout: { kind: "buy", href: AUDIT_CHECKOUT_URL, label: "Get the Audit" },
-    note: "Instant access · sign in with the email you use at checkout",
+    note: "Opens once your purchase is on file · sign in with the email you use at checkout",
     access: { href: PAID_AUDIT_PATH, label: "Open your Audit" },
     art: { kind: "plate", title: "Inner Alignment", accent: "Audit", variant: 1 },
     steps: [
