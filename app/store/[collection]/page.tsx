@@ -121,6 +121,23 @@ export default async function CollectionPage({ params, searchParams }: Params) {
               </div>
             </aside>
           ) : null}
+          {collection.key === "courses-workbooks" ? (
+            <aside id="beyond-the-veil" aria-labelledby="beyond-the-veil-title" style={{ marginTop: 48 }}>
+              <h2 id="beyond-the-veil-title" className="st-h2">Beyond the Veil mentorship</h2>
+              <p className="st-blurb">
+                The written curriculum begins with an orientation and continues for twelve weeks. It includes
+                reflection on identity, discernment and service, with private practices you can apply to a decision.
+              </p>
+              <p className="st-buy-note">
+                Adults can contact TJB to ask about one-to-one mentorship or the availability of recordings.
+              </p>
+              <div className="st-cta-row">
+                <a className="st-btn st-btn-ghost" href="mailto:support@truthjblue.com?subject=Beyond%20the%20Veil%20inquiry">
+                  Ask about Beyond the Veil
+                </a>
+              </div>
+            </aside>
+          ) : null}
         </div>
       </section>
 
