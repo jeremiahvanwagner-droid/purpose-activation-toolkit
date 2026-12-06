@@ -128,6 +128,9 @@ export default async function CollectionPage({ params, searchParams }: Params) {
         <div className="st-container">
           <div className="st-kicker">Keep exploring</div>
           <div className="st-cta-row">
+            {collection.key === "courses-workbooks" ? (
+              <Link className="st-btn st-btn-ghost" href={storeHref(base, "/written-courses")}>Written courses in development</Link>
+            ) : null}
             {others.map((c) => (
               <Link key={c.key} className="st-btn st-btn-ghost" href={storeHref(base, `/${c.key}`)}>
                 {c.title}
