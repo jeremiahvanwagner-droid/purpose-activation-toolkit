@@ -60,6 +60,15 @@ const STORE_PRODUCTS = [
   "mindset-labs-clear-message",
   "the-end-of-outsourced-authority-original",
   "agentic-ai-mastery",
+  "eloquence-workshop-09-neuroplasticity",
+  "eloquence-all-nine-self-study-workshops",
+  "awakening-without-losing-your-mind",
+  "consciousness-in-the-age-of-ai",
+  "energy-emotion-and-self-leadership",
+  "raising-conscious-humans",
+  "the-end-of-outsourced-authority-self-study",
+  "the-mystical-laws-made-simple",
+  "thrive-with-purpose",
   // Nov 12, 2026: Deep Dive, Ascension, Private Coaching, BTV, VIP Mastermind
   // and Strategic Partnership were taken off the store (Page item 20); their
   // product pages now 404. /audit (the free Audit) now redirects to the store.

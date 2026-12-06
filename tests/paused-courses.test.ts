@@ -103,7 +103,7 @@ test("the courses-workbooks description is unchanged", () => {
 });
 
 test("the released Education Center entries use their verified checkout and price", () => {
-  const expected = [
+  const paymentLinks = [
     ["6b11e9ab50e0ed3fd5d4cdde", 75, "6b120bb121a48a3872d2bea6"],
     ["6b11e9ac424aac86b5a10878", 69, "6b120cb421a48a3872d2bead"],
     ["6b14b5ecf1bb972072ad3b0c", 59, "6b14b68f4f5353fbf32c9ccc"],
@@ -116,8 +116,49 @@ test("the released Education Center entries use their verified checkout and pric
     ["69a3401907d78cf14e80912a", 297, "69d19164a6c96e61a845fb14"],
     ["6b12eb00594efff123e4edd3", 47, "6b12ebda21a48a3872d2c151"],
   ] as const;
+  const expected = [
+    ...paymentLinks.map(([productId, amount, link]) => ({
+      productId, amount, href: `https://site.truthjblue.com/payment-link/${link}`,
+    })),
+    {
+      productId: "6b11e9a2d46dcaf7f1b3cb8a", amount: 45,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/0c540c1d-935d-4560-97ec-dffb79bc2ac1",
+    },
+    {
+      productId: "6b11e9a1032426f2105f1a83", amount: 179,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/0d102583-a453-42c4-befa-b45a483f6e0c",
+    },
+    {
+      productId: "6b11e97a032426f2105f169d", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/0ca0bb71-cca6-481a-8583-b07811247800",
+    },
+    {
+      productId: "6b14cef2a33718cb71f95ee0", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/b9b199ea-7641-4fff-ba7f-77bb7deb2d1c",
+    },
+    {
+      productId: "6b11e97b5d627486b1649c6c", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/ccf21817-fb08-41f8-96ac-55fc3a30ddca",
+    },
+    {
+      productId: "6b11e974d46dcaf7f1b3c623", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/342149a0-5c39-4f2e-9c15-0847aba429af",
+    },
+    {
+      productId: "6b11e97b5d627486b1649c67", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/02fe1767-99f2-443b-a3d7-3997e82519c0",
+    },
+    {
+      productId: "6b11e985ecc43bb97a56c648", amount: 29,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/b9df4b4e-5aa9-431b-aef2-f0bc797d9c26",
+    },
+    {
+      productId: "6b11e97385489e9b5cf026b8", amount: 59,
+      href: "https://truthjblue.app.clientclub.net/courses/offers/91f7918c-f77f-4be8-81a3-4ec2d3f05839",
+    },
+  ];
   const urls = sitemap().map((entry) => entry.url);
-  for (const [productId, amount, link] of expected) {
+  for (const { productId, amount, href } of expected) {
     const rows = PRODUCTS.filter((product) => product.id === productId);
     assert.equal(rows.length, 1, productId);
     const [course] = rows;
@@ -127,7 +168,7 @@ test("the released Education Center entries use their verified checkout and pric
     assert.equal(course.excludeFromMetaFeed, true);
     assert.equal(course.checkout.kind, "buy");
     assert.ok("href" in course.checkout);
-    assert.equal(course.checkout.href, `https://site.truthjblue.com/payment-link/${link}`);
+    assert.equal(course.checkout.href, href);
     assert.ok(urls.includes(`https://store.truthjblue.com/product/${course.slug}`));
 
     const price: StorePrice = { id: course.priceId ?? "live-id", name: course.checkoutPriceName ?? "One learner", type: "one_time", amount, compareAt: null };
