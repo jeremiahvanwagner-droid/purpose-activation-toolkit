@@ -58,6 +58,8 @@ const STORE_PRODUCTS = [
   "mindset-labs-confident-identity",
   "mindset-labs-financial-rhythm",
   "mindset-labs-clear-message",
+  "the-end-of-outsourced-authority-original",
+  "agentic-ai-mastery",
   // Nov 12, 2026: Deep Dive, Ascension, Private Coaching, BTV, VIP Mastermind
   // and Strategic Partnership were taken off the store (Page item 20); their
   // product pages now 404. /audit (the free Audit) now redirects to the store.
