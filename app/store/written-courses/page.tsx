@@ -3,8 +3,8 @@ import Link from "next/link";
 import { STORE_URL, SUPPORT_EMAIL, storeBase, storeHref } from "@/lib/store/base";
 
 export const metadata: Metadata = {
-  title: "Written courses in development | Truth J Blue",
-  description: "Explore fourteen written course projects and contact TJB about an edition or existing access.",
+  title: "Written course directory | Truth J Blue",
+  description: "Explore fourteen completed written courses and contact Truth J Blue about individual access.",
   alternates: { canonical: `${STORE_URL}/written-courses` },
 };
 
@@ -23,8 +23,8 @@ const sections = [
     ],
   },
   {
-    heading: "Developing written courses",
-    id: "developing",
+    heading: "Divine Path Walkers written editions",
+    id: "divine-path-walkers",
     courses: [
       ["The Architecture of Consciousness (Foundation)", "Map two interpretations of an ambiguous interaction and test one against the available evidence."],
       ["Self-Mastery Without Suppression (Foundation)", "Trace an irritation from cue to thought, then rehearse an honest request, a repair and a follow-up."],
@@ -44,8 +44,8 @@ export default async function WrittenCoursesPage() {
       <header className="st-section" style={{ paddingBottom: 0 }}>
         <div className="st-container">
           <Link className="st-book-link" href={storeHref(base, "/courses-workbooks")}>← Courses &amp; Workbooks</Link>
-          <h1 className="st-h2">Written courses in development</h1>
-          <p className="st-blurb">Explore the learner project for each written edition. If you already have free or legacy access, continue using your original course or community.</p>
+          <h1 className="st-h2">Written course directory</h1>
+          <p className="st-blurb">These 14 written courses are complete. Explore the learner project for each course, then contact TJB to arrange individual access. If you already have free or legacy access, continue using your original course or community.</p>
         </div>
       </header>
       {sections.map(({ heading, id, courses }) => (
@@ -65,9 +65,9 @@ export default async function WrittenCoursesPage() {
       ))}
       <section className="st-section st-section-alt" aria-labelledby="written-course-inquiry">
         <div className="st-container">
-          <h2 className="st-h2" id="written-course-inquiry">Ask about a written course</h2>
-          <p className="st-blurb">Include the title in your message so TJB can answer questions about the edition or help with existing access.</p>
-          <a className="st-btn st-btn-ghost" href={`mailto:${SUPPORT_EMAIL}?subject=Written%20course%20inquiry`}>Contact TJB about a written course</a>
+          <h2 className="st-h2" id="written-course-inquiry">Ask about individual course access</h2>
+          <p className="st-blurb">Include the course title in your message. TJB can help you arrange individual access or find a course you already have.</p>
+          <a className="st-btn st-btn-ghost" href={`mailto:${SUPPORT_EMAIL}?subject=Written%20course%20inquiry`}>Contact TJB about course access</a>
         </div>
       </section>
     </>
