@@ -102,7 +102,7 @@ test("the courses-workbooks description is unchanged", () => {
   );
 });
 
-test("all nine Education Center entries use their verified checkout and price", () => {
+test("the released Education Center entries use their verified checkout and price", () => {
   const expected = [
     ["6b11e9ab50e0ed3fd5d4cdde", 75, "6b120bb121a48a3872d2bea6"],
     ["6b11e9ac424aac86b5a10878", 69, "6b120cb421a48a3872d2bead"],
@@ -112,6 +112,8 @@ test("all nine Education Center entries use their verified checkout and price", 
     ["6b12eae5d961ae166f52aa02", 47, "6b12eb3f906a8b62055dc8a4"],
     ["6b12ea278b91e2b47913081b", 47, "6b12eb7321a48a3872d2c148"],
     ["6b12eae1594efff123e4e92e", 47, "6b12ebac21a48a3872d2c14c"],
+    ["6997298cfc435545eac68911", 97, "699729c144f21f4ebed80e8d"],
+    ["69a3401907d78cf14e80912a", 297, "69d19164a6c96e61a845fb14"],
     ["6b12eb00594efff123e4edd3", 47, "6b12ebda21a48a3872d2c151"],
   ] as const;
   const urls = sitemap().map((entry) => entry.url);
