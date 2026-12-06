@@ -103,6 +103,24 @@ export default async function CollectionPage({ params, searchParams }: Params) {
           ) : (
             <p className="st-blurb">Nothing here just now — check back soon.</p>
           )}
+          {collection.key === "courses-workbooks" ? (
+            <aside id="growth-by-choice" aria-labelledby="growth-by-choice-title" style={{ marginTop: 48 }}>
+              <p className="st-kicker">Adult-facilitated afterschool pilot</p>
+              <h2 id="growth-by-choice-title" className="st-h2">Growth by Choice — The Library Decision</h2>
+              <p className="st-blurb">
+                In four sessions of 30 to 35 minutes, learners build an evidence card, compare two groups,
+                check a memorable story and deliver a one-minute briefing to a librarian.
+              </p>
+              <p className="st-buy-note">
+                A family or afterschool facilitator can contact TJB to discuss the participating site and adult supervision.
+              </p>
+              <div className="st-cta-row">
+                <a className="st-btn st-btn-ghost" href="mailto:support@truthjblue.com?subject=Growth%20by%20Choice%20facilitator%20inquiry">
+                  Ask about hosting a supervised pilot
+                </a>
+              </div>
+            </aside>
+          ) : null}
         </div>
       </section>
 
