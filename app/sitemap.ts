@@ -49,6 +49,15 @@ const STORE_PRODUCTS = [
   "purpose-activation-toolkit",
   "inner-alignment-audit",
   "divine-alignment-blueprint",
+  "three-mini-courses",
+  "thrive-and-energy",
+  "first-step-through-the-veil-self-study",
+  "inner-work-integration-course",
+  "mindset-labs-purpose-activation",
+  "mindset-labs-daily-momentum",
+  "mindset-labs-confident-identity",
+  "mindset-labs-financial-rhythm",
+  "mindset-labs-clear-message",
   // Nov 12, 2026: Deep Dive, Ascension, Private Coaching, BTV, VIP Mastermind
   // and Strategic Partnership were taken off the store (Page item 20); their
   // product pages now 404. /audit (the free Audit) now redirects to the store.

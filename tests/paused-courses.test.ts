@@ -1,16 +1,16 @@
 /**
- * The two courses paused on 2026-11-01 must stay out of every path that does
- * not ask HighLevel: the committed catalog snapshot, the store overlay, and
- * the static sitemap. /api/meta-feed is built from the same join as the
- * storefront (getStore), so a product that join drops cannot appear in the feed.
+ * Legacy links and the old First Step product stay retired. The new offers
+ * require a verified live GHL price before the storefront can show them.
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import sitemap from "../app/sitemap.ts";
+import { selectStorePrice } from "../lib/store/price.ts";
+import type { StorePrice } from "../lib/store/ghl.ts";
 import { COLLECTIONS, PRODUCTS } from "../lib/store/overlay.ts";
 
-const PAUSED = [
+const RETIRED = [
   {
     id: "699f939f4346b061ac834235",
     slug: "inner-work-integration-course-47",
@@ -50,17 +50,19 @@ function fallbackShelf(catalog: Snap[]) {
   });
 }
 
-test("the snapshot fallback cannot show or sell the paused courses", () => {
+test("the snapshot cannot sell the old course offers", () => {
   const catalog = snapshotCatalog();
   const shelf = fallbackShelf(catalog);
   const overlay = readFileSync("lib/store/overlay.ts", "utf8");
 
-  for (const course of PAUSED) {
+  for (const course of RETIRED) {
     const row = catalog.find((p) => p.id === course.id);
     assert.ok(row, course.id);
     assert.equal(row.availableInStore, false, course.name);
     assert.equal(row.prices?.[0]?.amount, course.amount, `${course.name} price`);
-    assert.equal(PRODUCTS.some((p) => p.id === course.id), false, course.name);
+    if (course.name === "First Step Through the Veil") {
+      assert.equal(PRODUCTS.some((p) => p.id === course.id), false, course.name);
+    }
     assert.equal(overlay.includes(course.paymentLink), false, course.paymentLink);
     assert.equal(
       shelf.some((item) => item.id === course.id || item.slug === course.slug || item.name === course.name),
@@ -77,10 +79,10 @@ test("the snapshot fallback cannot show or sell the paused courses", () => {
   assert.ok(shelf.some((item) => item.id === "699fa003a14ffb50139b4b55"), "Divine Alignment Blueprint stays on the fallback shelf");
 });
 
-test("the sitemap does not list the paused course pages on either host", () => {
+test("the static sitemap omits legacy product addresses", () => {
   const urls = sitemap().map((entry) => entry.url);
-  for (const course of PAUSED) {
-    assert.equal(urls.some((url) => url.includes(course.slug)), false, course.slug);
+  for (const course of RETIRED) {
+    assert.equal(urls.some((url) => url.endsWith(`/product/${course.slug}`)), false, course.slug);
   }
   assert.ok(urls.includes("https://store.truthjblue.com/product/purpose-activation-toolkit"));
   assert.ok(urls.includes("https://store.truthjblue.com/courses-workbooks"));
@@ -98,4 +100,44 @@ test("the courses-workbooks description is unchanged", () => {
     courses.blurb,
     "Self-paced work you can begin this week — short, guided, and built to be lived rather than read.",
   );
+});
+
+test("all nine Education Center entries use their verified checkout and price", () => {
+  const expected = [
+    ["6b11e9ab50e0ed3fd5d4cdde", 75, "6b120bb121a48a3872d2bea6"],
+    ["6b11e9ac424aac86b5a10878", 69, "6b120cb421a48a3872d2bead"],
+    ["6b14b5ecf1bb972072ad3b0c", 59, "6b14b68f4f5353fbf32c9ccc"],
+    ["699f939f4346b061ac834235", 47, "6b14acd9f1ebd38419e7a9b7"],
+    ["6b12ea46e36cd5923ad3f9ae", 47, "6b12eb27906a8b62055dc8a2"],
+    ["6b12eae5d961ae166f52aa02", 47, "6b12eb3f906a8b62055dc8a4"],
+    ["6b12ea278b91e2b47913081b", 47, "6b12eb7321a48a3872d2c148"],
+    ["6b12eae1594efff123e4e92e", 47, "6b12ebac21a48a3872d2c14c"],
+    ["6b12eb00594efff123e4edd3", 47, "6b12ebda21a48a3872d2c151"],
+  ] as const;
+  const urls = sitemap().map((entry) => entry.url);
+  for (const [productId, amount, link] of expected) {
+    const rows = PRODUCTS.filter((product) => product.id === productId);
+    assert.equal(rows.length, 1, productId);
+    const [course] = rows;
+    assert.equal(course.collection, "courses-workbooks");
+    assert.ok(!course.hidden && !course.tagline.includes("COPY NEEDED"));
+    assert.equal(course.checkoutUsd, amount);
+    assert.equal(course.excludeFromMetaFeed, true);
+    assert.equal(course.checkout.kind, "buy");
+    assert.ok("href" in course.checkout);
+    assert.equal(course.checkout.href, `https://site.truthjblue.com/payment-link/${link}`);
+    assert.ok(urls.includes(`https://store.truthjblue.com/product/${course.slug}`));
+
+    const price: StorePrice = { id: course.priceId ?? "live-id", name: course.checkoutPriceName ?? "One learner", type: "one_time", amount, compareAt: null };
+    assert.equal(selectStorePrice([price], course), price);
+    assert.equal(selectStorePrice([], course), null);
+    assert.equal(selectStorePrice([{ ...price, amount: 247 }], course), null);
+    assert.equal(selectStorePrice([{ ...price, type: "recurring" }], course), null);
+    if (course.priceId) {
+      assert.equal(selectStorePrice([{ ...price, id: "another-price" }], course), null);
+    } else {
+      assert.equal(selectStorePrice([{ ...price, name: "another-price" }], course), null);
+      assert.equal(selectStorePrice([price, { ...price, id: "second-option" }], course), null);
+    }
+  }
 });

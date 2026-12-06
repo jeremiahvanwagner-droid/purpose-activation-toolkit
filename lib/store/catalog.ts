@@ -6,6 +6,7 @@
  * settled here, once.
  */
 
+import { selectStorePrice } from "./price";
 import type { ArtSpec } from "@/components/store/ProductArt";
 import { getCatalog, sanitizeHtml, type StorePrice, type StoreProduct } from "./ghl";
 import {
@@ -48,18 +49,6 @@ export type StoreData = {
 
 const RETIRED_NAME = /scorecard/i;
 
-function pickPrice(product: StoreProduct, meta: ProductMeta): StorePrice | null {
-  if (meta.priceId) {
-    const chosen = product.prices.find((p) => p.id === meta.priceId);
-    if (chosen) return chosen;
-  }
-  // Default: the full one-time price. A product with a payment plan carries
-  // that plan as a second, smaller price; the card must never lead with it.
-  const oneTime = product.prices.filter((p) => p.type === "one_time");
-  if (!oneTime.length) return product.prices[0] ?? null;
-  return oneTime.reduce((best, p) => (p.amount > best.amount ? p : best), oneTime[0]);
-}
-
 function resolveArt(product: StoreProduct, meta: ProductMeta, collection: Collection): ArtSpec {
   if (meta.art.kind === "photo" && product.image) {
     return { kind: "photo", src: product.image, alt: product.name, position: meta.art.position };
@@ -81,7 +70,8 @@ function resolveDescription(product: StoreProduct, meta: ProductMeta): string {
 function toItem(product: StoreProduct, meta: ProductMeta): StoreItem | null {
   const collection = COLLECTIONS.find((c) => c.key === meta.collection);
   if (!collection) return null;
-  const price = pickPrice(product, meta);
+  const price = selectStorePrice(product.prices, meta);
+  if (meta.checkoutUsd !== undefined && !price) return null;
   return {
     id: product.id,
     name: product.name,
