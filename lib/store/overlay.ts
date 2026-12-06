@@ -12,6 +12,7 @@
  * struck-through anchors, and the retired assessment name never appears.
  */
 
+import { courseAccessHref } from "./course-access";
 import type { CheckoutAction } from "@/components/store/CheckoutButton";
 import { AUDIT_CHECKOUT_URL, BLUEPRINT_CHECKOUT_URL, CHECKOUT_URL, PAID_AUDIT_PATH, PAID_BLUEPRINT_PATH } from "@/lib/links";
 
@@ -91,6 +92,12 @@ export type ProductMeta = {
   /** Which GHL price to display; default is the highest one-time price. */
   priceId?: string;
   priceNote?: string;
+  /** Only display this checkout when its selected GHL price matches the verified one-time amount. */
+  checkoutUsd?: number;
+  /** Exact GHL price name when a single-price product has no recorded price ID. */
+  checkoutPriceName?: string;
+  /** These Store listings have a separate release decision for advertising. */
+  excludeFromMetaFeed?: boolean;
   /** Hidden from every storefront surface until its copy is approved. */
   hidden?: boolean;
   checkout: CheckoutAction;
@@ -106,6 +113,11 @@ export type ProductMeta = {
   description?: string;
   steps: [string, string, string] | [string, string];
 };
+
+const COURSE_STEPS: [string, string] = [
+  "Complete the one-time checkout on HighLevel.",
+  "Sign in to the TJB course portal with the email address you used at checkout to open your course library.",
+];
 
 const STEPS_BOOK: [string, string, string] = [
   "Choose a time that suits you on the calendar.",
@@ -181,9 +193,8 @@ export const PRODUCTS: ProductMeta[] = [
     ],
   },
 
-  // ── Education Center courses and collections (HELD) ─────────────────
+  // ── Education Center courses and collections ─────────────────
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b11e9b450e0ed3fd5d4cee1",
     collection: "courses-workbooks",
     order: 10,
@@ -198,7 +209,6 @@ export const PRODUCTS: ProductMeta[] = [
     ],
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b11e9b385489e9b5cf02f48",
     collection: "courses-workbooks",
     order: 11,
@@ -213,7 +223,6 @@ export const PRODUCTS: ProductMeta[] = [
     ],
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b11e9ad7098833eb2124e1e",
     collection: "courses-workbooks",
     order: 12,
@@ -228,84 +237,150 @@ export const PRODUCTS: ProductMeta[] = [
     ],
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
-    id: "6b12ea46e36cd5923ad3f9ae",
+    id: "6b11e9ab50e0ed3fd5d4cdde",
+    slug: "three-mini-courses",
     collection: "courses-workbooks",
-    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
+    order: 13,
+    kicker: "Three mini-courses · one learner",
+    tagline: "Practice staying grounded, responding to strong emotions and applying spiritual principles to daily decisions.",
+    description: "<p>This collection includes three complete mini-courses.</p><ul><li>Awakening Without Losing Your Mind</li><li>Energy, Emotion, and Self-Leadership</li><li>The Mystical Laws Made Simple</li></ul><p>Work through four teaching chapters in each course, then apply the ideas to the course exercises and assessment.</p>",
+    priceId: "6b11e9af5d627486b164a461",
+    checkoutUsd: 75,
+    priceNote: "One-time payment · one learner",
+    excludeFromMetaFeed: true,
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b120bb121a48a3872d2bea6", label: "Get the three mini-courses" },
+    art: { kind: "plate", title: "Three", accent: "Mini-Courses", variant: 1 },
+    steps: COURSE_STEPS,
+  },
+  {
+    id: "6b11e9ac424aac86b5a10878",
+    slug: "thrive-and-energy",
+    collection: "courses-workbooks",
+    order: 14,
+    kicker: "Two courses · one learner",
+    tagline: "Build a plan for a purpose-driven goal and practice choosing a response when a setback interrupts it.",
+    description: "<p>Thrive with Purpose includes 23 guided teaching chapters and a case-based exam. Energy, Emotion, and Self-Leadership adds four chapters on noticing a cue, interpreting what happened and choosing a response.</p><p>Both courses open in the same TJB course library.</p>",
+    priceId: "6b11e9b025d373c503f8952c",
+    checkoutUsd: 69,
+    priceNote: "One-time payment · one learner",
+    excludeFromMetaFeed: true,
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b120cb421a48a3872d2bead", label: "Get Thrive and Energy" },
+    art: { kind: "plate", title: "Thrive", accent: "and Energy", variant: 2 },
+    steps: COURSE_STEPS,
+  },
+  {
+    id: "6b14b5ecf1bb972072ad3b0c",
+    slug: "first-step-through-the-veil-self-study",
+    collection: "courses-workbooks",
+    order: 15,
+    kicker: "Guided self-study · one learner",
+    tagline: "Use a short reflection to choose one action and observe what happens when you take it.",
+    description: "<p>First Step Through the Veil uses everyday situations to help you distinguish what you noticed, what you made of it and what you can do next. Follow six captioned teaching chapters, record your response in the practice materials and try the knowledge check.</p>",
+    checkoutUsd: 59,
+    checkoutPriceName: "First Step Self-Study · one learner",
+    priceNote: "One-time payment · one learner",
+    excludeFromMetaFeed: true,
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b14b68f4f5353fbf32c9ccc", label: "Get First Step Through the Veil" },
+    access: { href: courseAccessHref("first-step"), label: "Get course access help" },
+    art: { kind: "plate", title: "First Step", accent: "Through the Veil", variant: 3 },
+    steps: COURSE_STEPS,
+  },
+  {
+    id: "699f939f4346b061ac834235",
+    slug: "inner-work-integration-course",
+    collection: "courses-workbooks",
+    order: 16,
+    kicker: "Guided self-study · one learner",
+    tagline: "Use nine everyday situations to practice separating what you observed from how you interpreted it.",
+    description: "<p>Each chapter pairs a captioned teaching example with a written practice. Use the workbook to notice a recurring pattern, try a different response and record the result. Apply the distinction between observation and interpretation in the course assessment.</p>",
+    priceId: "699f939f4346b0658483423a",
+    checkoutUsd: 47,
+    priceNote: "One-time payment · one learner",
+    excludeFromMetaFeed: true,
+    checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b14acd9f1ebd38419e7a9b7", label: "Get the Inner-Work course" },
+    access: { href: courseAccessHref("inner-work"), label: "Get course access help" },
+    art: { kind: "plate", title: "Inner-Work", accent: "Integration", variant: 1 },
+    steps: COURSE_STEPS,
+  },
+  {
+    id: "6b12ea46e36cd5923ad3f9ae",
+    slug: "mindset-labs-purpose-activation",
+    collection: "courses-workbooks",
     order: 20,
-    kicker: "Mindset Labs · self-paced",
-    tagline: "COPY NEEDED — no approved description exists",
+    kicker: "Mindset Labs · 21 days",
+    tagline: "Write a purpose statement and test it against two commitments over 21 days.",
+    description: "<p>Map how you spend your time, choose two commitments and use what happens to revise your purpose statement.</p><p>Seven self-paced modules include captioned teaching videos, a fillable workbook, a final project and a 14-case exam.</p>",
+    priceNote: "One-time payment · one learner",
+    checkoutUsd: 47,
+    excludeFromMetaFeed: true,
     priceId: "6b12ea46e36cd5923ad3f9b6",
     checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb27906a8b62055dc8a2", label: "Get Purpose Activation" },
     art: { kind: "plate", title: "Mindset Labs", accent: "Purpose Activation", variant: 1 },
-    steps: [
-      "Secure checkout on HighLevel, our payments platform.",
-      "Your access details arrive by email right after purchase.",
-    ],
+    steps: COURSE_STEPS,
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eae5d961ae166f52aa02",
+    slug: "mindset-labs-daily-momentum",
     collection: "courses-workbooks",
-    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 21,
-    kicker: "Mindset Labs · self-paced",
-    tagline: "COPY NEEDED — no approved description exists",
+    kicker: "Mindset Labs · 14 days",
+    tagline: "Track five days of energy and build a routine you can restart after an interruption.",
+    description: "<p>Record your energy across a working week, try a schedule that fits and write a restart plan for a disrupted day.</p><p>Seven self-paced modules include captioned teaching videos, a fillable workbook, a final project and a 14-case exam.</p>",
+    priceNote: "One-time payment · one learner",
+    checkoutUsd: 47,
+    excludeFromMetaFeed: true,
     priceId: "6b12eae5d961ae166f52aa0a",
     checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb3f906a8b62055dc8a4", label: "Get Daily Momentum" },
     art: { kind: "plate", title: "Mindset Labs", accent: "Daily Momentum", variant: 2 },
-    steps: [
-      "Secure checkout on HighLevel, our payments platform.",
-      "Your access details arrive by email right after purchase.",
-    ],
+    steps: COURSE_STEPS,
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12ea278b91e2b47913081b",
+    slug: "mindset-labs-confident-identity",
     collection: "courses-workbooks",
-    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 22,
-    kicker: "Mindset Labs · self-paced",
-    tagline: "COPY NEEDED — no approved description exists",
+    kicker: "Mindset Labs · 21 days",
+    tagline: "Use evidence from your own life to rehearse for one event and write a 200-word identity statement.",
+    description: "<p>Collect examples, rehearse for a specific situation and test the statement you write against what you actually did.</p><p>Seven self-paced modules include captioned teaching videos, a fillable workbook, a final project and a 14-case exam.</p>",
+    priceNote: "One-time payment · one learner",
+    checkoutUsd: 47,
+    excludeFromMetaFeed: true,
     priceId: "6b12ea278b91e2b479130823",
     checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12eb7321a48a3872d2c148", label: "Get Confident Identity" },
     art: { kind: "plate", title: "Mindset Labs", accent: "Confident Identity", variant: 3 },
-    steps: [
-      "Secure checkout on HighLevel, our payments platform.",
-      "Your access details arrive by email right after purchase.",
-    ],
+    steps: COURSE_STEPS,
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eae1594efff123e4e92e",
+    slug: "mindset-labs-financial-rhythm",
     collection: "courses-workbooks",
-    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 23,
-    kicker: "Mindset Labs · self-paced",
-    tagline: "COPY NEEDED — no approved description exists",
+    kicker: "Mindset Labs · 30 days",
+    tagline: "Build a cash-flow calendar, set reserve targets and write a five-year financial rhythm statement.",
+    description: "<p>Use a 90-day spending review to map recurring commitments, plan reserves and choose a routine for reviewing your numbers.</p><p>Seven self-paced modules include captioned teaching videos, a fillable workbook, a final project and a 14-case exam.</p>",
+    priceNote: "One-time payment · one learner",
+    checkoutUsd: 47,
+    excludeFromMetaFeed: true,
     priceId: "6b12eae1594efff123e4e936",
     checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12ebac21a48a3872d2c14c", label: "Get Financial Rhythm" },
     art: { kind: "plate", title: "Mindset Labs", accent: "Financial Rhythm", variant: 1 },
-    steps: [
-      "Secure checkout on HighLevel, our payments platform.",
-      "Your access details arrive by email right after purchase.",
-    ],
+    steps: COURSE_STEPS,
   },
   {
-    // HELD — waiting on Truth (see store-connect-report.md). Do not deploy until he says yes.
     id: "6b12eb00594efff123e4edd3",
+    slug: "mindset-labs-clear-message",
     collection: "courses-workbooks",
-    hidden: true, // copy not approved yet (LOGOS drafting for Truth)
     order: 24,
-    kicker: "Mindset Labs · self-paced",
-    tagline: "COPY NEEDED — no approved description exists",
+    kicker: "Mindset Labs · 14 days",
+    tagline: "Test a core message and adapt it into a brand story, a content calendar and three sales touchpoints.",
+    description: "<p>Try a short introduction with your intended audience, revise it using what they understood and plan a month of communication.</p><p>Seven self-paced modules include captioned teaching videos, a fillable workbook, a final project and a 14-case exam.</p>",
+    priceNote: "One-time payment · one learner",
+    checkoutUsd: 47,
+    excludeFromMetaFeed: true,
     priceId: "6b12eb00594efff123e4eddb",
     checkout: { kind: "buy", href: "https://site.truthjblue.com/payment-link/6b12ebda21a48a3872d2c151", label: "Get Clear Message" },
     art: { kind: "plate", title: "Mindset Labs", accent: "Clear Message", variant: 2 },
-    steps: [
-      "Secure checkout on HighLevel, our payments platform.",
-      "Your access details arrive by email right after purchase.",
-    ],
+    steps: COURSE_STEPS,
   },
 
   // ── Programs & mentorship ───────────────────────────────────────────────

@@ -100,7 +100,7 @@ function money(amount: number): string {
 }
 
 function itemRow(item: StoreItem): string[] | null {
-  if (item.amount === null) return null;
+  if (item.amount === null || item.meta.excludeFromMetaFeed) return null;
   const image = item.art.kind === "plate" ? `${FEED_ART_URL}/${item.slug}.png` : item.image;
   if (!image) return null;
   return [
