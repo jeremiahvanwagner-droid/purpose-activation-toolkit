@@ -92,6 +92,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // The Amazon storefront's lists (app/store/recommended). Canonical on the
     // store host; its links are rel="sponsored", the page itself is ours.
     { url: `${STORE_URL}/recommended` },
+    { url: `${STORE_URL}/written-courses` },
     ...printBooks.map((b) => ({ url: printBookUrl(b) })),
   ];
 }

@@ -211,6 +211,10 @@
 .st-book-title { font-family: var(--serif); font-size: 0.98rem; line-height: 1.2; min-height: 2.4em; }
 .st-book-link { font-size: 0.72rem; color: var(--slate); }
 .st-book-list { display: grid; gap: 26px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+
+.st-written-courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.75rem 3rem; margin: 2rem 0 0; }
+.st-written-courses dt { font-family: var(--serif); font-size: 1.25rem; line-height: 1.3; }
+.st-written-courses dd { margin: .4rem 0 0; max-width: 52ch; color: var(--ink-soft); line-height: 1.6; }
 .st-book-row { display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: start; text-decoration: none; color: inherit; }
 .st-book-row .st-book-cover { border-radius: 6px; }
 .st-book-row p { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.55; margin: 6px 0 8px; }
