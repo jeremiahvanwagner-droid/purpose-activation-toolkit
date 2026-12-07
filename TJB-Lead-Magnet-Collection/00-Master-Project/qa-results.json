@@ -1,0 +1,1488 @@
+{
+  "lms": {
+    "LM-01": {
+      "code": "LM-01",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 3 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2317 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2304 words"
+        },
+        {
+          "name": "Links: 7 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 13,
+      "pages_print": 11,
+      "spelling_unknown": [],
+      "words": 1810
+    },
+    "LM-02": {
+      "code": "LM-02",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 3 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (14 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2353 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2338 words"
+        },
+        {
+          "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 14,
+      "pages_print": 12,
+      "spelling_unknown": [],
+      "words": 1479
+    },
+    "LM-03": {
+      "code": "LM-03",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 5 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2000 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1964 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 12,
+      "pages_print": 9,
+      "spelling_unknown": [],
+      "words": 1131
+    },
+    "LM-04": {
+      "code": "LM-04",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": false,
+          "detail": "Research-Brief.md:13"
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 4 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2019 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1986 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": "psychometrically"
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: cure/treat/diagnos (check context): Research-Brief.md:13"
+      ],
+      "pages_digital": 12,
+      "pages_print": 9,
+      "spelling_unknown": [
+        "psychometrically"
+      ],
+      "words": 1298
+    },
+    "LM-05": {
+      "code": "LM-05",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 5 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2475 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "2497 words"
+        },
+        {
+          "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 13,
+      "pages_print": 12,
+      "spelling_unknown": [],
+      "words": 1028
+    },
+    "LM-06": {
+      "code": "LM-06",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": false,
+          "detail": "LM-06-Five-Indicators-of-Inner-Misalignment.md:23; Research-Brief.md:39"
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 2 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1869 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1830 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": "multicomponent"
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: cure/treat/diagnos (check context): LM-06-Five-Indicators-of-Inner-Misalignment.md:23; Research-Brief.md:39"
+      ],
+      "pages_digital": 13,
+      "pages_print": 10,
+      "spelling_unknown": [
+        "multicomponent"
+      ],
+      "words": 1427
+    },
+    "LM-07": {
+      "code": "LM-07",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": false,
+          "detail": "Research-Brief.md:21"
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 3 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1880 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1863 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: cure/treat/diagnos (check context): Research-Brief.md:21"
+      ],
+      "pages_digital": 12,
+      "pages_print": 10,
+      "spelling_unknown": [],
+      "words": 1097
+    },
+    "LM-08": {
+      "code": "LM-08",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 2 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1605 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1585 words"
+        },
+        {
+          "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 13,
+      "pages_print": 11,
+      "spelling_unknown": [],
+      "words": 1118
+    },
+    "LM-09": {
+      "code": "LM-09",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 4 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1833 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1829 words"
+        },
+        {
+          "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [],
+      "pages_digital": 12,
+      "pages_print": 11,
+      "spelling_unknown": [],
+      "words": 1145
+    },
+    "LM-10": {
+      "code": "LM-10",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": false,
+          "detail": "Research-Brief.md:13"
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 2 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1895 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1871 words"
+        },
+        {
+          "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: cure/treat/diagnos (check context): Research-Brief.md:13"
+      ],
+      "pages_digital": 11,
+      "pages_print": 9,
+      "spelling_unknown": [],
+      "words": 1260
+    },
+    "LM-11": {
+      "code": "LM-11",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": false,
+          "detail": "Marketing-Package.md:6"
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 2 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1600 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1588 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": ""
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: cure/treat/diagnos (check context): Marketing-Package.md:6"
+      ],
+      "pages_digital": 10,
+      "pages_print": 9,
+      "spelling_unknown": [],
+      "words": 1116
+    },
+    "LM-12": {
+      "code": "LM-12",
+      "checks": [
+        {
+          "name": "All required deliverables present",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: journey (use 'adventure')",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'self-help' (internal term only)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'dear reader' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: cross / crucifix imagery word",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: income / get-rich claim",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: dollar amount (no prices without approval)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: guarantee (check context)",
+          "pass": false,
+          "detail": "Social-Media-Set.md:10"
+        },
+        {
+          "name": "Term scan: cure/treat/diagnos (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'karma' / 'Aquarian' (retired)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Purpose Activation Blueprint' (unverified product)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Brock Hamilton' (unverified bio)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Term scan: 'free' price statements need approval (check context)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Scripture: 2 passages resolved from verified WEB cache and present in PDF",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Digital: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1881 words"
+        },
+        {
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "pass": true,
+          "detail": "tagged=True title=True unembedded=0"
+        },
+        {
+          "name": "Print: text is extractable (accessibility)",
+          "pass": true,
+          "detail": "1871 words"
+        },
+        {
+          "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "Spelling: no unknown lowercase words",
+          "pass": true,
+          "detail": "proteges"
+        }
+      ],
+      "blockers": [],
+      "warnings": [
+        "Term scan: guarantee (check context): Social-Media-Set.md:10"
+      ],
+      "pages_digital": 11,
+      "pages_print": 10,
+      "spelling_unknown": [
+        "proteges"
+      ],
+      "words": 1326
+    }
+  },
+  "contrast": [
+    {
+      "fg": "#081F3A",
+      "bg": "#FFFFFF",
+      "ratio": 16.57,
+      "min": 7,
+      "use": "Body headings (Imperial Blue on white)",
+      "pass": true
+    },
+    {
+      "fg": "#0A0D14",
+      "bg": "#FFFFFF",
+      "ratio": 19.43,
+      "min": 7,
+      "use": "Body text (Veil Black on white)",
+      "pass": true
+    },
+    {
+      "fg": "#F5F7FA",
+      "bg": "#081F3A",
+      "ratio": 15.44,
+      "min": 7,
+      "use": "Cover text (Sacred White on Imperial Blue)",
+      "pass": true
+    },
+    {
+      "fg": "#C9A24D",
+      "bg": "#081F3A",
+      "ratio": 6.91,
+      "min": 4.5,
+      "use": "Gold on Imperial Blue (cover accents)",
+      "pass": true
+    },
+    {
+      "fg": "#7A5C14",
+      "bg": "#FFFFFF",
+      "ratio": 6.23,
+      "min": 4.5,
+      "use": "Gold-ink on white (kickers)",
+      "pass": true
+    },
+    {
+      "fg": "#4B5059",
+      "bg": "#FFFFFF",
+      "ratio": 8.11,
+      "min": 4.5,
+      "use": "Gray-ink on white (footers/fine print)",
+      "pass": true
+    },
+    {
+      "fg": "#7A5C14",
+      "bg": "#F7F0DE",
+      "ratio": 5.48,
+      "min": 4.5,
+      "use": "Gold-ink on gold-tint (box titles)",
+      "pass": true
+    },
+    {
+      "fg": "#4B5059",
+      "bg": "#EEF1F5",
+      "ratio": 7.15,
+      "min": 4.5,
+      "use": "Gray-ink on tint (notes)",
+      "pass": true
+    },
+    {
+      "fg": "#B7BEC9",
+      "bg": "#081F3A",
+      "ratio": 8.85,
+      "min": 4.5,
+      "use": "Cover footer text",
+      "pass": true
+    }
+  ]
+}
