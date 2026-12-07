@@ -143,7 +143,7 @@ You do not have to feel ready. You do not have to be consistent every day. You o
 **Take your next step.** The Inner Alignment Audit helps you see where to focus: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a guided path, explore the Purpose Activation Toolkit, four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? *Journal of Personality and Social Psychology, 79*(6), 995–1006.
 - Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving Decisions About Health, Wealth, and Happiness.* Yale University Press.

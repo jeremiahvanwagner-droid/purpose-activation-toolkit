@@ -183,7 +183,7 @@ Five days will not change a lifetime of habits. They will show you that the gap 
 **If you would like a guided next step:** the Inner Alignment Audit helps you see where your inner life is aligned and where it is under tension: [truthjblue.com/audit](https://www.truthjblue.com/audit). For structured practice with nine everyday situations, see the *Inner-Work Integration Course* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Kross, E., Bruehlman-Senecal, E., Park, J., Burson, A., Dougherty, A., Shablack, H., Bremner, R., Moser, J., & Ayduk, O. (2014). Self-talk as a regulatory mechanism: How you do it matters. *Journal of Personality and Social Psychology, 106*(2), 304–324.
 - Pennebaker, J. W., & Beall, S. K. (1986). Confronting a traumatic event: Toward an understanding of inhibition and disease. *Journal of Abnormal Psychology, 95*(3), 274–281.

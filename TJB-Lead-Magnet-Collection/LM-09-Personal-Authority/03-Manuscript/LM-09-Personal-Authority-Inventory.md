@@ -157,7 +157,7 @@ Decisions improve when we decide *how* we will decide before emotions run high. 
 **Go deeper.** The Inner Alignment Audit can help you see where inner tension may be affecting how you decide: [truthjblue.com/audit](https://www.truthjblue.com/audit). For structured practice in making and explaining a decision, see *The End of Outsourced Authority* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - French, J. R. P., & Raven, B. (1959). The bases of social power. In D. Cartwright (Ed.), *Studies in Social Power* (pp. 150–167). University of Michigan.
 - Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist, 55*(1), 68–78.

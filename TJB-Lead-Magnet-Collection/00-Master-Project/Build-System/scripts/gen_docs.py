@@ -403,7 +403,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 {chk}
 
 ## Visual inspection
-Every page of the Digital and Print PDFs was rendered at 60 dpi to contact sheets and reviewed. Digital pages: {r.get('pages_digital','?')}. Print pages: {r.get('pages_print','?')}.
+Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: {r.get('pages_digital','?')}. Print pages: {r.get('pages_print','?')}.
 
 {v.get('notes','*(Visual notes to be entered after inspection.)*')}
 

@@ -157,7 +157,7 @@ Honest questions can feel heavy. They are meant to be paired with kindness. Look
 **Go one step further.** The Inner Alignment Audit gives you a structured picture of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). If your seven answers pointed to purpose, the free eBook *You Were Created to Serve* is a good next read: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Reynolds, T. J., & Gutman, J. (1988). Laddering theory, method, analysis, and interpretation. *Journal of Advertising Research, 28*(1), 11–31.
 - Kross, E., et al. (2014). Self-talk as a regulatory mechanism: How you do it matters. *Journal of Personality and Social Psychology, 106*(2), 304–324.

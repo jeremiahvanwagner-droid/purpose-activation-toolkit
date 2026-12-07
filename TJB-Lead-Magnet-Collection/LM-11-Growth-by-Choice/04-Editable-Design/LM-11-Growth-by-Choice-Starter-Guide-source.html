@@ -69,9 +69,10 @@ body{margin:0;font-family:var(--serif);color:var(--black);background:#fff;
 .copy a{color:var(--blue)}
 
 /* ───────── Headings ───────── */
-.main h1{break-after:avoid;font:700 21pt/1.15 var(--serif);color:var(--blue);margin:0 0 .14in;padding-top:.04in;break-before:page;
+.main h1{break-after:avoid;break-inside:avoid;font:700 21pt/1.15 var(--serif);color:var(--blue);margin:0 0 .14in;padding-top:.04in;break-before:auto;margin-top:.42in;
   border-top:3px solid var(--gold);padding-top:.18in}
-.main h1:first-child,.main h1.nobreak{break-before:auto}
+.main h1:first-child,.main h1.nobreak{margin-top:0}
+.main h1.pb{break-before:page;margin-top:0}
 .main h1 .kick{display:block;font:600 7.6pt var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.08in}
 .main h2{font:700 13.2pt/1.25 var(--serif);color:var(--blue);margin:.28in 0 .08in;break-after:avoid}
 .main h3{font:600 8.4pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);margin:.22in 0 .05in;break-after:avoid}
@@ -159,6 +160,15 @@ body{margin:0;font-family:var(--serif);color:var(--black);background:#fff;
 /* keep lead-in paragraphs with the box that follows */
 .main p:has(+ .cols),.main p:has(+ .try),.main p:has(+ .write),.main p:has(+ .scripture),.main p:has(+ .rate),.main p:has(+ ul){break-after:avoid}
 .main .cols{break-inside:avoid}
+
+/* Appendix: compact so the sources list does not strand a last page */
+.main h1.appx ~ ul{font-size:8.8pt;line-height:1.38;margin-bottom:.06in}
+.main h1.appx ~ ul li{margin:.015in 0}
+.main h1.appx ~ p{font-size:7.6pt;line-height:1.4;margin:.04in 0}
+.main h1.appx ~ p.fine{margin-top:.06in}
+.ed-print .cover svg.motif{inset:auto;top:.55in;left:1.085in;width:6.33in;height:9.5in}
+.main table{break-inside:avoid}
+.main .rate .head{break-after:avoid}.main .rate .head+.row{break-before:avoid}.main .rate{orphans:2}
 
 @page{size:6in 9in}
 @page cover{margin:0}
@@ -348,7 +358,7 @@ body{margin:0;font-family:var(--serif);color:var(--black);background:#fff;
 <div class="cta">
 <p><strong>Take your next step.</strong> The Inner Alignment Audit helps you see where to focus: <a href="https://www.truthjblue.com/audit">truthjblue.com/audit</a>. For a guided path, explore the Purpose Activation Toolkit, four interactive modules for daily, aligned action: <a href="https://store.truthjblue.com/product/purpose-activation-toolkit">store.truthjblue.com/product/purpose-activation-toolkit</a>.</p>
 </div>
-<h1 data-run="Sources and Notes"><span class="kick">Appendix</span>Sources and Notes</h1>
+<h1 class="appx" data-run="Sources and Notes"><span class="kick">Appendix</span>Sources and Notes</h1>
 <ul>
 <li>Iyengar, S. S., &amp; Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? <em>Journal of Personality and Social Psychology, 79</em>(6), 995–1006.</li>
 <li>Thaler, R. H., &amp; Sunstein, C. R. (2008). <em>Nudge: Improving Decisions About Health, Wealth, and Happiness.</em> Yale University Press.</li>

@@ -155,7 +155,7 @@ Difficult conversations tend to go better when you separate what happened, how e
 **Keep building your voice.** For a structured, self-paced practice, explore the Eloquence workshops in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com). To begin with clarity of purpose, see the Inner Alignment Audit: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Mehrabian, A., & Wiener, M. (1967). Decoding of inconsistent communications. *Journal of Personality and Social Psychology, 6*(1), 109–114.
 - Heath, C., & Heath, D. (2007). *Made to Stick: Why Some Ideas Survive and Others Die.* Random House.

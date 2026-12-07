@@ -209,7 +209,7 @@ Purpose is easier to hold when you can see where you stand. These are the next s
 **2. Read the free eBook, *You Were Created to Serve*.** The story and the framework behind this checklist: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve)
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 We keep our sources short and honest. These informed the design of this checklist; none of them is a promise of any particular outcome.
 

@@ -100,7 +100,7 @@ function socialHtml(m) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>${inlineCss}
 html,body{margin:0;width:1080px;height:1350px;background:#081F3A}
 .card{position:relative;width:1080px;height:1350px;background:#081F3A;color:#F5F7FA;font-family:Inter,sans-serif;overflow:hidden}
-.card svg.motif{position:absolute;left:0;top:-40px;width:1080px;height:1620px;opacity:.9}
+.card svg.motif{position:absolute;left:190px;top:90px;width:700px;height:1050px;opacity:.9}
 .top{position:absolute;left:84px;right:84px;top:80px;display:flex;justify-content:space-between;font:600 24px Inter;letter-spacing:.26em;text-transform:uppercase;color:#C9A24D}
 .hook{position:absolute;left:84px;right:84px;bottom:230px;font:700 70px/1.1 "Libre Caslon Text",serif;color:#F5F7FA}
 .rule{position:absolute;left:84px;bottom:196px;width:150px;height:4px;background:#C9A24D}

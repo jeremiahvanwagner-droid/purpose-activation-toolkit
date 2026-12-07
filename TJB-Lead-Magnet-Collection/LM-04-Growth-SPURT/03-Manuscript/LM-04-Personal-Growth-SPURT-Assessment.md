@@ -158,7 +158,7 @@ Retake this assessment in about 90 days. Compare your totals, not to anyone else
 **Go deeper on direction.** The Inner Alignment Audit looks at four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). **Turn clarity into action.** The Purpose Activation Toolkit offers four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009.
 - Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. *American Psychologist, 57*(9), 705–717.

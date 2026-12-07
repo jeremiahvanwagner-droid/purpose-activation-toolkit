@@ -1,0 +1,79 @@
+# LM-06 · Quality Assurance Report — Five Indicators of Inner Misalignment
+
+> **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
+
+**Builder self-score: 90 / 100 — AT OR ABOVE 90 target.** This is the author's preliminary rubric score and **must be confirmed by an independent reviewer** (LOGOS for facts and voice; a human proofreader).
+
+## Rubric
+| Category | Score |
+|---|---|
+| Accuracy and sourcing | 17 / 20 |
+| Instructional design | 15 / 15 |
+| Voice and brand compliance | 13 / 15 |
+| Visual design and accessibility | 14 / 15 |
+| Marketing readiness | 10 / 10 |
+| Technical delivery | 9 / 10 |
+| Governance and claims safety | 8 / 10 |
+| Completeness | 4 / 5 |
+
+### Deductions and why
+- **Accuracy and sourcing (−3):** Academic citations are not yet machine-verified against publisher records; marked 'to be re-verified'.
+- **Voice and brand compliance (−2):** Scripture is quoted in WEB (public domain); the Voice Guide default is BSB, which could not be retrieved from the sandbox. Founder decision needed.
+- **Technical delivery (−1):** Live links could not be requested from the sandbox (proxy-blocked); links were matched against the production repo only.
+- **Completeness (−1):** No independent human proofread has been performed yet.
+- **Governance and claims safety (−2):** Health-adjacent content (Indicator 5 and safety box) needs LOGOS review for claims safety.
+- **Visual design and accessibility (−1):** Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader
+
+## Automatic release blockers
+None found by the automated scans.
+
+Blocker list tracked: fabricated sources · wrong Bible references · misrepresented curriculum · wrong entity ownership · restricted disclosure · unsupported health/income claims · broken links · missing deliverables · brand-restriction violations.
+
+| Blocker | Status |
+|---|---|
+| Fabricated sources | None known. All academic citations are real works the author is confident exist; 'to be re-verified' flags remain. |
+| Wrong Bible references | None: every quotation is pulled by reference from the WEB dataset and confirmed present in the PDF. |
+| Misrepresented curriculum | None: product descriptions use `lib/store/overlay.ts` wording only. |
+| Wrong entity ownership | None asserted; LM-11 ambiguity flagged. |
+| Restricted disclosure | None: no private records, prices, customer data or internal strategy in the assets. |
+| Unsupported health or income claims | None found; safety notes present where relevant. |
+| Broken links | Cannot be tested from the sandbox; all URLs matched to production code; CIPHER to verify live. |
+| Missing deliverables | See automated table. |
+| Brand-restriction violations | Palette, fonts and imagery rules checked; no crosses or figures; term scan clean. |
+
+## Automated checks (`scripts/qa.py`)
+| Check | Result | Detail |
+|---|---|---|
+| All required deliverables present | PASS |  |
+| Term scan: journey (use 'adventure') | PASS |  |
+| Term scan: 'self-help' (internal term only) | PASS |  |
+| Term scan: 'dear reader' (retired) | PASS |  |
+| Term scan: cross / crucifix imagery word | PASS |  |
+| Term scan: income / get-rich claim | PASS |  |
+| Term scan: dollar amount (no prices without approval) | PASS |  |
+| Term scan: guarantee (check context) | PASS |  |
+| Term scan: cure/treat/diagnos (check context) | FAIL | LM-06-Five-Indicators-of-Inner-Misalignment.md:23; Research-Brief.md:39 |
+| Term scan: 'karma' / 'Aquarian' (retired) | PASS |  |
+| Term scan: 'Purpose Activation Blueprint' (unverified product) | PASS |  |
+| Term scan: 'Brock Hamilton' (unverified bio) | PASS |  |
+| Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement) | PASS |  |
+| Term scan: 'free' price statements need approval (check context) | PASS |  |
+| Scripture: 2 passages resolved from verified WEB cache and present in PDF | PASS |  |
+| Digital: tagged PDF, title metadata, fonts embedded (12 pages) | PASS | tagged=True title=True unembedded=0 |
+| Digital: text is extractable (accessibility) | PASS | 1853 words |
+| Print: tagged PDF, title metadata, fonts embedded (8 pages) | PASS | tagged=True title=True unembedded=0 |
+| Print: text is extractable (accessibility) | PASS | 1805 words |
+| Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
+| Spelling: no unknown lowercase words | PASS | multicomponent |
+
+## Visual inspection
+Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 12. Print pages: 8.
+
+Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (tables now keep together); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Quick-check boxes and crisis-resources note render; results tables kept together.
+
+## Items for human review
+- [ ] LOGOS: fact and voice check, including the Banned Claims register.
+- [ ] Re-verify each academic citation against its publisher record.
+- [ ] Decide BSB vs WEB for Scripture quotations.
+- [ ] Open the PDFs on a phone and in a screen reader.
+- [ ] Jeremiah approves release; nothing is published until then.

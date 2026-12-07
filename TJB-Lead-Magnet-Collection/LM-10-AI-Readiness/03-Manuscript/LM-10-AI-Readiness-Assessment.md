@@ -136,7 +136,7 @@ These readings are reflection aids. They are not standards or certifications.
 **Keep learning with care.** Truth J Blue's store includes self-study courses on thinking carefully about AI, such as *Consciousness in the Age of AI* and the *Agentic AI Mastery* pilot workshop: [store.truthjblue.com](https://store.truthjblue.com). Begin with the Inner Alignment Audit if you want to see where your own foundations stand first: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - National Institute of Standards and Technology. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1. Released January 26, 2023.
 - National Institute of Standards and Technology. (2024). *AI RMF: Generative AI Profile*, NIST AI 600-1. Released July 26, 2024.

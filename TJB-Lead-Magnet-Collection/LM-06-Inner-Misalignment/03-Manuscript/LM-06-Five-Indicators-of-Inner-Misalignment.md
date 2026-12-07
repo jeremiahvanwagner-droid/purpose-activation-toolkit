@@ -155,7 +155,7 @@ This table is a thinking aid and not a diagnosis.
 **See where you stand.** The Inner Alignment Audit puts these questions into 28 statements across four domains, with clear scoring and a suggested place to begin: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Festinger, L. (1957). *A Theory of Cognitive Dissonance.* Stanford University Press.
 - Higgins, E. T. (1987). Self-discrepancy: A theory relating self and affect. *Psychological Review, 94*(3), 319–340.

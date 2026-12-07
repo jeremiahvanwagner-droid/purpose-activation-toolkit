@@ -162,7 +162,7 @@ Habit research suggests consistency matters more than intensity, though how long
 **Next step:** The Inner Alignment Audit shows where your inner life is aligned and where it is under tension: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a longer, guided practice, explore the Mindset Labs and courses in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Beck, A. T. (1976). *Cognitive Therapy and the Emotional Disorders.* International Universities Press.
 - Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., & Macnamara, B. N. (2018). To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. *Psychological Science, 29*(4), 549–571.

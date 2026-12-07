@@ -79,24 +79,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2317 words"
+          "detail": "2307 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2304 words"
+          "detail": "2294 words"
         },
         {
           "name": "Links: 7 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -111,10 +111,10 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 13,
-      "pages_print": 11,
+      "pages_digital": 12,
+      "pages_print": 10,
       "spelling_unknown": [],
-      "words": 1810
+      "words": 1811
     },
     "LM-02": {
       "code": "LM-02",
@@ -195,24 +195,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (14 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2353 words"
+          "detail": "2333 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2338 words"
+          "detail": "2318 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -227,10 +227,10 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 14,
-      "pages_print": 12,
+      "pages_digital": 12,
+      "pages_print": 10,
       "spelling_unknown": [],
-      "words": 1479
+      "words": 1480
     },
     "LM-03": {
       "code": "LM-03",
@@ -311,24 +311,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2000 words"
+          "detail": "1976 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1964 words"
+          "detail": "1952 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -343,10 +343,10 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 12,
-      "pages_print": 9,
+      "pages_digital": 10,
+      "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1131
+      "words": 1132
     },
     "LM-04": {
       "code": "LM-04",
@@ -427,24 +427,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2019 words"
+          "detail": "1997 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1986 words"
+          "detail": "1976 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -461,12 +461,12 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): Research-Brief.md:13"
       ],
-      "pages_digital": 12,
-      "pages_print": 9,
+      "pages_digital": 10,
+      "pages_print": 8,
       "spelling_unknown": [
         "psychometrically"
       ],
-      "words": 1298
+      "words": 1299
     },
     "LM-05": {
       "code": "LM-05",
@@ -547,24 +547,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2475 words"
+          "detail": "2445 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2497 words"
+          "detail": "2467 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -579,8 +579,8 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 13,
-      "pages_print": 12,
+      "pages_digital": 11,
+      "pages_print": 10,
       "spelling_unknown": [],
       "words": 1028
     },
@@ -663,24 +663,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1869 words"
+          "detail": "1853 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1830 words"
+          "detail": "1805 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -697,12 +697,12 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): LM-06-Five-Indicators-of-Inner-Misalignment.md:23; Research-Brief.md:39"
       ],
-      "pages_digital": 13,
-      "pages_print": 10,
+      "pages_digital": 12,
+      "pages_print": 8,
       "spelling_unknown": [
         "multicomponent"
       ],
-      "words": 1427
+      "words": 1428
     },
     "LM-07": {
       "code": "LM-07",
@@ -783,24 +783,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1880 words"
+          "detail": "1861 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1863 words"
+          "detail": "1843 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -817,10 +817,10 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): Research-Brief.md:21"
       ],
-      "pages_digital": 12,
-      "pages_print": 10,
+      "pages_digital": 10,
+      "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1097
+      "words": 1098
     },
     "LM-08": {
       "code": "LM-08",
@@ -901,24 +901,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (13 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1605 words"
+          "detail": "1575 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1585 words"
+          "detail": "1555 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -933,10 +933,10 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 13,
-      "pages_print": 11,
+      "pages_digital": 10,
+      "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1118
+      "words": 1119
     },
     "LM-09": {
       "code": "LM-09",
@@ -1017,24 +1017,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1833 words"
+          "detail": "1810 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1829 words"
+          "detail": "1809 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1049,10 +1049,10 @@
       ],
       "blockers": [],
       "warnings": [],
-      "pages_digital": 12,
-      "pages_print": 11,
+      "pages_digital": 10,
+      "pages_print": 9,
       "spelling_unknown": [],
-      "words": 1145
+      "words": 1146
     },
     "LM-10": {
       "code": "LM-10",
@@ -1133,24 +1133,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (9 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1895 words"
+          "detail": "1875 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1871 words"
+          "detail": "1861 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1167,10 +1167,10 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): Research-Brief.md:13"
       ],
-      "pages_digital": 11,
-      "pages_print": 9,
+      "pages_digital": 9,
+      "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1260
+      "words": 1261
     },
     "LM-11": {
       "code": "LM-11",
@@ -1261,14 +1261,14 @@
           "detail": "1600 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1588 words"
+          "detail": "1576 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1286,9 +1286,9 @@
         "Term scan: cure/treat/diagnos (check context): Marketing-Package.md:6"
       ],
       "pages_digital": 10,
-      "pages_print": 9,
+      "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1116
+      "words": 1117
     },
     "LM-12": {
       "code": "LM-12",
@@ -1369,24 +1369,24 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1881 words"
+          "detail": "1870 words"
         },
         {
-          "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1871 words"
+          "detail": "1850 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1403,12 +1403,12 @@
       "warnings": [
         "Term scan: guarantee (check context): Social-Media-Set.md:10"
       ],
-      "pages_digital": 11,
-      "pages_print": 10,
+      "pages_digital": 10,
+      "pages_print": 8,
       "spelling_unknown": [
         "proteges"
       ],
-      "words": 1326
+      "words": 1327
     }
   },
   "contrast": [

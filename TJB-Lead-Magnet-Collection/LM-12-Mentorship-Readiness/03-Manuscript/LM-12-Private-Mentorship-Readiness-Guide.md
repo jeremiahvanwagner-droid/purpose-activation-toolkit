@@ -153,7 +153,7 @@ A good mentoring relationship is clear about what it offers, honest about what i
 **If you feel ready,** you can request an interview for the Beyond the Veil Mentorship: [request an interview](https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH). It is a conversation, with no obligation. **If you are not sure,** start with the Inner Alignment Audit: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
-# Sources and Notes {kicker="Appendix"}
+# Sources and Notes {kicker="Appendix" .appx}
 
 - Allen, T. D., Eby, L. T., Poteet, M. L., Lentz, E., & Lima, L. (2004). Career benefits associated with mentoring for proteges: A meta-analysis. *Journal of Applied Psychology, 89*(1), 127–136.
 - Eby, L. T., Allen, T. D., Evans, S. C., Ng, T., & DuBois, D. L. (2008). Does mentoring matter? A multidisciplinary meta-analysis comparing mentored and non-mentored individuals. *Journal of Vocational Behavior, 72*(2), 254–267.
