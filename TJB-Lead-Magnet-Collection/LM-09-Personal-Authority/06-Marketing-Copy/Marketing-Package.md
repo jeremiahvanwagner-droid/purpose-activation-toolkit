@@ -13,7 +13,7 @@ For thoughtful adults who realize they have been deferring their decisions, the 
 | **Differentiator** | Balances ownership and counsel: explicit that authority does not mean ignoring professionals; includes a Berean-style test. |
 | **Voice** | We-voice, calm, invitational, faith-forward but non-dogmatic; *empowerment and encouragement*; *adventure* not *journey* |
 | **Proof we may use** | Only Truth J Blue's own facts and cited research. **No testimonials, user counts or results.** |
-| **Next steps we point to** | The End of Outsourced Authority (store), Inner Alignment Audit |
+| **Next steps we point to** | Free eBook: You Were Created to Serve, The End of Outsourced Authority (store), Inner Alignment Audit |
 
 ## 2. Opt-in page copy
 
@@ -67,11 +67,12 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 |---|---|
 | Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm09_authority_inventory&utm_content=bio-link` |
 | Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm09_authority_inventory&utm_content=signature` |
-| Delivery email → next step | `https://store.truthjblue.com/product/the-end-of-outsourced-authority-self-study?utm_source=lm09_authority_inventory&utm_medium=email&utm_campaign=lm09_authority_inventory&utm_content=delivery-cta` |
+| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm09_authority_inventory&utm_medium=email&utm_campaign=lm09_authority_inventory&utm_content=delivery-cta` |
 
 See `08-Quality-Assurance/Implementation-Spec.md` for the full measurement plan.
 
 ## 6. Next steps referenced (verified in the production repo)
+- Free eBook: You Were Created to Serve: https://www.truthjblue.com/created-to-serve
 - The End of Outsourced Authority (store): https://store.truthjblue.com/product/the-end-of-outsourced-authority-self-study
 - Inner Alignment Audit: https://www.truthjblue.com/audit
 

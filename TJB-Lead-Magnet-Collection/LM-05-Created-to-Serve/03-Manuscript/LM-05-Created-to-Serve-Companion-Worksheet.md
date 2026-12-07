@@ -164,7 +164,7 @@ Purpose lives in ordinary places: the workplace, the kitchen table, the commute,
 - [ ] I adjusted my plan based on what I learned.
 
 ::: cta
-**Ready to take your clarity further?** The Inner Alignment Audit gives you a picture of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). The Purpose Activation Toolkit offers four interactive modules that turn clarity into daily action: [truthjblue.com/created-to-serve/toolkit](https://www.truthjblue.com/created-to-serve/toolkit).
+**Your next step: share the free eBook.** If this companion helped, someone you know may be glad of the book too. It is free as a PDF and EPUB: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). The Purpose Activation Toolkit offers four interactive modules that turn clarity into daily action: [truthjblue.com/created-to-serve/toolkit](https://www.truthjblue.com/created-to-serve/toolkit).
 :::
 
 ::: fine

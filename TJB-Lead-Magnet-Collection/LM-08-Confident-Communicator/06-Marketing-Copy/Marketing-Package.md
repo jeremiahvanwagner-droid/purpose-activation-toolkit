@@ -13,7 +13,7 @@ For leaders and professionals who must speak when it matters, the Confident Comm
 | **Differentiator** | A usable tool, not a theory; debunks a popular communication myth and ties to the Eloquence workshops without duplicating them. |
 | **Voice** | We-voice, calm, invitational, faith-forward but non-dogmatic; *empowerment and encouragement*; *adventure* not *journey* |
 | **Proof we may use** | Only Truth J Blue's own facts and cited research. **No testimonials, user counts or results.** |
-| **Next steps we point to** | Eloquence workshops (store), Inner Alignment Audit |
+| **Next steps we point to** | Free eBook: You Were Created to Serve, Eloquence workshops (store), Inner Alignment Audit |
 
 ## 2. Opt-in page copy
 
@@ -67,11 +67,12 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 |---|---|
 | Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm08_communicator_checklist&utm_content=bio-link` |
 | Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=signature` |
-| Delivery email → next step | `https://store.truthjblue.com/product/eloquence-all-nine-self-study-workshops?utm_source=lm08_communicator_checklist&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=delivery-cta` |
+| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm08_communicator_checklist&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=delivery-cta` |
 
 See `08-Quality-Assurance/Implementation-Spec.md` for the full measurement plan.
 
 ## 6. Next steps referenced (verified in the production repo)
+- Free eBook: You Were Created to Serve: https://www.truthjblue.com/created-to-serve
 - Eloquence workshops (store): https://store.truthjblue.com/product/eloquence-all-nine-self-study-workshops
 - Inner Alignment Audit: https://www.truthjblue.com/audit
 

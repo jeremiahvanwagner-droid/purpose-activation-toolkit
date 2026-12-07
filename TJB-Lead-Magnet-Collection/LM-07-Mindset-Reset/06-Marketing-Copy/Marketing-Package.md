@@ -13,7 +13,7 @@ For people whose thoughts run harder than they would like, the Mindset Reset Cha
 | **Differentiator** | Evidence-based method with honest limits (no slogan promises), ending in a rhythm to keep. |
 | **Voice** | We-voice, calm, invitational, faith-forward but non-dogmatic; *empowerment and encouragement*; *adventure* not *journey* |
 | **Proof we may use** | Only Truth J Blue's own facts and cited research. **No testimonials, user counts or results.** |
-| **Next steps we point to** | Inner Alignment Audit, Mindset Labs and courses in the Truth J Blue store |
+| **Next steps we point to** | Free eBook: You Were Created to Serve, Inner Alignment Audit, Mindset Labs and courses in the Truth J Blue store |
 
 ## 2. Opt-in page copy
 
@@ -67,11 +67,12 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 |---|---|
 | Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm07_mindset_reset&utm_content=bio-link` |
 | Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm07_mindset_reset&utm_content=signature` |
-| Delivery email → next step | `https://www.truthjblue.com/audit?utm_source=lm07_mindset_reset&utm_medium=email&utm_campaign=lm07_mindset_reset&utm_content=delivery-cta` |
+| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm07_mindset_reset&utm_medium=email&utm_campaign=lm07_mindset_reset&utm_content=delivery-cta` |
 
 See `08-Quality-Assurance/Implementation-Spec.md` for the full measurement plan.
 
 ## 6. Next steps referenced (verified in the production repo)
+- Free eBook: You Were Created to Serve: https://www.truthjblue.com/created-to-serve
 - Inner Alignment Audit: https://www.truthjblue.com/audit
 - Mindset Labs and courses in the Truth J Blue store: https://store.truthjblue.com
 

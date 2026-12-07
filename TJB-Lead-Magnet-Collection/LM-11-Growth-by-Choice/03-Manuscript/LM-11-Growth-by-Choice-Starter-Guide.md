@@ -140,7 +140,7 @@ Each night, circle the day on your tracker and write one word about how it went.
 You do not have to feel ready. You do not have to be consistent every day. You only have to choose again.
 
 ::: cta
-**Take your next step.** The Inner Alignment Audit helps you see where to focus: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a guided path, explore the Purpose Activation Toolkit, four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
+**Your next step: the free eBook.** A choice is easier to keep when it rests on who you are. *You Were Created to Serve* explores identity, gifts and everyday service: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a guided path, explore the Purpose Activation Toolkit, four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

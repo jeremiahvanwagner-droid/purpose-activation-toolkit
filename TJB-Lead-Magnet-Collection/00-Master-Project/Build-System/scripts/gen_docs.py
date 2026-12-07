@@ -5,7 +5,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from lm_data1 import LMS
 import citations  # noqa: E402
+import cta_policy  # noqa: E402
 import lm_data2  # noqa: F401  (registers LM-07..12 into LMS)
+cta_policy.apply(LMS)  # A-19: free eBook is the main CTA
 
 ROOT = Path(__file__).resolve().parents[3]
 DRAFT = "> **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**\n"
@@ -225,7 +227,7 @@ def nurture(c, d):
 **Do not load into HighLevel, schedule or send.** PATHWAY builds from this file only after approval, and the workflow is created inactive.
 
 ## Strategic map
-**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the Inner Alignment Audit (or the asset's named next step). **Secondary:** reply.
+**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the free eBook, *You Were Created to Serve* (founder decision A-19). **Secondary:** reply; optional mentions of the paid Inner Alignment Audit and the asset's other named next step. No price appears in any email.
 
 | # | Timing | Goal | Behavior we hope to see | CTA |
 |---|---|---|---|---|
@@ -236,7 +238,7 @@ def nurture(c, d):
 - Send in the subscriber's local morning where the platform supports it (PATHWAY to confirm).
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
-- Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
+- Suppress the eBook email for anyone who has already requested the eBook (PATHWAY to match the tag the live eBook form applies), and drop the optional Audit line from Email 7 for anyone tagged `audit_completed`.
 - Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
@@ -301,7 +303,7 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 ## 2. HighLevel build (create inactive)
 1. **Form** "{c} opt-in": First name, Email, consent checkbox; hidden fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`.
 2. **Tags on submit:** `lm:{t}`, `source:<utm_source>`; custom field `lm_segment = {c}`.
-3. **Workflow** "{c} nurture" (inactive until approved): trigger = form submitted → tag → send delivery email → wait 1d → Email 2 → wait 2d → Email 3 → wait 2d → Email 4 → wait 2d → Email 5 (condition: skip CTA if `audit_completed`) → wait 3d → Email 6 → wait 4d → Email 7. **Exit** on unsubscribe, purchase tag or HAVEN flag.
+3. **Workflow** "{c} nurture" (inactive until approved): trigger = form submitted → tag → send delivery email → wait 1d → Email 2 → wait 2d → Email 3 → wait 2d → Email 4 → wait 2d → Email 5 (the eBook email; skip if the contact already requested the eBook) → wait 3d → Email 6 → wait 4d → Email 7. **Exit** on unsubscribe, purchase tag or HAVEN flag.
 4. **Thank-you page** with the copy in `06-Marketing-Copy/Marketing-Package.md`.
 5. **Compliance:** consent captured and stored; unsubscribe link and physical address in every email; double-check the privacy policy covers email marketing.
 
@@ -313,16 +315,16 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 - Use these for creative and channel decisions. They cannot identify a person.
 
 ### Buyer-level / subscriber-level (consented, contact-linked)
-- Opt-in → email opens/clicks → Audit start/completion → purchase, linked by HighLevel contact ID.
-- The repo's `app/api/audit-complete/route.ts` already stores `utm_source` as the lead's `source` in `audit_leads`; using `utm_source={t}` on email CTAs to the Audit would let completions be attributed to this magnet **without code changes** (verify with CIPHER/PRISM).
+- Opt-in → email opens/clicks → eBook request (main CTA) → optional Audit start/completion or purchase, linked by HighLevel contact ID.
+- Main CTA is the free eBook. Its live page embeds a HighLevel form (`YWCTS — Free eBook Request`). To attribute eBook requests to this magnet, link with `utm_source={t}` and ask CIPHER whether that form can capture UTM values in hidden fields (not verified). The repo's `app/api/audit-complete/route.ts` already stores `utm_source` for the optional Audit link, so Audit starts can be attributed **without code changes** (verify with CIPHER/PRISM).
 - Keep personal data minimal; no sensitive reflection content is ever collected (the PDFs are completed offline).
 - Retain according to the privacy policy; provide deletion on request.
 
 ### Events (names proposed)
-`lm_view` · `lm_optin_submit` · `lm_download_click` · `lm_email_click` (with `link_id`) · `lm_audit_click` · `lm_reply` (manual tag)
+`lm_view` · `lm_optin_submit` · `lm_download_click` · `lm_email_click` (with `link_id`) · `lm_ebook_click` (main CTA) · `lm_ebook_request` · `lm_audit_click` (optional) · `lm_reply` (manual tag)
 
 ### Metrics (set targets only after a baseline)
-Opt-in rate; delivery-email open and download-click rates; click-to-Audit rate; Audit completion rate from this source; unsubscribe and spam-complaint rates; reply rate. **No benchmark numbers are asserted in this package.**
+Opt-in rate; delivery-email open and download-click rates; click-to-eBook rate and eBook requests from this source (main CTA); optional click-to-Audit rate and Audit completions from this source; unsubscribe and spam-complaint rates; reply rate. **No benchmark numbers are asserted in this package.**
 
 ## 4. UTM scheme
 `utm_source=<platform or {t}>` · `utm_medium=<social|email|organic|ads>` · `utm_campaign={t}` · `utm_content=<placement>`

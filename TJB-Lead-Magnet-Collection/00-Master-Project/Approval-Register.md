@@ -2,7 +2,7 @@
 
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-Status of every item below is **PENDING**. Nothing in this collection has been approved, published, sent, scheduled or activated.
+Every item below is **PENDING** except A-19, which the founder decided on 2026-12-07. Nothing in this collection has been approved for release, published, sent, scheduled or activated.
 
 | ID | Applies to | Issue / decision | Owner | Recommended action | Status |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Status of every item below is **PENDING**. Nothing in this collection has been a
 | A-12 | LM-06, LM-12 | Health-adjacent safety wording (crisis resources, 988 for US readers) needs LOGOS and, if possible, a qualified reviewer. | LOGOS | Review wording. | PENDING |
 | A-13 | All | Copyright line and privacy microcopy on the copyright page need legal / LOGOS review. | LOGOS + legal | Review. | PENDING |
 | A-14 | All | Reply-to inbox and mailing address. Candidate values from the live site footer were filled into the email copy: support@truthjblue.com and Truth J Blue LLC, 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114. Not yet confirmed by you. | Truth J Blue | Confirm these are the values to use (and that HAVEN monitors the inbox). | PENDING |
-| A-19 | All | The Inner Alignment Audit is a paid product, not free. LM-01 said 'free' and was corrected; every lead magnet now points to the Audit as a next step without calling it free. Decide whether a paid product should be the main next-step CTA or whether the free eBook should lead. | Truth J Blue + AXIOM | Decide CTA order per lead magnet. | PENDING |
+| A-19 | All | The Inner Alignment Audit is a paid product, not free (corrected in LM-01). DECIDED by the founder on 2026-12-07: the free eBook, You Were Created to Serve, is the main call to action in every lead magnet; the paid Audit and each lead magnet's other store offer are optional, secondary steps. Applied to all 12 manuscripts, delivery and nurture emails, specs and measurement. Follow-up for LOGOS: confirm the eBook is a natural fit for LM-08 and LM-10, whose topics are furthest from it. | Truth J Blue + AXIOM | None, apart from the LOGOS fit check. | DECIDED 2026-12-07 |
 | A-15 | All | Live links: 9 of 10 distinct URLs were fetched read-only on 2026-12-07 and respond (see Link-Test-Report.md). The HighLevel booking link (LM-12) could not be fetched from here. | CIPHER | Click-test the booking link and re-run the rest from a browser before release. | PENDING |
 | A-16 | All | Academic citations are not machine-verified against publisher records. | LOGOS | Confirm the two flagged page ranges and spot-check the rest before print release. | PENDING |
 | A-17 | All | Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it. | Truth J Blue | None unless that changes. | PENDING |

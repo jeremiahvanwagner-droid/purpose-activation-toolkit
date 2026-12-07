@@ -154,7 +154,7 @@ Honest questions can feel heavy. They are meant to be paired with kindness. Look
 {{scr: Micah 6:8}}
 
 ::: cta
-**Go one step further.** The Inner Alignment Audit gives you a structured picture of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). If your seven answers pointed to purpose, the free eBook *You Were Created to Serve* is a good next read: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve).
+**Your next step: the free eBook.** If your seven answers pointed toward purpose or serving others, *You Were Created to Serve* is a good next read: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

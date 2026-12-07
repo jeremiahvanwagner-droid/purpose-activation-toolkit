@@ -13,6 +13,8 @@ import lm_data1  # noqa: E402
 import citations  # noqa: E402
 import lm_data2  # noqa: F401,E402
 from lm_data1 import LMS  # noqa: E402
+import cta_policy  # noqa: E402
+cta_policy.apply(LMS)  # A-19: free eBook is the main CTA
 
 MASTER = HERE.parent.parent
 ROOT = MASTER.parent
@@ -138,7 +140,7 @@ A visible "Release status: DRAFT v1.0 — pending Truth J Blue approval" line on
 
 # ---------------------------------------------------------------- product alignment
 md = [f"# Product Alignment Matrix\n\n{DRAFT}\n",
-      "Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Inner Alignment Audit is a **paid** store product (live store page and the live Toolkit page both show $97 on 2026-12-07); `/audit` redirects to it and keeps UTM tags; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).\n",
+      "Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The main call to action in every lead magnet is the free eBook (A-19, decided 2026-12-07); the Inner Alignment Audit is a **paid** store product (live store page and the live Toolkit page both show $97 on 2026-12-07); `/audit` redirects to it and keeps UTM tags; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).\n",
       "| LM | Title | Funnel stage | Audience | Next steps offered (links used) |", "|---|---|---|---|---|"]
 for code, d in LMS.items():
     nxt = "; ".join(f"{n} (`{u}`)" for n, u in d["next"])
@@ -168,17 +170,17 @@ A = [
  ("A-12", "LM-06, LM-12", "Health-adjacent safety wording (crisis resources, 988 for US readers) needs LOGOS and, if possible, a qualified reviewer.", "LOGOS", "Review wording."),
  ("A-13", "All", "Copyright line and privacy microcopy on the copyright page need legal / LOGOS review.", "LOGOS + legal", "Review."),
  ("A-14", "All", "Reply-to inbox and mailing address. Candidate values from the live site footer were filled into the email copy: support@truthjblue.com and Truth J Blue LLC, 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114. Not yet confirmed by you.", "Truth J Blue", "Confirm these are the values to use (and that HAVEN monitors the inbox)."),
- ("A-19", "All", "The Inner Alignment Audit is a paid product, not free. LM-01 said 'free' and was corrected; every lead magnet now points to the Audit as a next step without calling it free. Decide whether a paid product should be the main next-step CTA or whether the free eBook should lead.", "Truth J Blue + AXIOM", "Decide CTA order per lead magnet."),
+ ("A-19", "All", "The Inner Alignment Audit is a paid product, not free (corrected in LM-01). DECIDED by the founder on 2026-12-07: the free eBook, You Were Created to Serve, is the main call to action in every lead magnet; the paid Audit and each lead magnet's other store offer are optional, secondary steps. Applied to all 12 manuscripts, delivery and nurture emails, specs and measurement. Follow-up for LOGOS: confirm the eBook is a natural fit for LM-08 and LM-10, whose topics are furthest from it.", "Truth J Blue + AXIOM", "None, apart from the LOGOS fit check."),
  ("A-15", "All", "Live links: 9 of 10 distinct URLs were fetched read-only on 2026-12-07 and respond (see Link-Test-Report.md). The HighLevel booking link (LM-12) could not be fetched from here.", "CIPHER", "Click-test the booking link and re-run the rest from a browser before release."),
  ("A-16", "All", "Academic citations are not machine-verified against publisher records.", "LOGOS", "Confirm the two flagged page ranges and spot-check the rest before print release."),
  ("A-17", "All", "Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it.", "Truth J Blue", "None unless that changes."),
  ("A-18", "All", "No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores.", "LOGOS + human reviewer", "Independent QA confirms or lowers scores."),
 ]
 md = [f"# Approval Register\n\n{DRAFT}\n",
-      "Status of every item below is **PENDING**. Nothing in this collection has been approved, published, sent, scheduled or activated.\n",
+      "Every item below is **PENDING** except A-19, which the founder decided on 2026-12-07. Nothing in this collection has been approved for release, published, sent, scheduled or activated.\n",
       "| ID | Applies to | Issue / decision | Owner | Recommended action | Status |", "|---|---|---|---|---|---|"]
 for a in A:
-    md.append(f"| {a[0]} | {a[1]} | {a[2]} | {a[3]} | {a[4]} | PENDING |")
+    md.append(f"| {a[0]} | {a[1]} | {a[2]} | {a[3]} | {a[4]} | {'DECIDED 2026-12-07' if a[0] == 'A-19' else 'PENDING'} |")
 md += ["", "## Per-asset release sign-off", "", "| LM | Title | Builder score | Founder | LOGOS | Legal (if flagged) |", "|---|---|---|---|---|---|"]
 for code, d in LMS.items():
     md.append(f"| {code} | {d['title']} | {scores[code]} | ☐ | ☐ | ☐ |")
@@ -226,14 +228,14 @@ md = [f"# Measurement Summary\n\n{DRAFT}\n",
       "**Anonymous (default, no consent beyond the site's normal analytics):** page views of each opt-in page, opt-in form views and submissions (count only), PDF download clicks, thank-you page views, link clicks on the delivery and nurture emails, email open and click rates in aggregate.",
       "**Buyer / lead level (only where the person has opted in and the privacy copy says so):** which lead magnet an email address came from (UTM source), nurture step reached, Audit started or completed, store product viewed or purchased afterwards. Do not join this with quiz answers or reflections: nothing a reader writes in the PDFs is collected, and that statement is printed in every guide.",
       "", "## Attribution tags (proposed)",
-      "Use `utm_source=<tag>` on every link from the asset to the site. The repository's `audit_leads.utm_source` field can then show which lead magnet led to an Audit start; confirm the field is populated for these tags before relying on it.",
+      "Use `utm_source=<tag>` on every link from the asset to the site. The main CTA is the free eBook, whose live page uses a HighLevel form; ask CIPHER whether it can capture UTM values in hidden fields (not verified). The repository's `audit_leads.utm_source` field can show which lead magnet led to an optional Audit start; confirm the field is populated for these tags before relying on it.",
       "", "| LM | Proposed `utm_source` / campaign tag |", "|---|---|"]
 for code, d in LMS.items():
     md.append(f"| {code} | `{d['tag']}` |")
 md += ["", "## Suggested events",
-       "`lm_optin_view`, `lm_optin_submit`, `lm_download_click`, `lm_thankyou_view`, `lm_email_click`, `audit_start_from_lm`, `toolkit_view_from_lm`. Names are suggestions; match them to the analytics stack in use.",
+       "`lm_optin_view`, `lm_optin_submit`, `lm_download_click`, `lm_thankyou_view`, `lm_email_click`, `ebook_request_from_lm` (main CTA), `audit_start_from_lm` (optional), `toolkit_view_from_lm`. Names are suggestions; match them to the analytics stack in use.",
        "", "## Reading results",
-       "Compare opt-in conversion, download-to-Audit-start rate, and nurture click-through across lead magnets over equal windows. Do not report a lead magnet as 'working' on fewer than a few hundred views; no benchmarks are claimed here because none were verified."]
+       "Compare opt-in conversion, download-to-eBook-request rate, and nurture click-through across lead magnets over equal windows. Do not report a lead magnet as 'working' on fewer than a few hundred views; no benchmarks are claimed here because none were verified."]
 w(MASTER / "Measurement-Summary.md", "\n".join(md))
 
 # ---------------------------------------------------------------- handoff index

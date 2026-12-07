@@ -5,7 +5,7 @@
 **Do not load into HighLevel, schedule or send.** PATHWAY builds from this file only after approval, and the workflow is created inactive.
 
 ## Strategic map
-**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the Inner Alignment Audit (or the asset's named next step). **Secondary:** reply.
+**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the free eBook, *You Were Created to Serve* (founder decision A-19). **Secondary:** reply; optional mentions of the paid Inner Alignment Audit and the asset's other named next step. No price appears in any email.
 
 | # | Timing | Goal | Behavior we hope to see | CTA |
 |---|---|---|---|---|
@@ -13,16 +13,16 @@
 | 2 | Day 1 | Quick win from the asset | Use one section | Try the ladder |
 | 3 | Day 3 | Deepen understanding (principle or story) | Re-open the asset | Revisit Question 3 |
 | 4 | Day 5 | Build trust with honest research | Read to the end | Revisit Question 6 |
-| 5 | Day 7 | Invite to the primary next step | Click to next-step resource | Take the Inner Alignment Audit |
+| 5 | Day 7 | Invite to the primary next step | Click to next-step resource | Get the free eBook |
 | 6 | Day 10 | Handle an obstacle or objection | Re-open or reply | Open the guide |
-| 7 | Day 14 | Check in and invite a deeper step (optional) | Reply or click optional invitation | Read the free eBook |
+| 7 | Day 14 | Check in and invite a deeper step (optional) | Reply or click optional invitation | Open your copy |
 
 ## Timing and send rules
 - Email 1 sends immediately on opt-in; later emails follow the day offsets above, from opt-in.
 - Send in the subscriber's local morning where the platform supports it (PATHWAY to confirm).
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
-- Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
+- Suppress the eBook email for anyone who has already requested the eBook (PATHWAY to match the tag the live eBook form applies), and drop the optional Audit line from Email 7 for anyone tagged `audit_completed`.
 - Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
@@ -103,12 +103,14 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 
 ### Email 5 · Day 7
 **Goal:** Invite to the primary next step
-**Subject:** Where to look next: the Inner Alignment Audit
-**Preview text:** A structured look at four domains.
+**Subject:** A free next read: You Were Created to Serve
+**Preview text:** Free, in PDF and EPUB.
 
-If your seven answers pointed to a gap between what you believe and how you live, the Inner Alignment Audit gives you a clear picture across four domains: Spiritual Perception, Emotional Regulation, Identity Integration and Life Structure.
+If your seven answers pointed toward purpose, the free eBook, You Were Created to Serve, is a good next read. It explores identity, recognizing your gifts and serving through love.
 
-**Button/link:** [Take the Inner Alignment Audit](https://www.truthjblue.com/audit?utm_source=lm03_seven_questions&utm_medium=email&utm_campaign=lm03_seven_questions&utm_content=e5)
+It is a free, Christ-centered eBook by Jeremiah Van Wagner, available as a PDF and EPUB.
+
+**Button/link:** [Get the free eBook](https://www.truthjblue.com/created-to-serve?utm_source=lm03_seven_questions&utm_medium=email&utm_campaign=lm03_seven_questions&utm_content=e5)
 
 
 —
@@ -140,9 +142,11 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 **Subject:** What did you find?
 **Preview text:** Reply and tell us. We would love to hear.
 
-Two weeks on, what did the seven questions reveal? Reply with a sentence. If one answer pointed toward serving others, our free eBook You Were Created to Serve may be a helpful next read.
+Two weeks on, what did the seven questions reveal? Reply with a sentence.
 
-**Button/link:** [Read the free eBook](https://www.truthjblue.com/created-to-serve?utm_source=lm03_seven_questions&utm_medium=email&utm_campaign=lm03_seven_questions&utm_content=e7)
+Optional: if you would like a structured, paid self-assessment of four domains of your inner life, the Inner Alignment Audit is available in the Truth J Blue store: https://www.truthjblue.com/audit
+
+**Button/link:** [Open your copy]([DOWNLOAD LINK])
 
 
 —

@@ -133,7 +133,7 @@ These readings are reflection aids. They are not standards or certifications.
 {{scr: 1 Thessalonians 5:21}}
 
 ::: cta
-**Keep learning with care.** Truth J Blue's store includes self-study courses on thinking carefully about AI, such as *Consciousness in the Age of AI* and the *Agentic AI Mastery* pilot workshop: [store.truthjblue.com](https://store.truthjblue.com). Begin with the Inner Alignment Audit if you want to see where your own foundations stand first: [truthjblue.com/audit](https://www.truthjblue.com/audit).
+**Your next step: the free eBook.** Good judgment about any tool starts with your foundations. *You Were Created to Serve* helps you reflect on identity, gifts and service: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Truth J Blue store includes self-study courses on thinking carefully about AI, such as *Consciousness in the Age of AI* and the *Agentic AI Mastery* pilot workshop: [store.truthjblue.com](https://store.truthjblue.com). Also available: the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

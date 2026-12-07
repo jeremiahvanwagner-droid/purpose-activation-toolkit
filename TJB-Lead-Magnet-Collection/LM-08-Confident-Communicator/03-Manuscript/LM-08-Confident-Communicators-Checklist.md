@@ -152,7 +152,7 @@ Difficult conversations tend to go better when you separate what happened, how e
 | 13–14 | Debrief. Choose the one habit you will keep. |
 
 ::: cta
-**Keep building your voice.** For a structured, self-paced practice, explore the Eloquence workshops in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com). To begin with clarity of purpose, see the Inner Alignment Audit: [truthjblue.com/audit](https://www.truthjblue.com/audit).
+**Your next step: the free eBook.** Clear speech starts with knowing what you have been given to say. *You Were Created to Serve* helps you recognize your gifts and use them in love: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** for self-paced practice, explore the Eloquence workshops in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com). Also available: the Inner Alignment Audit, a paid self-assessment: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}
