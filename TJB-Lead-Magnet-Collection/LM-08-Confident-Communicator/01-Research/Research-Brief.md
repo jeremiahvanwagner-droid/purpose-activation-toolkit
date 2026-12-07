@@ -26,14 +26,14 @@ A before–during–after checklist, a one-sentence message builder and a diffic
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Mehrabian & Wiener (1967), JPSP 6(1), 109–114 | To be re-verified |
-| Heath & Heath (2007), Made to Stick | As above |
-| Rogers & Farson (1957), Active Listening | As above |
-| Stone, Patton & Heen (2010), Difficult Conversations | As above |
+| Mehrabian & Wiener (1967), JPSP 6(1), 109–114 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. Note: the '7-38-55' reading is widely over-generalized; the guide says so. |
+| Heath & Heath (2007), Made to Stick | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. |
+| Rogers & Farson (1957), Active Listening | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. Industrial Relations Center, University of Chicago. |
+| Stone, Patton & Heen (2010), Difficult Conversations | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. 2010 Penguin 10th-anniversary (2nd) edition. |
 | Proverbs 15:1; James 1:19 (WEB) | Programmatic WEB; refs verified |
 | Internal: store listings for Eloquence workshops (nine, self-study) | Overlay tagline: 'Practice judging evidence, making a decision and explaining it aloud across nine cases.' |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Eloquence workshops are described in the store as practice judging evidence and decisions aloud; the checklist does not claim they teach speaking technique beyond that. The CTA names them neutrally.

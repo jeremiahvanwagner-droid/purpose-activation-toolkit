@@ -145,5 +145,5 @@ These readings are reflection aids. They are not standards or certifications.
 - Scripture quotations are from the World English Bible (WEB), public domain.
 
 ::: fine
-Regulatory references are summarized for orientation only. Rules about AI are evolving; this guide is not legal advice and does not state what any law currently requires of you. Truth J Blue designed the 20 statements and five dimensions for reflection. They are not a validated instrument or a compliance tool.
+Regulatory references are summarized for orientation only, and NIST has said it is revising the AI RMF, so check nist.gov for the current version. Rules about AI are evolving; this guide is not legal advice and does not state what any law currently requires of you. Truth J Blue designed the 20 statements and five dimensions for reflection. They are not a validated instrument or a compliance tool.
 :::

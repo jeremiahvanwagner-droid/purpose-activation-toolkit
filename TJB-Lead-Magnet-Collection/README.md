@@ -6,18 +6,18 @@ Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint,
 
 | LM | Title | Digital / Print pages | Score |
 |---|---|---|---|
-| LM-01 | [Purpose Discovery Checklist](LM-01-Purpose-Discovery/) | 12 / 10 | 92 |
-| LM-02 | [Inner-Work Reflection Guide](LM-02-Inner-Work-Reflection/) | 12 / 10 | 92 |
-| LM-03 | [Seven Questions Beyond the Surface](LM-03-Seven-Questions/) | 10 / 8 | 92 |
-| LM-04 | [Personal Growth SPURT Assessment](LM-04-Growth-SPURT/) | 10 / 8 | 89 |
-| LM-05 | [You Were Created to Serve — Companion Worksheet](LM-05-Created-to-Serve/) | 11 / 10 | 91 |
-| LM-06 | [Five Indicators of Inner Misalignment](LM-06-Inner-Misalignment/) | 11 / 8 | 90 |
-| LM-07 | [Mindset Reset Challenge](LM-07-Mindset-Reset/) | 10 / 8 | 90 |
-| LM-08 | [Confident Communicator's Checklist](LM-08-Confident-Communicator/) | 10 / 8 | 92 |
-| LM-09 | [Personal Authority Inventory](LM-09-Personal-Authority/) | 10 / 9 | 91 |
-| LM-10 | [AI Readiness Assessment](LM-10-AI-Readiness/) | 9 / 8 | 90 |
-| LM-11 | [Growth by Choice Starter Guide](LM-11-Growth-by-Choice/) | 9 / 8 | 91 |
-| LM-12 | [Private Mentorship Readiness Guide](LM-12-Mentorship-Readiness/) | 10 / 8 | 91 |
+| LM-01 | [Purpose Discovery Checklist](LM-01-Purpose-Discovery/) | 12 / 10 | 94 |
+| LM-02 | [Inner-Work Reflection Guide](LM-02-Inner-Work-Reflection/) | 12 / 10 | 94 |
+| LM-03 | [Seven Questions Beyond the Surface](LM-03-Seven-Questions/) | 10 / 8 | 94 |
+| LM-04 | [Personal Growth SPURT Assessment](LM-04-Growth-SPURT/) | 10 / 8 | 91 |
+| LM-05 | [You Were Created to Serve — Companion Worksheet](LM-05-Created-to-Serve/) | 11 / 10 | 93 |
+| LM-06 | [Five Indicators of Inner Misalignment](LM-06-Inner-Misalignment/) | 11 / 8 | 92 |
+| LM-07 | [Mindset Reset Challenge](LM-07-Mindset-Reset/) | 10 / 8 | 92 |
+| LM-08 | [Confident Communicator's Checklist](LM-08-Confident-Communicator/) | 10 / 8 | 94 |
+| LM-09 | [Personal Authority Inventory](LM-09-Personal-Authority/) | 10 / 9 | 93 |
+| LM-10 | [AI Readiness Assessment](LM-10-AI-Readiness/) | 9 / 8 | 92 |
+| LM-11 | [Growth by Choice Starter Guide](LM-11-Growth-by-Choice/) | 9 / 8 | 93 |
+| LM-12 | [Private Mentorship Readiness Guide](LM-12-Mentorship-Readiness/) | 10 / 8 | 93 |
 
 ## Start here
 - `00-Master-Project/Master-QA-Report.md` — what was checked and what was not.

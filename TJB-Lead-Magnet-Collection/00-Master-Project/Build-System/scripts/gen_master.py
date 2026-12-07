@@ -10,6 +10,7 @@ import csv, hashlib, json, pathlib, sys, datetime
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import lm_data1  # noqa: E402
+import citations  # noqa: E402
 import lm_data2  # noqa: F401,E402
 from lm_data1 import LMS  # noqa: E402
 
@@ -70,11 +71,11 @@ w(MASTER / "Asset-Registry.md", "\n".join(md))
 
 # ---------------------------------------------------------------- research register
 md = [f"# Research Register\n\n{DRAFT}\n",
-      "Every source cited in a manuscript, with its verification status. **None of the academic citations has been machine-verified against a publisher record**: the sandbox could not reach publisher sites, and the citations were written from the literature as recalled. Treat each as *to be re-verified* before print release. Scripture text is not typed by hand: it is pulled by the build from the public-domain World English Bible data package and cached in `Build-System/scripture-cache.json`.\n",
+      "Every source cited in a manuscript, with its verification status. **On 2026-12-07 each external source was checked by web search** against PubMed, DOI, publisher or library records (abstract level; full texts not read). Two page ranges (Neff 2003; Reynolds & Gutman 1988) could not be confirmed and are flagged, NIST is revising the AI RMF, and the EU AI Act Article 4 position is still described differently by different sources. A human (LOGOS or a librarian) should still confirm before print release. Scripture text is not typed by hand: it is pulled by the build from the public-domain World English Bible data package and cached in `Build-System/scripture-cache.json`.\n",
       "| LM | Source | Verification status |", "|---|---|---|"]
 for code, d in LMS.items():
     for s, st in d["research"]["sources"]:
-        md.append(f"| {code} | {s} | {st} |")
+        md.append(f"| {code} | {s} | {citations.status(s, st)} |")
 md += ["", "## Open research gaps by lead magnet", ""]
 for code, d in LMS.items():
     md.append(f"### {code} {d['title']}")
@@ -156,7 +157,7 @@ A = [
  ("A-01", "All", "Release approval for each lead magnet (manuscript, PDFs, editable source, covers).", "Truth J Blue (founder)", "Nothing is released until approved."),
  ("A-02", "All", "'Purpose Activation Blueprint' is not a verified product (the store lists a Divine Alignment Blueprint; PF-B01 production status unclear). Do not name it until confirmed.", "Truth J Blue + FORGE", "Keep out of all copy."),
  ("A-03", "All", "Scripture translation: copy uses WEB (public domain) because the BSB could not be retrieved. Voice Guide default is BSB.", "Truth J Blue + LOGOS", "Approve WEB, or supply BSB text and rebuild (tokens make this a cache swap)."),
- ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018–19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording.", "Truth J Blue + legal", "Hold LM-04 until confirmed; builder score is 89 for this reason."),
+ ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018–19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording.", "Truth J Blue + legal", "Hold LM-04 until confirmed, whatever its score; it has the largest governance deduction."),
  ("A-05", "LM-10", "Agentic AI Mastery: instructor bio ('Brock Hamilton') and ROI copy are unverified in Notion, and the AAMA relationship is unverified. LM-10 names the workshop only.", "LOGOS", "Keep bio and ROI out until verified."),
  ("A-06", "LM-11", "'Growth by Choice' entity ambiguity (Growth by Choice Inc. vs IBM). No ownership claim is made.", "Truth J Blue + legal", "Confirm ownership before any trademark-style use."),
  ("A-07", "LM-05", "Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed.", "Truth J Blue", "Decide whether to revise the eBook separately."),
@@ -168,7 +169,7 @@ A = [
  ("A-13", "All", "Copyright line and privacy microcopy on the copyright page need legal / LOGOS review.", "LOGOS + legal", "Review."),
  ("A-14", "All", "Reply-to inbox and physical mailing address placeholders in email copy (CAN-SPAM). Not filled.", "Truth J Blue", "Supply real values before any send."),
  ("A-15", "All", "Live links could not be tested from the sandbox. Links were matched to the production repository only.", "CIPHER", "Click-test every link on the live site before release."),
- ("A-16", "All", "Academic citations are not machine-verified against publisher records.", "LOGOS", "Verify each before print release."),
+ ("A-16", "All", "Academic citations are not machine-verified against publisher records.", "LOGOS", "Confirm the two flagged page ranges and spot-check the rest before print release."),
  ("A-17", "All", "Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it.", "Truth J Blue", "None unless that changes."),
  ("A-18", "All", "No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores.", "LOGOS + human reviewer", "Independent QA confirms or lowers scores."),
 ]
@@ -189,8 +190,8 @@ md = [f"# Master QA Report\n\n{DRAFT}\n",
       f"- 12 lead magnets built; {len(rows)} registered files; {tot_pages} PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were not re-viewed after the final Likert-legend fix.",
       "- Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).",
       "- Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.",
-      f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it; LM-04 is below target ({scores['LM-04']}) because of the open IP/attribution question (A-04).",
-      "- Live links, academic citations, BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
+      f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.",
+      "- Live links, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
       "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|"]
 for code, d in LMS.items():
     r = qa["lms"][code]
@@ -199,7 +200,7 @@ md += ["", "## Rubric (100 points)",
        "Accuracy and sourcing 20 · Instructional design 15 · Voice and brand compliance 15 · Visual design and accessibility 15 · Marketing readiness 10 · Technical delivery 10 · Governance and claims safety 10 · Completeness 5.",
        "", "## Automatic release blockers and status",
        "| Blocker | Status |", "|---|---|",
-       "| Fabricated sources | None known; citations flagged for verification (A-16) |",
+       "| Fabricated sources | None found: every external source located in PubMed/DOI/publisher/library records on 2026-12-07; two page ranges flagged (A-16) |",
        "| Wrong Bible references | Scripture pulled programmatically from WEB data; every reference resolved by the build |",
        "| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 held for review (A-04) |",
        "| Wrong entity ownership | No ownership claims; A-06 open |",

@@ -26,13 +26,13 @@ In five 15-minute days, learn to separate what happened from what you decided it
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Kross et al. (2014), JPSP 106(2), 304–324 | To be re-verified against publisher record |
-| Pennebaker & Beall (1986), J Abnormal Psychology 95(3), 274–281 | As above |
-| Gollwitzer (1999), American Psychologist 54(7) | As above |
-| Neff (2003), Self and Identity 2(2), 85–101 | As above |
+| Kross et al. (2014), JPSP 106(2), 304–324 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Pennebaker & Beall (1986), J Abnormal Psychology 95(3), 274–281 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Gollwitzer (1999), American Psychologist 54(7) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Neff (2003), Self and Identity 2(2), 85–101 | Checked 2026-12-07: paper, author, year and journal (Self and Identity, vol. 2) confirmed; the page range 85–101 was NOT independently confirmed. Verify before print release. |
 | Psalm 139:23-24; Romans 12:2; James 1:22-25 (WEB) | Programmatic WEB text; refs verified |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Truth J Blue's store lists the Inner-Work Integration Course as 'nine everyday situations to practice separating what you observed from how you interpreted it'. The guide uses that same skill but is not the course and does not reproduce it.

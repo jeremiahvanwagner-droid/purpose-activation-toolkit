@@ -25,12 +25,12 @@ Work through seven ordered questions, each with a follow-up ladder, and finish w
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Reynolds & Gutman (1988), J Advertising Research 28(1), 11–31 | To be re-verified |
-| Higgins (1987), Psychological Review 94(3), 319–340 | As above |
-| Kross et al. (2014), JPSP 106(2) | As above |
+| Reynolds & Gutman (1988), J Advertising Research 28(1), 11–31 | Checked 2026-12-07: article, authors and Feb/Mar 1988 Journal of Advertising Research confirmed; volume/issue and pages 11–31 were NOT independently confirmed. Verify before print release. |
+| Higgins (1987), Psychological Review 94(3), 319–340 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Kross et al. (2014), JPSP 106(2) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Proverbs 20:5; Galatians 1:10; Joshua 1:9; Matthew 6:21; Micah 6:8 (WEB) | Programmatic WEB; refs verified |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Laddering originated in consumer research; the guide notes this and uses it as a reflection aid only.

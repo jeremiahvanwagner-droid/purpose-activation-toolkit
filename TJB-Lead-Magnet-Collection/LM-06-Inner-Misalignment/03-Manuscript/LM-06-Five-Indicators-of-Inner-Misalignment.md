@@ -157,7 +157,7 @@ This table is a thinking aid and not a diagnosis.
 
 # Sources and Notes {kicker="Appendix" .appx}
 
-- Festinger, L. (1957). *A Theory of Cognitive Dissonance.* Stanford University Press.
+- Festinger, L. (1957). *A Theory of Cognitive Dissonance.* Row, Peterson (reissued by Stanford University Press, 1962).
 - Higgins, E. T. (1987). Self-discrepancy: A theory relating self and affect. *Psychological Review, 94*(3), 319–340.
 - Kernis, M. H., & Goldman, B. M. (2006). A multicomponent conceptualization of authenticity: Theory and research. *Advances in Experimental Social Psychology, 38*, 283–357.
 - Sheldon, K. M., & Elliot, A. J. (1999). Goal striving, need satisfaction, and longitudinal well-being: The self-concordance model. *Journal of Personality and Social Psychology, 76*(3), 482–497.

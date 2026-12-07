@@ -26,14 +26,14 @@ A 20-statement assessment across five dimensions with plain-language readings, f
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| NIST AI RMF 1.0 (NIST AI 100-1), Jan 26, 2023 | Verified via web search of nist.gov results (dates confirmed) |
-| NIST AI 600-1 Generative AI Profile, Jul 26, 2024 | Verified via web search |
-| Dell'Acqua et al. (2023), HBS Working Paper 24-013 | To be re-verified |
-| Long & Magerko (2020), CHI '20 | To be re-verified |
-| EU AI Act Art. 4 / Digital Omnibus | Search results conflicting on final text; NOT relied upon for any claim; flagged for legal review |
+| NIST AI RMF 1.0 (NIST AI 100-1), Jan 26, 2023 | Checked 2026-12-07: framework confirmed as a voluntary NIST publication (January 2023); the exact day was not seen. NIST says it is revising the AI RMF, so confirm the current version at nist.gov. |
+| NIST AI 600-1 Generative AI Profile, Jul 26, 2024 | Checked 2026-12-07: NIST states it released AI 600-1 on July 26, 2024. |
+| Dell'Acqua et al. (2023), HBS Working Paper 24-013 | Checked 2026-12-07: HBS Working Paper 24-013 confirmed (later published in Organization Science; revision dates differ). Statements in the guide are limited to the paper's general finding. |
+| Long & Magerko (2020), CHI '20 | Checked 2026-12-07: CHI '20 paper, authors and title confirmed (pp. 1–16). |
+| EU AI Act Art. 4 / Digital Omnibus | Checked 2026-12-07: secondary sources report that the Digital Omnibus on AI (reportedly in force July 2026) revised Article 4 but kept an AI-literacy obligation; sources disagree on the exact wording. Guide text stays hedged. Check the Official Journal and obtain legal review before release. |
 | Proverbs 14:15; 1 Thessalonians 5:21 (WEB) | Programmatic WEB; refs verified |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Regulatory state is in flux; any statement about legal obligations is a release blocker. The manuscript contains only a hedged orientation sentence.

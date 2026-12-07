@@ -24,13 +24,13 @@ An honest readiness self-check across five areas, a clear description of what me
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Allen et al. (2004), J Applied Psychology 89(1), 127–136 | To be re-verified |
-| Eby et al. (2008), J Vocational Behavior 72(2), 254–267 | As above |
-| Miller & Rollnick (2013), Motivational Interviewing, 3rd ed. | As above |
+| Allen et al. (2004), J Applied Psychology 89(1), 127–136 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Eby et al. (2008), J Vocational Behavior 72(2), 254–267 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Miller & Rollnick (2013), Motivational Interviewing, 3rd ed. | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. Catalogs give 2012 or 2013; a fourth edition now exists. |
 | Proverbs 27:17; 15:22 (WEB) | Programmatic WEB; refs verified |
 | Internal: store listing for Beyond the Veil Mentorship ('A guided twelve-week adventure through Identity, Purpose, Power, and Transformation... Every mentorship begins with a conversation') | From lib/store/overlay.ts |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Only the verified program facts are stated: twelve weeks; Identity, Purpose, Power, Transformation; begins with an interview; no obligation. No session format, outcomes, fees, testimonials or capacity claims.

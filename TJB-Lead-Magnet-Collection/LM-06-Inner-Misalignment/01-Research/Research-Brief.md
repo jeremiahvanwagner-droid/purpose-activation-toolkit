@@ -26,14 +26,14 @@ Five clear indicators, each with a quick check, and a gentle first step toward r
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Festinger (1957), A Theory of Cognitive Dissonance | To be re-verified |
-| Higgins (1987), Psych Review 94(3) | As above |
-| Kernis & Goldman (2006), Adv Exp Soc Psych 38, 283–357 | As above |
-| Sheldon & Elliot (1999), JPSP 76(3) | As above |
+| Festinger (1957), A Theory of Cognitive Dissonance | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. Published 1957 by Row, Peterson; Stanford University Press reissued it in 1962 (manuscript cites Row, Peterson / Stanford reissue). |
+| Higgins (1987), Psych Review 94(3) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Kernis & Goldman (2006), Adv Exp Soc Psych 38, 283–357 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Sheldon & Elliot (1999), JPSP 76(3) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Proverbs 4:23; Romans 12:2 (WEB) | Programmatic WEB; refs verified |
 | Internal: lib/content/innerAlignmentAudit.ts (four domains, bands) | Domains named; statements NOT reproduced |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Indicator 5 (numbness/exhaustion) overlaps with health and mental-health symptoms; the guide carries a safety box (988) and avoids diagnostic language. Release blocker if health claims creep in.

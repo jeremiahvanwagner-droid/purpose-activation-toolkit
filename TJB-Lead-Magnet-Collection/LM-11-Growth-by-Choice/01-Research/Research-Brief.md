@@ -26,14 +26,14 @@ A 14-day plan: choose one small change, shape your environment, act daily and re
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Iyengar & Lepper (2000), JPSP 79(6), 995–1006 | To be re-verified; later replications mixed |
-| Thaler & Sunstein (2008), Nudge | As above |
-| Gollwitzer (1999) | As above |
-| Lally et al. (2010) | As above |
+| Iyengar & Lepper (2000), JPSP 79(6), 995–1006 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Thaler & Sunstein (2008), Nudge | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. |
+| Gollwitzer (1999) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Lally et al. (2010) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Deuteronomy 30:19; Galatians 6:9 (WEB) | Programmatic WEB; refs verified |
 | Internal: brand tagline 'Growth by Choice' (MUSE brand README) | As recorded in Voice Guide v0.4 |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Entity ambiguity: 'Growth by Choice Inc.' vs IBM naming appears in internal records. The guide uses 'Growth by Choice' only as Truth J Blue's guiding idea/tagline and makes no entity-ownership claim; flagged for founder confirmation.

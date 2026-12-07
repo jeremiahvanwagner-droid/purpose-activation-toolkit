@@ -26,13 +26,13 @@ In about 30 minutes, notice where your gifts, energy, values, care and season al
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Sheldon & Elliot (1999), JPSP 76(3), 482–497 | Citation recalled from literature; bibliographic details to be re-verified against publisher record before print release |
-| Gollwitzer (1999), American Psychologist 54(7), 493–503 | As above |
-| Ryan & Deci (2000), American Psychologist 55(1), 68–78 | As above |
-| Damon, Menon & Bronk (2003), Applied Developmental Science 7(3), 119–128 | As above |
+| Sheldon & Elliot (1999), JPSP 76(3), 482–497 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Gollwitzer (1999), American Psychologist 54(7), 493–503 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Ryan & Deci (2000), American Psychologist 55(1), 68–78 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Damon, Menon & Bronk (2003), Applied Developmental Science 7(3), 119–128 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Ephesians 2:10; 1 Peter 4:10; Proverbs 16:9 (WEB) | Text pulled programmatically from public-domain WEB; refs verified |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - The five-lens frame (Gifts/Energy/Values/Care/Season) is an original Truth J Blue teaching structure, not a validated instrument; the guide says so.

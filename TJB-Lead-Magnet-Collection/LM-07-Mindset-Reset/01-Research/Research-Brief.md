@@ -25,13 +25,13 @@ Seven days, ten minutes a day: notice a thought, name its pattern, test it again
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Beck (1976), Cognitive Therapy and the Emotional Disorders | To be re-verified |
-| Sisk et al. (2018), Psychological Science 29(4), 549–571 | As above |
-| Yeager et al. (2019), Nature 573, 364–369 | As above |
-| Lally et al. (2010) | As above |
+| Beck (1976), Cognitive Therapy and the Emotional Disorders | Checked 2026-12-07 against library/publisher catalog records: authors, title, publisher and year found. |
+| Sisk et al. (2018), Psychological Science 29(4), 549–571 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Yeager et al. (2019), Nature 573, 364–369 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Lally et al. (2010) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Philippians 4:8; 2 Corinthians 10:5; Romans 12:2 (WEB) | Programmatic WEB; refs verified |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - Technique names (all-or-nothing, mind-reading, catastrophizing) are common CBT-style terms; the guide is not therapy and says so.

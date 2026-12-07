@@ -670,7 +670,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1845 words"
+          "detail": "1850 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
@@ -680,7 +680,7 @@
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1805 words"
+          "detail": "1810 words"
         },
         {
           "name": "Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -702,7 +702,7 @@
       "spelling_unknown": [
         "multicomponent"
       ],
-      "words": 1428
+      "words": 1433
     },
     "LM-07": {
       "code": "LM-07",
@@ -1024,7 +1024,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1813 words"
+          "detail": "1817 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
@@ -1034,7 +1034,7 @@
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1809 words"
+          "detail": "1813 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1052,7 +1052,7 @@
       "pages_digital": 10,
       "pages_print": 9,
       "spelling_unknown": [],
-      "words": 1146
+      "words": 1150
     },
     "LM-10": {
       "code": "LM-10",
@@ -1140,7 +1140,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1875 words"
+          "detail": "1892 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
@@ -1150,7 +1150,7 @@
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1861 words"
+          "detail": "1878 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -1170,7 +1170,7 @@
       "pages_digital": 9,
       "pages_print": 8,
       "spelling_unknown": [],
-      "words": 1261
+      "words": 1278
     },
     "LM-11": {
       "code": "LM-11",

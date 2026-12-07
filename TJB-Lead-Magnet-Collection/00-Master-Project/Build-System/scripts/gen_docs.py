@@ -4,6 +4,7 @@ import json, sys, textwrap
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from lm_data1 import LMS
+import citations  # noqa: E402
 import lm_data2  # noqa: F401  (registers LM-07..12 into LMS)
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -35,7 +36,7 @@ HANDOFF = [
 
 def research(c, d):
     r = d["research"]
-    src = "\n".join(f"| {a} | {b} |" for a, b in r["sources"])
+    src = "\n".join(f"| {a} | {citations.status(a, b)} |" for a, b in r["sources"])
     return f"""# {c} · Research Brief — {d['title']}
 
 {DRAFT}
@@ -62,7 +63,7 @@ Establish what is known, what is claimed and what must not be claimed for **{d['
 |---|---|
 {src}
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 {bullets(r['gaps'])}
@@ -340,7 +341,7 @@ Unpublish the form and pause the workflow; files remain archived in `05-PDF-Deli
 
 # ---------------- QA report ----------------
 CATS = [("Accuracy and sourcing", 20), ("Instructional design", 15), ("Voice and brand compliance", 15), ("Visual design and accessibility", 15), ("Marketing readiness", 10), ("Technical delivery", 10), ("Governance and claims safety", 10), ("Completeness", 5)]
-COMMON = [("Accuracy and sourcing", 3, "Academic citations are not yet machine-verified against publisher records; marked 'to be re-verified'."),
+COMMON = [("Accuracy and sourcing", 1, "Citations were checked by web search at abstract level on 2026-12-07 (a few page ranges unconfirmed, flagged in the Research Register); full texts were not read and a human has not confirmed them."),
           ("Voice and brand compliance", 2, "Scripture is quoted in WEB (public domain); the Voice Guide default is BSB, which could not be retrieved from the sandbox. Founder decision needed."),
           ("Technical delivery", 1, "Live links could not be requested from the sandbox (proxy-blocked); links were matched against the production repo only."),
           ("Completeness", 1, "No independent human proofread has been performed yet.")]
@@ -387,7 +388,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 
 | Blocker | Status |
 |---|---|
-| Fabricated sources | None known. All academic citations are real works the author is confident exist; 'to be re-verified' flags remain. |
+| Fabricated sources | None found. Every external source was located in PubMed, DOI, publisher or library records on 2026-12-07; two page ranges (Neff 2003; Reynolds & Gutman 1988) were not independently confirmed and are flagged. |
 | Wrong Bible references | None: every quotation is pulled by reference from the WEB dataset and confirmed present in the PDF. |
 | Misrepresented curriculum | None: product descriptions use `lib/store/overlay.ts` wording only. |
 | Wrong entity ownership | None asserted; LM-11 ambiguity flagged. |
@@ -409,7 +410,7 @@ Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheet
 
 ## Items for human review
 - [ ] LOGOS: fact and voice check, including the Banned Claims register.
-- [ ] Re-verify each academic citation against its publisher record.
+- [ ] Confirm the flagged citation details (Neff 2003 and Reynolds & Gutman 1988 page ranges) and spot-check the rest against the publisher record.
 - [ ] Decide BSB vs WEB for Scripture quotations.
 - [ ] Open the PDFs on a phone and in a screen reader.
 - [ ] Jeremiah approves release; nothing is published until then.

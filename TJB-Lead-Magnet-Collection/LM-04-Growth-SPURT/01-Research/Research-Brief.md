@@ -25,13 +25,13 @@ In about ten minutes, see which of three growth stages (Discovery, Development, 
 ## 5. Source register
 | Source | Verification status |
 |---|---|
-| Locke & Latham (2002), American Psychologist 57(9), 705–717 | To be re-verified |
-| Bandura (1977), Psychological Review 84(2), 191–215 | As above |
-| Lally et al. (2010), Eur J Soc Psychol 40(6), 998–1009 | As above |
+| Locke & Latham (2002), American Psychologist 57(9), 705–717 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Bandura (1977), Psychological Review 84(2), 191–215 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
+| Lally et al. (2010), Eur J Soc Psychol 40(6), 998–1009 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Proverbs 21:5; Psalm 139:23-24; Ecclesiastes 4:9-10; Habakkuk 2:2 (WEB) | Programmatic WEB; refs verified |
 | Internal: Growth SPURT abstract/timeline (2018–19), Purpose Unleashed Instructor Guide (2025) | Read from Drive; internal program documents |
 
-**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **They have not been checked against publisher records in this build** (the sandbox could not reach those databases) and are marked "to be re-verified" for LOGOS or a librarian before release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
+**How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
 - IP/attribution: the Growth SPURT lesson list matches the seventeen success principles popularised by Napoleon Hill (Think and Grow Rich), and the 'Lesson and Scripture breakdown' document uses KJV text and Hill-derived principle definitions. LM-04 uses NONE of that text; the statements are original. Legal/IP review is required before any public reuse of the lesson materials.

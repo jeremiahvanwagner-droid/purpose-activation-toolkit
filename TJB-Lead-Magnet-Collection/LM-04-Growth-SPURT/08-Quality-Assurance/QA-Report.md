@@ -2,12 +2,12 @@
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-**Builder self-score: 89 / 100 — BELOW 90 target — see deductions.** This is the author's preliminary rubric score and **must be confirmed by an independent reviewer** (LOGOS for facts and voice; a human proofreader).
+**Builder self-score: 91 / 100 — AT OR ABOVE 90 target.** This is the author's preliminary rubric score and **must be confirmed by an independent reviewer** (LOGOS for facts and voice; a human proofreader).
 
 ## Rubric
 | Category | Score |
 |---|---|
-| Accuracy and sourcing | 17 / 20 |
+| Accuracy and sourcing | 19 / 20 |
 | Instructional design | 15 / 15 |
 | Voice and brand compliance | 13 / 15 |
 | Visual design and accessibility | 14 / 15 |
@@ -17,7 +17,7 @@
 | Completeness | 4 / 5 |
 
 ### Deductions and why
-- **Accuracy and sourcing (−3):** Academic citations are not yet machine-verified against publisher records; marked 'to be re-verified'.
+- **Accuracy and sourcing (−1):** Citations were checked by web search at abstract level on 2026-12-07 (a few page ranges unconfirmed, flagged in the Research Register); full texts were not read and a human has not confirmed them.
 - **Voice and brand compliance (−2):** Scripture is quoted in WEB (public domain); the Voice Guide default is BSB, which could not be retrieved from the sandbox. Founder decision needed.
 - **Technical delivery (−1):** Live links could not be requested from the sandbox (proxy-blocked); links were matched against the production repo only.
 - **Completeness (−1):** No independent human proofread has been performed yet.
@@ -31,7 +31,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 
 | Blocker | Status |
 |---|---|
-| Fabricated sources | None known. All academic citations are real works the author is confident exist; 'to be re-verified' flags remain. |
+| Fabricated sources | None found. Every external source was located in PubMed, DOI, publisher or library records on 2026-12-07; two page ranges (Neff 2003; Reynolds & Gutman 1988) were not independently confirmed and are flagged. |
 | Wrong Bible references | None: every quotation is pulled by reference from the WEB dataset and confirmed present in the PDF. |
 | Misrepresented curriculum | None: product descriptions use `lib/store/overlay.ts` wording only. |
 | Wrong entity ownership | None asserted; LM-11 ambiguity flagged. |
@@ -73,7 +73,7 @@ Every page of both editions was reviewed on contact sheets after the final build
 
 ## Items for human review
 - [ ] LOGOS: fact and voice check, including the Banned Claims register.
-- [ ] Re-verify each academic citation against its publisher record.
+- [ ] Confirm the flagged citation details (Neff 2003 and Reynolds & Gutman 1988 page ranges) and spot-check the rest against the publisher record.
 - [ ] Decide BSB vs WEB for Scripture quotations.
 - [ ] Open the PDFs on a phone and in a screen reader.
 - [ ] Jeremiah approves release; nothing is published until then.
