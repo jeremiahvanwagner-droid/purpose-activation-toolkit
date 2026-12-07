@@ -17,7 +17,10 @@ For leaders and professionals who must speak when it matters, the Confident Comm
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 3):** Speak Clearly, Listen Well: A Before, During and After Checklist
+*Why:* Says exactly what the checklist is: before, during and after.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Confidence Is Not Volume. It Is Clarity You Prepared For.
 2. The Checklist to Use Before You Walk Into That Room
 3. Speak Clearly, Listen Well: A Before, During and After Checklist

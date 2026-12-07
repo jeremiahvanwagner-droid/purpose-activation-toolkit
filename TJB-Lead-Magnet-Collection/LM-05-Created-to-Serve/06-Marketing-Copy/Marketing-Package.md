@@ -17,7 +17,10 @@ For readers of You Were Created to Serve who want to move from inspiration to ac
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 3):** Turn Eleven Chapters into One Act of Service
+*Why:* Turns eleven chapters into one concrete act, which is what the gifts-to-service plan ends with. **Avoid:** Option 1 opens with 'Don't', which can read as scolding to someone who did not finish the book.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Don't Just Read It. Live One Page of It This Week.
 2. The Companion Worksheet for You Were Created to Serve
 3. Turn Eleven Chapters into One Act of Service

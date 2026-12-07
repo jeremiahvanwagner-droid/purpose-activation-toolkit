@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from lm_data1 import LMS
 import citations  # noqa: E402
 import cta_policy  # noqa: E402
+import headline_picks  # noqa: E402
 import lm_data2  # noqa: F401  (registers LM-07..12 into LMS)
 cta_policy.apply(LMS)  # A-19: free eBook is the main CTA
 
@@ -146,7 +147,10 @@ def marketing(c, d):
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option {headline_picks.PICKS[c]['n']}):** {m['headlines'][headline_picks.PICKS[c]['n']-1]}
+*Why:* {headline_picks.PICKS[c]['why']}{' **Avoid:** ' + headline_picks.PICKS[c]['caution'] if headline_picks.PICKS[c]['caution'] else ''}
+
+**All headline options (A/B test candidates; option {headline_picks.PICKS[c]['social']} suits a social hook)**
 1. {m['headlines'][0]}
 2. {m['headlines'][1]}
 3. {m['headlines'][2]}

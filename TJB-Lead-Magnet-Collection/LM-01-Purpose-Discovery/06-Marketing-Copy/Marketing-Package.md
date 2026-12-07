@@ -17,7 +17,10 @@ For people who sense there is more to their life but cannot name it, the Purpose
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** Thirty Honest Minutes to Where Your Gifts, Care and Calling Meet
+*Why:* Concrete and time-bound: thirty minutes matches the guide. The promise is noticing, not finding a purpose for you.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Stop Waiting for a Lightning Bolt. Start Noticing Your Purpose.
 2. Thirty Honest Minutes to Where Your Gifts, Care and Calling Meet
 3. The Purpose Question Is Too Big. Try This Smaller One.

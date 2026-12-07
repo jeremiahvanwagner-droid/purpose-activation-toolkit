@@ -17,7 +17,10 @@ For thoughtful people who replay conversations and react before they think, the 
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** A Five-Day Practice for Pausing Before You React
+*Why:* Plain and accurate: a five-day practice that builds in a pause before responding. **Avoid:** Option 3 ('changes how you respond') promises an outcome.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. What Happened Is One Thing. What You Decided It Meant Is Another.
 2. A Five-Day Practice for Pausing Before You React
 3. Learn the One Inner Skill That Changes How You Respond

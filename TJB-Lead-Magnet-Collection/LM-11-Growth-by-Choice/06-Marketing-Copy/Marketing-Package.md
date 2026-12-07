@@ -17,7 +17,10 @@ For people who have started and stopped before, the Growth by Choice Starter Gui
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 1):** You Do Not Drift Into Growth. You Choose It.
+*Why:* States the 'Growth by Choice' idea in nine words and promises nothing it cannot keep. **Avoid:** Option 2 ('that sticks') promises an outcome; avoid.
+
+**All headline options (A/B test candidates; option 3 suits a social hook)**
 1. You Do Not Drift Into Growth. You Choose It.
 2. A 14-Day Plan for One Small Change That Sticks
 3. Start Small. Shape Your Day. Choose Again.

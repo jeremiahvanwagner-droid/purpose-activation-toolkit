@@ -17,7 +17,10 @@ For people who want to grow but are not sure what to work on first, the Personal
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 1):** Which Stage of Growth Are You In? Find Out in Ten Minutes
+*Why:* Asks the exact question the assessment answers; 'ten minutes' matches the guide's own instruction. **Avoid:** Option 3 names the program's stages; hold it until the IP question (A-04) is settled.
+
+**All headline options (A/B test candidates; option 2 suits a social hook)**
 1. Which Stage of Growth Are You In? Find Out in Ten Minutes
 2. Stop Working on the Wrong Thing First
 3. Discovery, Development, Formulation: Where Should You Start?
