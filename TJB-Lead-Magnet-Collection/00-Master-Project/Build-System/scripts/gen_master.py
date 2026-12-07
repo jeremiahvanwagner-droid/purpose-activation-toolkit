@@ -250,7 +250,7 @@ H = [("AXIOM", "Strategy owner (outside the 12-seat roster)", "Approves funnel p
      ("PRISM", "Measurement", "Implements Measurement-Summary events and reports."),
      ("HAVEN", "Community and sensitive inbound", "Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons.")]
 md = [f"# Handoff Index\n\n{DRAFT}\n",
-      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`; paste-ready data is in `Handoff-Work-Orders/GHL-Build-Pack/`.\n",
+      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`; paste-ready data is in `Handoff-Work-Orders/GHL-Build-Pack/`; the one-page overview is `Lead-Magnet-Map.pdf`.\n",
       "| Agent | Role | Receives |", "|---|---|---|"]
 md += [f"| {a} | {r} | {t} |" for a, r, t in H]
 md += ["", "## Per lead magnet: where each deliverable goes", "", "| LM | PDFs and sources → FORGE | Landing / thank-you / delivery → CIPHER, PATHWAY | Copy and scripts → MUSE, ARCH | Measurement → PRISM |", "|---|---|---|---|---|"]
@@ -316,6 +316,7 @@ Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint,
 - `00-Master-Project/Approval-Register.md` — decisions needed from the founder, LOGOS and legal.
 - `00-Master-Project/Asset-Registry.md` (and `.csv`) — every file.
 - `00-Master-Project/Handoff-Index.md` — who receives what.
+- `00-Master-Project/Lead-Magnet-Map.pdf` — one page: who each lead magnet is for, where it leads, who builds it (also `.md`).
 
 ## Rebuild
 ```bash
@@ -499,5 +500,116 @@ Paste-ready data for PATHWAY and CIPHER, one row per item, so nothing has to be 
 Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); the LM-04 row is on HOLD (A-04).
 Source of truth is `Build-System/scripts/lm_data*.py`; regenerate with `python3 -I scripts/gen_master.py`.
 """)
+
+# ---------------------------------------------------------------- Lead Magnet Map (md + one-page PDF)
+import re as _re, subprocess, html as _html
+def _fm(code):
+    f = next((ROOT / LMS[code]["folder"] / "03-Manuscript").glob("*.md"))
+    m = _re.search(r"^format_label: (.*)$", f.read_text(), _re.M)
+    return m.group(1).strip() if m else ""
+BEST = {
+ "LM-01": "People who sense there is more to their life but cannot name it",
+ "LM-02": "People who replay conversations and react fast under stress",
+ "LM-03": "Thoughtful adults who have done the goal-setting but sense something unspoken is driving their choices",
+ "LM-04": "People who want to grow but are unsure whether to clarify direction, build skills or make a plan",
+ "LM-05": "Readers who downloaded the eBook and did not finish it (the companion)",
+ "LM-06": "People who feel something is off but cannot say what",
+ "LM-07": "People with harsh or repetitive thoughts who want a practical method",
+ "LM-08": "Professionals and leaders who must present, pitch or lead meetings",
+ "LM-09": "Adults who have handed big decisions to other people or platforms",
+ "LM-10": "People using or considering AI tools, including those anxious about them",
+ "LM-11": "People who tried to change before and stopped; overwhelmed starters",
+ "LM-12": "People considering the Beyond the Veil Mentorship",
+}
+CLUSTERS = [("Find direction", ["LM-01", "LM-03", "LM-04", "LM-05"]),
+            ("Understand your inner life", ["LM-02", "LM-06", "LM-07"]),
+            ("Decide and act", ["LM-09", "LM-11"]),
+            ("Skills and readiness", ["LM-08", "LM-10", "LM-12"])]
+HOLD = {"LM-04": "HOLD: IP / attribution decision (A-04)", "LM-06": "Health-adjacent wording review (A-12)", "LM-12": "Health-adjacent wording review (A-12); main CTA is the eBook, interview link is the 'if you feel ready' step",
+        "LM-10": "Legal read on AI-regulation wording (A-11); eBook fit check (A-19)", "LM-08": "eBook fit check (A-19)"}
+def _opt(c):
+    names = [n for n, u in LMS[c]["next"] if not n.startswith("Free eBook")]
+    return "; ".join(n.replace(" (store)", "").replace(" (via the eBook's Toolkit page)", "") for n in names)
+md = [f"# Lead Magnet Map\n\n{DRAFT}\n",
+      "One view of the twelve lead magnets: who each is for, what it is, where it leads, who builds it and what is holding it. Built from the Handoff Index, Product Alignment Matrix, Go-Live Runbook and work orders. A one-page designed version is `Lead-Magnet-Map.pdf`.\n",
+      "## The path every lead magnet follows",
+      "1. **Free lead magnet** (PDF, Digital and Print): the reader gets one useful, honest practice for an email address.",
+      "2. **Main next step: the free eBook, *You Were Created to Serve*** (founder decision A-19). It is free, and every delivery and nurture sequence points to it first.",
+      "3. **Optional next steps**, in this order of weight: the paid Inner Alignment Audit; the lead magnet's own topic offer in the store (Toolkit, courses or workshops); LM-12 only: a no-obligation conversation about the Beyond the Veil Mentorship.",
+      "No price appears in any asset, and nothing urgent or scarce is claimed.\n",
+      "## The twelve at a glance", ""]
+for name, lms in CLUSTERS:
+    md += [f"### {name}", "", "| LM | Title | Format | Best for | Optional next steps | Wave | Holds / checks |", "|---|---|---|---|---|---|---|"]
+    for c in lms:
+        md.append(f"| {c} | {LMS[c]['title']} | {_fm(c)} ({qa['lms'][c]['pages_digital']} pp digital) | {BEST[c]} | {_opt(c)} | {wave_of[c].replace('HOLD','Hold')} | {HOLD.get(c, 'Standard gates only')} |")
+    md.append("")
+md += ["## Which one to offer", "",
+       "| If the person says... | Offer |", "|---|---|",
+       "| \"I feel there is more but I cannot name it\" | LM-01, or LM-06 if the feeling is that something is off |",
+       "| \"I keep replaying conversations\" / \"I react too fast\" | LM-02 |",
+       "| \"I have done the goal-setting and it is still not working\" | LM-03 |",
+       "| \"Where should I focus: direction, skills or a plan?\" | LM-04 (on hold) |",
+       "| \"I downloaded the eBook but never finished\" | LM-05 |",
+       "| \"My thoughts are harsh on me\" | LM-07 (not therapy; the guide says so) |",
+       "| \"I have to speak or lead and it scares me\" | LM-08 |",
+       "| \"I let other people decide for me\" | LM-09 |",
+       "| \"I do not know how to use AI wisely\" | LM-10 |",
+       "| \"I always start and then stop\" | LM-11 |",
+       "| \"I am thinking about mentorship\" | LM-12 |", "",
+       "## Who builds and checks it (from the handoff)", "",
+       "| Agent | Does | Files |", "|---|---|---|",
+       "| PATHWAY | Funnel pages, forms, workflows in GHL, all switched off | `Handoff-Work-Orders/GHL-Build-Pack/lead-magnets.csv`, `emails.csv` |",
+       "| CIPHER | PDFs into the GHL media library, link tests, UTM tags | `Asset-Registry.csv`, `Link-Test-Report.md` |",
+       "| MUSE, ARCH | Headline choice, copy polish, videos from the scripts | `GHL-Build-Pack/social.csv`, each `Social-Media-Set.md` |",
+       "| LOGOS | Facts, voice, health and legal wording, citations | `Approval-Register.md`, `Research-Register.md` |",
+       "| PRISM | Events and reporting | `Measurement-Summary.md` |",
+       "| HAVEN | Replies, especially for LM-06 and LM-12 | reply-to inbox |",
+       "| NEXUS | Tracks every open item; confirms the gates | `GHL-Build-Pack/approval-tracker.csv` |", "",
+       "## Order of release", ""]
+for name, lms in WAVES:
+    md.append(f"- **{name}:** " + ", ".join(lms))
+md += ["", "Nothing goes public until gates G0 to G5 in `Go-Live-Runbook.md` pass for its wave and the founder signs it off."]
+w(MASTER / "Lead-Magnet-Map.md", "\n".join(md))
+
+fonts = (HERE.parent / "fonts").as_posix()
+rows_html = ""
+for name, lms in CLUSTERS:
+    rows_html += f'<tr class="grp"><td colspan="6">{_html.escape(name)}</td></tr>'
+    for c in lms:
+        hold = HOLD.get(c, "")
+        badge = f'<span class="hold">{_html.escape(hold.split(":")[0] if hold.startswith("HOLD") else "Check")}</span>' if hold else ""
+        rows_html += (f'<tr><td class="c">{c}</td><td><b>{_html.escape(LMS[c]["title"])}</b><br><span class="f">{_html.escape(_fm(c))}</span></td>'
+                      f'<td>{_html.escape(BEST[c])}</td><td>{_html.escape(_opt(c))}</td><td class="c">{_html.escape(wave_of[c].replace("Wave ", "W").replace("HOLD", "Hold"))}</td><td class="c">{badge}</td></tr>')
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Lead Magnet Map</title><style>
+@font-face{{font-family:LC;src:url("file://{fonts}/libre-caslon-text-latin-400-normal.woff2")}}
+@font-face{{font-family:LC;font-weight:700;src:url("file://{fonts}/libre-caslon-text-latin-700-normal.woff2")}}
+@font-face{{font-family:IN;src:url("file://{fonts}/inter-latin-400-normal.woff2")}}
+@font-face{{font-family:IN;font-weight:600;src:url("file://{fonts}/inter-latin-600-normal.woff2")}}
+@page{{size:11in 8.5in;margin:.4in .45in}}
+*{{box-sizing:border-box}} body{{margin:0;font:400 8pt/1.35 IN,sans-serif;color:#0A0D14}}
+h1{{font:700 20pt LC,serif;color:#081F3A;margin:0}} .sub{{font-size:8pt;color:#4a5160;margin:2px 0 8px}}
+.draft{{font:600 6.5pt IN;letter-spacing:.14em;text-transform:uppercase;color:#7a5f1c}}
+.flow{{display:flex;gap:6px;align-items:stretch;margin:6px 0 8px}}
+.box{{flex:1;background:#081F3A;color:#F5F7FA;padding:7px 9px;border-top:3px solid #C9A24D}} .box b{{color:#C9A24D;display:block;font-size:7pt;letter-spacing:.1em;text-transform:uppercase}}
+.arrow{{align-self:center;color:#C9A24D;font-size:14pt}}
+table{{width:100%;border-collapse:collapse}} th{{background:#081F3A;color:#F5F7FA;text-align:left;font:600 6.8pt IN;padding:4px 6px;letter-spacing:.06em;text-transform:uppercase}}
+td{{padding:3px 6px;border-bottom:1px solid #dde1e8;vertical-align:top}} td.c{{white-space:nowrap;font-weight:600;color:#081F3A}}
+tr.grp td{{background:#f0eadb;color:#7a5f1c;font:600 6.8pt IN;letter-spacing:.12em;text-transform:uppercase;padding:3px 6px}}
+.f{{color:#4a5160;font-size:7pt}} .hold{{background:#C9A24D;color:#081F3A;font:600 6.5pt IN;padding:1px 5px;border-radius:2px}}
+.foot{{margin-top:7px;font-size:7pt;color:#4a5160}}
+</style></head><body>
+<div class="draft">Draft v1.0 · pending Truth J Blue approval · not for publication</div>
+<h1>Lead Magnet Map</h1><div class="sub">Twelve free lead magnets, one main next step: the free eBook, <i>You Were Created to Serve</i>.</div>
+<div class="flow"><div class="box"><b>1 · Free lead magnet</b>A useful, honest practice (PDF, Digital and Print) for an email address.</div><div class="arrow">›</div>
+<div class="box"><b>2 · Main next step</b>The free eBook, <i>You Were Created to Serve</i> (PDF and EPUB). Founder decision A-19.</div><div class="arrow">›</div>
+<div class="box"><b>3 · Optional</b>The paid Inner Alignment Audit, then the lead magnet's own store offer. LM-12 ends in a conversation about mentorship.</div></div>
+<table><tr><th>LM</th><th>Title and format</th><th>Best for</th><th>Optional next steps</th><th>Wave</th><th>Check</th></tr>{rows_html}</table>
+<div class="foot">Build: PATHWAY (GHL funnel pages, forms, workflows, all off) and CIPHER (files, links, tags) from <b>GHL-Build-Pack</b>. Check: LOGOS facts, voice, health and legal wording. Measure: PRISM. Replies: HAVEN. Gates G0 to G5 in the Go-Live Runbook must pass before any wave goes public. No prices appear in any asset. Wave 1 is lowest risk; Wave 3 needs extra review; LM-04 is on hold.</div>
+</body></html>"""
+(MASTER / "Lead-Magnet-Map.html").write_text(page, encoding="utf-8")
+try:
+    subprocess.run(["node", str(HERE / "render-map.mjs"), str(MASTER / "Lead-Magnet-Map.html"), str(MASTER / "Lead-Magnet-Map.pdf")], check=True, timeout=120)
+except Exception as e:
+    print("map PDF not rendered:", e)
 
 print("master docs written:", len(rows), "registered files")

@@ -2,7 +2,7 @@
 
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`; paste-ready data is in `Handoff-Work-Orders/GHL-Build-Pack/`.
+Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`; paste-ready data is in `Handoff-Work-Orders/GHL-Build-Pack/`; the one-page overview is `Lead-Magnet-Map.pdf`.
 
 | Agent | Role | Receives |
 |---|---|---|
