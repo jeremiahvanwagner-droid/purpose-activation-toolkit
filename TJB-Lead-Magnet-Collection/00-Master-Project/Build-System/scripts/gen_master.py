@@ -190,15 +190,15 @@ w(MASTER / "Approval-Register.md", "\n".join(md))
 tot_pages = sum(qa["lms"][c]["pages_digital"] + qa["lms"][c]["pages_print"] for c in LMS)
 md = [f"# Master QA Report\n\n{DRAFT}\n",
       "## Honest summary",
-      f"- 12 lead magnets built; {len(rows)} registered files; {tot_pages} PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were not re-viewed after the final Likert-legend fix.",
+      f"- 12 lead magnets built; {len(rows)} registered files; {tot_pages} PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.",
       "- Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).",
       "- Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.",
       f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.",
       "- The LM-12 booking link, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
-      "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|"]
+      "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Reading grade (FK) | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|---|"]
 for code, d in LMS.items():
     r = qa["lms"][code]
-    md.append(f"| {code} | {d['title']} | {r['pages_digital']} | {r['pages_print']} | {r.get('words','')} | {scores[code]} | {len(r['blockers'])} | {len(r['warnings'])} |")
+    md.append(f"| {code} | {d['title']} | {r['pages_digital']} | {r['pages_print']} | {r.get('words','')} | {r.get('fk_grade','')} | {scores[code]} | {len(r['blockers'])} | {len(r['warnings'])} |")
 md += ["", "## Rubric (100 points)",
        "Accuracy and sourcing 20 · Instructional design 15 · Voice and brand compliance 15 · Visual design and accessibility 15 · Marketing readiness 10 · Technical delivery 10 · Governance and claims safety 10 · Completeness 5.",
        "", "## Automatic release blockers and status",

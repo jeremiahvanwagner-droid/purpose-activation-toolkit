@@ -183,7 +183,7 @@ If you answered no to any of these, revise the sentence. A good draft changes se
 
 # Your Next Step {kicker="Part 3" .nobreak}
 
-Reflection becomes direction when you choose a small, concrete step. Research on goals suggests that people tend to follow through more steadily when a goal fits their own values than when it is imposed from outside, and that a specific plan ("when X happens, I will do Y") helps turn intention into action (Sheldon & Elliot, 1999; Gollwitzer, 1999). So we will keep it small and specific.
+Reflection becomes direction when you choose a small, concrete step. Research on goals suggests that people tend to follow through more steadily when a goal fits their own values than when it is imposed from outside (Sheldon & Elliot, 1999). A specific plan ("when X happens, I will do Y") also helps turn intention into action (Gollwitzer, 1999). So we will keep it small and specific.
 
 ## Choose one 7-day experiment
 

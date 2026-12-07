@@ -59,11 +59,12 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Term scan: 'free' price statements need approval (check context) | PASS |  |
 | Scripture: 3 passages resolved from verified WEB cache and present in PDF | PASS |  |
 | Digital: tagged PDF, title metadata, fonts embedded (12 pages) | PASS | tagged=True title=True unembedded=0 |
-| Digital: text is extractable (accessibility) | PASS | 2288 words |
+| Digital: text is extractable (accessibility) | PASS | 2287 words |
 | Print: tagged PDF, title metadata, fonts embedded (10 pages) | PASS | tagged=True title=True unembedded=0 |
-| Print: text is extractable (accessibility) | PASS | 2276 words |
+| Print: text is extractable (accessibility) | PASS | 2275 words |
 | Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
 | Spelling: no unknown lowercase words | PASS |  |
+| Readability: Flesch-Kincaid grade 5.8 (target 9 or lower for a general audience) | PASS | 746 words of running prose, 12.9 words per sentence |
 
 ## Visual inspection
 Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 12. Print pages: 10.

@@ -65,6 +65,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Print: text is extractable (accessibility) | PASS | 1904 words |
 | Links: 7 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
 | Spelling: no unknown lowercase words | PASS |  |
+| Readability: Flesch-Kincaid grade 7.7 (target 9 or lower for a general audience) | PASS | 724 words of running prose, 13.9 words per sentence |
 
 ## Visual inspection
 Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 9. Print pages: 8.
