@@ -59,17 +59,17 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Term scan: 'Deep Dive' (offer not active per Dec 3, 2026 owner statement) | PASS |  |
 | Term scan: 'free' price statements need approval (check context) | PASS |  |
 | Scripture: 2 passages resolved from verified WEB cache and present in PDF | PASS |  |
-| Digital: tagged PDF, title metadata, fonts embedded (10 pages) | PASS | tagged=True title=True unembedded=0 |
-| Digital: text is extractable (accessibility) | PASS | 1600 words |
+| Digital: tagged PDF, title metadata, fonts embedded (9 pages) | PASS | tagged=True title=True unembedded=0 |
+| Digital: text is extractable (accessibility) | PASS | 1592 words |
 | Print: tagged PDF, title metadata, fonts embedded (8 pages) | PASS | tagged=True title=True unembedded=0 |
 | Print: text is extractable (accessibility) | PASS | 1576 words |
 | Links: 5 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
 | Spelling: no unknown lowercase words | PASS |  |
 
 ## Visual inspection
-Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 10. Print pages: 8.
+Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 9. Print pages: 8.
 
-Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (tables now keep together); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: The '☐' glyph in the 14-day tracker renders correctly in the embedded font; table kept on one page.
+Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: The '☐' glyph in the 14-day tracker renders correctly in the embedded font; table kept on one page.
 
 ## Items for human review
 - [ ] LOGOS: fact and voice check, including the Banned Claims register.

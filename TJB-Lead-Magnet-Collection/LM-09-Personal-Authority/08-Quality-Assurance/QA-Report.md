@@ -60,7 +60,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Term scan: 'free' price statements need approval (check context) | PASS |  |
 | Scripture: 4 passages resolved from verified WEB cache and present in PDF | PASS |  |
 | Digital: tagged PDF, title metadata, fonts embedded (10 pages) | PASS | tagged=True title=True unembedded=0 |
-| Digital: text is extractable (accessibility) | PASS | 1810 words |
+| Digital: text is extractable (accessibility) | PASS | 1813 words |
 | Print: tagged PDF, title metadata, fonts embedded (9 pages) | PASS | tagged=True title=True unembedded=0 |
 | Print: text is extractable (accessibility) | PASS | 1809 words |
 | Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
@@ -69,7 +69,7 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 ## Visual inspection
 Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 10. Print pages: 9.
 
-Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (tables now keep together); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Likert legends kept with rows after fix; authority-map table intact.
+Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Likert legends kept with rows after fix; authority-map table intact.
 
 ## Items for human review
 - [ ] LOGOS: fact and voice check, including the Banned Claims register.

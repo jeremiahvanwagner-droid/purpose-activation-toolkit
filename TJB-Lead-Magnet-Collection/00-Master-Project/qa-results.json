@@ -663,14 +663,14 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (12 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (11 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1853 words"
+          "detail": "1845 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
@@ -697,7 +697,7 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): LM-06-Five-Indicators-of-Inner-Misalignment.md:23; Research-Brief.md:39"
       ],
-      "pages_digital": 12,
+      "pages_digital": 11,
       "pages_print": 8,
       "spelling_unknown": [
         "multicomponent"
@@ -1024,7 +1024,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1810 words"
+          "detail": "1813 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (9 pages)",
@@ -1251,14 +1251,14 @@
           "detail": ""
         },
         {
-          "name": "Digital: tagged PDF, title metadata, fonts embedded (10 pages)",
+          "name": "Digital: tagged PDF, title metadata, fonts embedded (9 pages)",
           "pass": true,
           "detail": "tagged=True title=True unembedded=0"
         },
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "1600 words"
+          "detail": "1592 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
@@ -1285,7 +1285,7 @@
       "warnings": [
         "Term scan: cure/treat/diagnos (check context): Marketing-Package.md:6"
       ],
-      "pages_digital": 10,
+      "pages_digital": 9,
       "pages_print": 8,
       "spelling_unknown": [],
       "words": 1117

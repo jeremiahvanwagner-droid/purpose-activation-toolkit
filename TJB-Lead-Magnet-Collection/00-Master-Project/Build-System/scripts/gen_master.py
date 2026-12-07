@@ -1,0 +1,330 @@
+#!/usr/bin/env python3
+"""Generate the master-project documents from the real build outputs.
+Run from 00-Master-Project/Build-System:  python3 -I scripts/gen_master.py
+Writes: Asset-Registry.(md|csv), Research-Register.md, Brand-Guidelines.md, Product-Alignment-Matrix.md,
+Approval-Register.md, Master-QA-Report.md, Measurement-Summary.md, Handoff-Index.md,
+Existing-Asset-Recovery-Report.md, ../README.md and LM-05/08-Quality-Assurance/eBook-Audit.md.
+"""
+import csv, hashlib, json, pathlib, sys, datetime
+
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import lm_data1  # noqa: E402
+import lm_data2  # noqa: F401,E402
+from lm_data1 import LMS  # noqa: E402
+
+MASTER = HERE.parent.parent
+ROOT = MASTER.parent
+BUILT = "2026-12-07"
+DRAFT = "> **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**"
+qa = json.loads((MASTER / "qa-results.json").read_text())
+scores = json.loads((MASTER / "qa-scores.json").read_text())
+visual = json.loads((MASTER / "visual-review.json").read_text())
+
+
+def w(p, t):
+    p = pathlib.Path(p); p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t.rstrip() + "\n", encoding="utf-8")
+
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()[:16]
+
+
+KIND = {
+    "01-Research": "Research", "02-Educational-Blueprint": "Educational blueprint", "03-Manuscript": "Manuscript (source of truth)",
+    "04-Editable-Design": "Editable source", "05-PDF-Deliverables": "Designed asset", "06-Marketing-Copy": "Marketing copy",
+    "07-Promotional-Assets": "Promotional asset", "08-Quality-Assurance": "QA / spec"}
+APPROVER = {"Research": "LOGOS", "Educational blueprint": "FORGE", "Manuscript (source of truth)": "Truth J Blue (founder) + LOGOS",
+            "Editable source": "FORGE", "Designed asset": "Truth J Blue (founder)", "Marketing copy": "Truth J Blue (founder) + LOGOS",
+            "Promotional asset": "Truth J Blue (founder)", "QA / spec": "LOGOS"}
+
+# ---------------------------------------------------------------- asset registry
+rows = []
+for code, d in LMS.items():
+    lm = ROOT / d["folder"]
+    pages = {"Digital": qa["lms"][code]["pages_digital"], "Print": qa["lms"][code]["pages_print"]}
+    for f in sorted(lm.rglob("*")):
+        if not f.is_file() or f.name.startswith("."):
+            continue
+        sub = f.relative_to(lm).parts[0]
+        kind = KIND.get(sub, "Other")
+        n = f.name
+        pg = ""
+        if n.endswith("-Digital.pdf"): pg = pages["Digital"]
+        if n.endswith("-Print.pdf"): pg = pages["Print"]
+        rows.append(dict(
+            asset_id=f"{code}-{len(rows)+1:03d}", lead_magnet=code, title=d["title"], asset_type=kind, file=str(f.relative_to(ROOT)),
+            format=f.suffix.lstrip(".").upper(), version="1.0-draft", pages=pg, bytes=f.stat().st_size, sha256_16=sha(f),
+            built=BUILT, status="Draft — pending approval", approver=APPROVER.get(kind, "Truth J Blue"),
+            published="No", depends_on="03-Manuscript" if sub not in ("01-Research", "03-Manuscript") else ""))
+fields = list(rows[0].keys())
+with open(MASTER / "Asset-Registry.csv", "w", newline="", encoding="utf-8") as fh:
+    cw = csv.DictWriter(fh, fieldnames=fields); cw.writeheader(); cw.writerows(rows)
+md = [f"# Master Asset Registry\n\n{DRAFT}\n",
+      f"{len(rows)} files across 12 lead magnets, built {BUILT}. Hashes are the first 16 hex characters of SHA-256 and change whenever a file is rebuilt (PDF metadata includes a timestamp), so use them as a same-session integrity check, not a permanent identifier. Full machine-readable copy: `Asset-Registry.csv`.\n",
+      "No asset below has been published, sent, scheduled or linked from a live page.\n",
+      "| Asset ID | LM | Type | File | Fmt | Pages | Bytes | Status | Approver |", "|---|---|---|---|---|---|---|---|---|"]
+for r in rows:
+    md.append(f"| {r['asset_id']} | {r['lead_magnet']} | {r['asset_type']} | `{r['file']}` | {r['format']} | {r['pages']} | {r['bytes']} | {r['status']} | {r['approver']} |")
+w(MASTER / "Asset-Registry.md", "\n".join(md))
+
+# ---------------------------------------------------------------- research register
+md = [f"# Research Register\n\n{DRAFT}\n",
+      "Every source cited in a manuscript, with its verification status. **None of the academic citations has been machine-verified against a publisher record**: the sandbox could not reach publisher sites, and the citations were written from the literature as recalled. Treat each as *to be re-verified* before print release. Scripture text is not typed by hand: it is pulled by the build from the public-domain World English Bible data package and cached in `Build-System/scripture-cache.json`.\n",
+      "| LM | Source | Verification status |", "|---|---|---|"]
+for code, d in LMS.items():
+    for s, st in d["research"]["sources"]:
+        md.append(f"| {code} | {s} | {st} |")
+md += ["", "## Open research gaps by lead magnet", ""]
+for code, d in LMS.items():
+    md.append(f"### {code} {d['title']}")
+    for g in d["research"]["gaps"]:
+        md.append(f"- {g}")
+    md.append("")
+md += ["## Internal sources consulted this session",
+       "- Notion workspace records (LOGOS Banned Claims and Verified Facts, Voice Guide v0.4, Release Register, DODECA PRIME roster, product and offer records).",
+       "- Production repository `purpose-activation-toolkit` (store overlay copy, audit and eBook routes, booking and form helper links).",
+       "- Drive and SharePoint searches for the founder eBook and related files.",
+       "- Public web searches for the academic and standards references listed above.",
+       "Live pages on truthjblue.com were **not** reachable from the sandbox, so claims about what is live are drawn from the repository, not from the live site."]
+w(MASTER / "Research-Register.md", "\n".join(md))
+
+# ---------------------------------------------------------------- brand guidelines
+w(MASTER / "Brand-Guidelines.md", f"""# Brand Guidelines for the Lead Magnet Collection
+
+{DRAFT}
+
+These rules were applied to every asset. They restate the directive and the Voice Guide as recorded in Notion; they do not replace the founder's own brand documents.
+
+## Palette
+| Colour | Hex | Use |
+|---|---|---|
+| Imperial Blue | #081F3A | Covers, headings, table headers, call-out panels |
+| Solar Gold | #C9A24D | Rules, kickers on dark, motif accents |
+| Sacred White | #F5F7FA | Text on dark; page tint |
+| Stone Gray | #8A8F98 | Secondary marks on dark |
+| Veil Black | #0A0D14 | Body text on white |
+
+Where gold or gray must appear as text on white, darker ink tints are used (kicker gold-ink, footer gray-ink) so contrast holds. Measured contrast ratios (all pass WCAG AA; minimum {min(c['ratio'] for c in qa['contrast']):.2f}:1):
+""" + "\n".join(f"- {c['use']}: {c['ratio']}:1" for c in qa["contrast"]) + f"""
+
+## Typography
+Libre Caslon Text (headings, quotations, body) and Inter (labels, tables, UI text). Both are SIL Open Font License; the fonts are embedded in every PDF and base64-embedded in the editable HTML.
+
+## Editions
+- **Digital** — 6 × 9 in, dark cover, comfortable on a phone, tagged PDF with a real heading outline, selectable text and an English language tag.
+- **Print** — US Letter, white body, larger type, extra writing lines.
+
+## Language rules
+- Say **adventure**, never "journey" (the Voice Guide retires it). Automated scans fail the build if it appears in new copy.
+- No fabricated quotes, testimonials, statistics or results. Where a statement rests on research, it is attributed and hedged.
+- No income, health, cure, guarantee or outcome promises. Safety notes appear wherever content touches mental health.
+- No prices, discounts or payment links are stated; the CTAs point to existing pages only.
+- Scripture is quoted in the World English Bible (public domain) and attributed. The Voice Guide default is the BSB, which could not be retrieved; see Approval Register A-03.
+
+## Imagery
+Abstract geometric motifs only (rings, horizon, arc, bars, bridge and similar). **No crosses or crucifixes, no depiction of Jesus, no invented likenesses of any person.**
+
+## Accessibility
+Tagged PDFs with a title and language, logical reading order, selectable text, minimum body size suited to phones, no information carried by colour alone, no timed elements, and a plain-text manuscript (`03-Manuscript/*.md`) for every asset.
+
+## Component vocabulary (build system)
+`callout`, `reflect`, `try`, `note`, `warn`, `cta`, `fine`, `cols`, `card`, `write` (ruled lines), `rate` (1–5 rows), and `{{{{scr: Book C:V}}}}` scripture tokens. See `Build-System/README.md` for the build commands.
+
+## Every asset carries
+A visible "Release status: DRAFT v1.0 — pending Truth J Blue approval" line on its copyright page, a not-therapy / not-professional-advice notice, and a note on where Scripture comes from.
+""")
+
+# ---------------------------------------------------------------- product alignment
+md = [f"# Product Alignment Matrix\n\n{DRAFT}\n",
+      "Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Audit is free at `/audit`; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).\n",
+      "| LM | Title | Funnel stage | Audience | Next steps offered (links used) |", "|---|---|---|---|---|"]
+for code, d in LMS.items():
+    nxt = "; ".join(f"{n} (`{u}`)" for n, u in d["next"])
+    md.append(f"| {code} | {d['title']} | {d['stage']} | {d['audience']} | {nxt} |")
+md += ["", "## Alignment notes",
+       "- **LM-05** is a companion to the existing founder eBook and follows its four parts and eleven chapters by title only. No eBook text is reproduced and the eBook was not edited.",
+       "- **LM-04** uses the Growth S.P.U.R.T. name and the three stages (Discovery, Development, Formulation) as the only carry-over. The 24 statements are original wording. Napoleon Hill attribution and IP status need founder confirmation (A-04).",
+       "- **LM-10** mentions the store's *Consciousness in the Age of AI* and the *Agentic AI Mastery* pilot workshop by title only. It does not repeat the instructor bio or ROI copy, which are unverified in Notion (A-05).",
+       "- **LM-11** uses \"Growth by Choice\" as a method name and makes no ownership claim (A-06).",
+       "- **LM-12** sends readers to the existing Beyond the Veil Mentorship interview booking link only; no fees, terms or outcomes are stated.",
+       "- The \"Purpose Activation Blueprint\" is not referenced anywhere: it is not a verified product (A-02)."]
+w(MASTER / "Product-Alignment-Matrix.md", "\n".join(md))
+
+# ---------------------------------------------------------------- approval register
+A = [
+ ("A-01", "All", "Release approval for each lead magnet (manuscript, PDFs, editable source, covers).", "Truth J Blue (founder)", "Nothing is released until approved."),
+ ("A-02", "All", "'Purpose Activation Blueprint' is not a verified product (the store lists a Divine Alignment Blueprint; PF-B01 production status unclear). Do not name it until confirmed.", "Truth J Blue + FORGE", "Keep out of all copy."),
+ ("A-03", "All", "Scripture translation: copy uses WEB (public domain) because the BSB could not be retrieved. Voice Guide default is BSB.", "Truth J Blue + LOGOS", "Approve WEB, or supply BSB text and rebuild (tokens make this a cache swap)."),
+ ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018–19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording.", "Truth J Blue + legal", "Hold LM-04 until confirmed; builder score is 89 for this reason."),
+ ("A-05", "LM-10", "Agentic AI Mastery: instructor bio ('Brock Hamilton') and ROI copy are unverified in Notion, and the AAMA relationship is unverified. LM-10 names the workshop only.", "LOGOS", "Keep bio and ROI out until verified."),
+ ("A-06", "LM-11", "'Growth by Choice' entity ambiguity (Growth by Choice Inc. vs IBM). No ownership claim is made.", "Truth J Blue + legal", "Confirm ownership before any trademark-style use."),
+ ("A-07", "LM-05", "Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed.", "Truth J Blue", "Decide whether to revise the eBook separately."),
+ ("A-08", "All", "First Step spec (the funnel step after the download) is a proposal built inactive, not an existing workflow.", "PATHWAY + Truth J Blue", "Approve the spec before any HighLevel build."),
+ ("A-09", "All", "Pricing conflicts between sources. No price appears in any asset.", "Truth J Blue", "Approve prices separately if wanted."),
+ ("A-10", "LM-07", "Mindset Labs prices and approvals are unrecorded in the Release Register. LM-07 points to the store generally.", "Truth J Blue", "Record approvals before naming specific labs."),
+ ("A-11", "LM-10", "AI regulation statements (NIST AI RMF, EU AI Act Article 4) are hedged because status changes; recommend legal read before release.", "Legal", "Review or soften further."),
+ ("A-12", "LM-06, LM-12", "Health-adjacent safety wording (crisis resources, 988 for US readers) needs LOGOS and, if possible, a qualified reviewer.", "LOGOS", "Review wording."),
+ ("A-13", "All", "Copyright line and privacy microcopy on the copyright page need legal / LOGOS review.", "LOGOS + legal", "Review."),
+ ("A-14", "All", "Reply-to inbox and physical mailing address placeholders in email copy (CAN-SPAM). Not filled.", "Truth J Blue", "Supply real values before any send."),
+ ("A-15", "All", "Live links could not be tested from the sandbox. Links were matched to the production repository only.", "CIPHER", "Click-test every link on the live site before release."),
+ ("A-16", "All", "Academic citations are not machine-verified against publisher records.", "LOGOS", "Verify each before print release."),
+ ("A-17", "All", "Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it.", "Truth J Blue", "None unless that changes."),
+ ("A-18", "All", "No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores.", "LOGOS + human reviewer", "Independent QA confirms or lowers scores."),
+]
+md = [f"# Approval Register\n\n{DRAFT}\n",
+      "Status of every item below is **PENDING**. Nothing in this collection has been approved, published, sent, scheduled or activated.\n",
+      "| ID | Applies to | Issue / decision | Owner | Recommended action | Status |", "|---|---|---|---|---|---|"]
+for a in A:
+    md.append(f"| {a[0]} | {a[1]} | {a[2]} | {a[3]} | {a[4]} | PENDING |")
+md += ["", "## Per-asset release sign-off", "", "| LM | Title | Builder score | Founder | LOGOS | Legal (if flagged) |", "|---|---|---|---|---|---|"]
+for code, d in LMS.items():
+    md.append(f"| {code} | {d['title']} | {scores[code]} | ☐ | ☐ | ☐ |")
+w(MASTER / "Approval-Register.md", "\n".join(md))
+
+# ---------------------------------------------------------------- master QA report
+tot_pages = sum(qa["lms"][c]["pages_digital"] + qa["lms"][c]["pages_print"] for c in LMS)
+md = [f"# Master QA Report\n\n{DRAFT}\n",
+      "## Honest summary",
+      f"- 12 lead magnets built; {len(rows)} registered files; {tot_pages} PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were not re-viewed after the final Likert-legend fix.",
+      "- Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).",
+      "- Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.",
+      f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it; LM-04 is below target ({scores['LM-04']}) because of the open IP/attribution question (A-04).",
+      "- Live links, academic citations, BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
+      "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|"]
+for code, d in LMS.items():
+    r = qa["lms"][code]
+    md.append(f"| {code} | {d['title']} | {r['pages_digital']} | {r['pages_print']} | {r.get('words','')} | {scores[code]} | {len(r['blockers'])} | {len(r['warnings'])} |")
+md += ["", "## Rubric (100 points)",
+       "Accuracy and sourcing 20 · Instructional design 15 · Voice and brand compliance 15 · Visual design and accessibility 15 · Marketing readiness 10 · Technical delivery 10 · Governance and claims safety 10 · Completeness 5.",
+       "", "## Automatic release blockers and status",
+       "| Blocker | Status |", "|---|---|",
+       "| Fabricated sources | None known; citations flagged for verification (A-16) |",
+       "| Wrong Bible references | Scripture pulled programmatically from WEB data; every reference resolved by the build |",
+       "| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 held for review (A-04) |",
+       "| Wrong entity ownership | No ownership claims; A-06 open |",
+       "| Restricted disclosure | No private Notion content reproduced; internal audit notes kept in internal folders |",
+       "| Unsupported health or income claims | Scans clean; safety notes present |",
+       "| Broken links | **Not testable from the sandbox** (A-15) |",
+       "| Missing deliverables | Automated check passes for all 12 |",
+       "| Brand-restriction violations | Term scans clean; no crosses or likenesses in any motif |",
+       "", "## Defects found and fixed in page review",
+       visual["LM-01"]["notes"].split(" LM-specific:")[0],
+       "", "## What was not done (limits)",
+       "- No email was sent, no page published, no workflow activated, no payment link or product created, no price changed.",
+       "- No scheduled 02:00 / 15:00 CT checkpoints: this session has no scheduler for that. Work was done in one continuous run.",
+       "- No phone, screen-reader or print-proof test; no independent proofread.",
+       "- Voice Guide and Notion records were read at one point in time and may have changed."]
+w(MASTER / "Master-QA-Report.md", "\n".join(md))
+
+# ---------------------------------------------------------------- measurement
+md = [f"# Measurement Summary\n\n{DRAFT}\n",
+      "Recommendations only; nothing was configured or activated. Handoff owner: **PRISM** (measurement) with **CIPHER** (site and funnel systems).\n",
+      "## Two levels",
+      "**Anonymous (default, no consent beyond the site's normal analytics):** page views of each opt-in page, opt-in form views and submissions (count only), PDF download clicks, thank-you page views, link clicks on the delivery and nurture emails, email open and click rates in aggregate.",
+      "**Buyer / lead level (only where the person has opted in and the privacy copy says so):** which lead magnet an email address came from (UTM source), nurture step reached, Audit started or completed, store product viewed or purchased afterwards. Do not join this with quiz answers or reflections: nothing a reader writes in the PDFs is collected, and that statement is printed in every guide.",
+      "", "## Attribution tags (proposed)",
+      "Use `utm_source=<tag>` on every link from the asset to the site. The repository's `audit_leads.utm_source` field can then show which lead magnet led to an Audit start; confirm the field is populated for these tags before relying on it.",
+      "", "| LM | Proposed `utm_source` / campaign tag |", "|---|---|"]
+for code, d in LMS.items():
+    md.append(f"| {code} | `{d['tag']}` |")
+md += ["", "## Suggested events",
+       "`lm_optin_view`, `lm_optin_submit`, `lm_download_click`, `lm_thankyou_view`, `lm_email_click`, `audit_start_from_lm`, `toolkit_view_from_lm`. Names are suggestions; match them to the analytics stack in use.",
+       "", "## Reading results",
+       "Compare opt-in conversion, download-to-Audit-start rate, and nurture click-through across lead magnets over equal windows. Do not report a lead magnet as 'working' on fewer than a few hundred views; no benchmarks are claimed here because none were verified."]
+w(MASTER / "Measurement-Summary.md", "\n".join(md))
+
+# ---------------------------------------------------------------- handoff index
+H = [("AXIOM", "Strategy owner (outside the 12-seat roster)", "Approves funnel placement and sequencing; owns this collection's brief."),
+     ("NEXUS", "Queue lead", "Receives the Approval Register; routes each item to its owner; tracks release sign-offs."),
+     ("FORGE", "Products and books", "Owns the PDFs, editable sources and the LM-05 eBook relationship; decides on A-02 and A-07."),
+     ("LOGOS", "Facts and voice", "Verifies facts, citations and voice; maintains the Banned Claims register; reviews A-03, A-05, A-12, A-13, A-16, A-18."),
+     ("MUSE", "Copy and scripts", "Edits opt-in, thank-you, email and social copy; finalises the 30–60 second scripts."),
+     ("ARCH", "Video", "Produces the 30–60 second videos from the scripts in each Social-Media-Set."),
+     ("PATHWAY", "Funnels and workflows", "Builds the opt-in forms and HighLevel workflows **inactive** from each Implementation-Spec; activates only after approval."),
+     ("CIPHER", "Website and funnel systems", "Hosts landing and thank-you pages, tests every link (A-15), implements UTM tags."),
+     ("PRISM", "Measurement", "Implements Measurement-Summary events and reports."),
+     ("HAVEN", "Community and sensitive inbound", "Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons.")]
+md = [f"# Handoff Index\n\n{DRAFT}\n",
+      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning.\n",
+      "| Agent | Role | Receives |", "|---|---|---|"]
+md += [f"| {a} | {r} | {t} |" for a, r, t in H]
+md += ["", "## Per lead magnet: where each deliverable goes", "", "| LM | PDFs and sources → FORGE | Landing / thank-you / delivery → CIPHER, PATHWAY | Copy and scripts → MUSE, ARCH | Measurement → PRISM |", "|---|---|---|---|---|"]
+for code, d in LMS.items():
+    f = d["folder"]
+    md.append(f"| {code} | `{f}/05-PDF-Deliverables`, `{f}/04-Editable-Design` | `{f}/06-Marketing-Copy`, `{f}/08-Quality-Assurance/Implementation-Spec.md` | `{f}/06-Marketing-Copy`, `{f}/07-Promotional-Assets` | `{f}/08-Quality-Assurance/Implementation-Spec.md` (measurement section) |")
+w(MASTER / "Handoff-Index.md", "\n".join(md))
+
+# ---------------------------------------------------------------- recovery report
+w(MASTER / "Existing-Asset-Recovery-Report.md", f"""# Existing Asset and IP Recovery Report
+
+{DRAFT}
+
+What was found, how it was used, and what was deliberately **not** reused.
+
+| Existing item | Found in | How it was used | Not reused / flag |
+|---|---|---|---|
+| Inner Alignment Audit (free at /audit; four domains: Spiritual Perception, Emotional Regulation, Identity Integration, Life Structure) | Repository routes and store copy | Named as the next step in most lead magnets; LM-06 maps its indicators to the four domains by name only | Audit statements are not reproduced |
+| Founder eBook *You Were Created to Serve* (4 parts, 11 chapters) | Drive / Notion / repository route | LM-05 follows part and chapter titles only | Text not reproduced or edited; audit findings in LM-05 eBook-Audit.md (A-07) |
+| Purpose Activation Toolkit (store product) | Store overlay | Named as a next step in LM-04, LM-05, LM-11 | No price stated |
+| Growth S.P.U.R.T. program | Legacy material | Stage names (Discovery, Development, Formulation) in LM-04 | Hill-derived principles, KJV passages, 2018–19 income and graduation-bonus content not reused (A-04) |
+| Beyond the Veil Mentorship booking link | Store overlay | LM-12 call to action | Fees, terms, outcomes omitted |
+| Mindset Labs, Eloquence workshops, *Consciousness in the Age of AI*, *The End of Outsourced Authority* | Store overlay | Named generally in LM-07, LM-08, LM-10, LM-09 | Specific prices and approvals unrecorded (A-10) |
+| Agentic AI Mastery | Store and Notion | Named by title in LM-10 | Instructor bio and ROI copy unverified (A-05) |
+| Deep Dive | Older records | Not referenced | Superseded (A-17) |
+| Purpose Activation Blueprint | Notion mentions | Not referenced | Not a verified product (A-02) |
+""")
+
+# ---------------------------------------------------------------- eBook audit (LM-05)
+w(ROOT / LMS["LM-05"]["folder"] / "08-Quality-Assurance" / "eBook-Audit.md", f"""# Internal Audit — Founder eBook *You Were Created to Serve*
+
+{DRAFT}
+
+**Internal document. Not part of the lead magnet and not for distribution.** The eBook was **not** rewritten or edited; these are findings for the founder.
+
+## Findings
+1. **Page-count conflict.** Sources give 97 pages, 100 pages, and a roughly 168-page Word table of contents. Decide which is true before any page count is printed in marketing.
+2. **'Forward' vs 'Foreword'.** 'Forward' appears where 'Foreword' is probably intended.
+3. **'Journey' appears six times**, contrary to the Voice Guide (use 'adventure').
+4. **No bridge to the Toolkit.** The eBook ends without pointing to the Audit or the Toolkit. LM-05 supplies that bridge without editing the book.
+5. **'Dear reader' and 'beloved'** usage should be checked against the Voice Guide.
+
+## Caveat
+These findings come from the earlier review in this session of the files and records that could be reached from the sandbox. They have not been re-checked against a final or latest version of the manuscript. Please confirm against the current file before acting.
+
+## How LM-05 handles it
+The companion follows part and chapter titles only, quotes no eBook text, uses 'adventure' where relevant, and ends with a gifts-to-service plan plus links to the Audit and the Toolkit.
+""")
+
+# ---------------------------------------------------------------- README
+w(ROOT / "README.md", f"""# Truth J Blue Lead Magnet Collection (Operation 2027 — Project Genesis)
+
+{DRAFT}
+
+Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint, manuscript, designed PDFs (Digital 6×9 and Print Letter), editable DOCX and HTML, cover art, marketing copy, social set, implementation spec and QA report. Built {BUILT}.
+
+| LM | Title | Digital / Print pages | Score |
+|---|---|---|---|
+""" + "\n".join(f"| {c} | [{d['title']}]({d['folder']}/) | {qa['lms'][c]['pages_digital']} / {qa['lms'][c]['pages_print']} | {scores[c]} |" for c, d in LMS.items()) + f"""
+
+## Start here
+- `00-Master-Project/Master-QA-Report.md` — what was checked and what was not.
+- `00-Master-Project/Approval-Register.md` — decisions needed from the founder, LOGOS and legal.
+- `00-Master-Project/Asset-Registry.md` (and `.csv`) — every file.
+- `00-Master-Project/Handoff-Index.md` — who receives what.
+
+## Rebuild
+```bash
+cd 00-Master-Project/Build-System
+export NODE_PATH=$(npm root -g)
+node scripts/build.mjs all          # or: node scripts/build.mjs LM-03
+python3 -I scripts/qa.py            # automated QA
+python3 -I scripts/gen_docs.py --qa # per-LM QA reports
+python3 -I scripts/gen_master.py    # master documents
+```
+Scripture text comes from the public-domain WEB data package via `scripts/fetch-scripture.mjs` and is cached in `scripture-cache.json`.
+
+## Status
+Everything is a **draft**. Nothing has been published, sent, scheduled or activated; no prices, products or payment links were created or changed.
+""")
+print("master docs written:", len(rows), "registered files")

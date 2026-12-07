@@ -1,0 +1,43 @@
+# Approval Register
+
+> **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
+
+Status of every item below is **PENDING**. Nothing in this collection has been approved, published, sent, scheduled or activated.
+
+| ID | Applies to | Issue / decision | Owner | Recommended action | Status |
+|---|---|---|---|---|---|
+| A-01 | All | Release approval for each lead magnet (manuscript, PDFs, editable source, covers). | Truth J Blue (founder) | Nothing is released until approved. | PENDING |
+| A-02 | All | 'Purpose Activation Blueprint' is not a verified product (the store lists a Divine Alignment Blueprint; PF-B01 production status unclear). Do not name it until confirmed. | Truth J Blue + FORGE | Keep out of all copy. | PENDING |
+| A-03 | All | Scripture translation: copy uses WEB (public domain) because the BSB could not be retrieved. Voice Guide default is BSB. | Truth J Blue + LOGOS | Approve WEB, or supply BSB text and rebuild (tokens make this a cache swap). | PENDING |
+| A-04 | LM-04 | Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018–19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording. | Truth J Blue + legal | Hold LM-04 until confirmed; builder score is 89 for this reason. | PENDING |
+| A-05 | LM-10 | Agentic AI Mastery: instructor bio ('Brock Hamilton') and ROI copy are unverified in Notion, and the AAMA relationship is unverified. LM-10 names the workshop only. | LOGOS | Keep bio and ROI out until verified. | PENDING |
+| A-06 | LM-11 | 'Growth by Choice' entity ambiguity (Growth by Choice Inc. vs IBM). No ownership claim is made. | Truth J Blue + legal | Confirm ownership before any trademark-style use. | PENDING |
+| A-07 | LM-05 | Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed. | Truth J Blue | Decide whether to revise the eBook separately. | PENDING |
+| A-08 | All | First Step spec (the funnel step after the download) is a proposal built inactive, not an existing workflow. | PATHWAY + Truth J Blue | Approve the spec before any HighLevel build. | PENDING |
+| A-09 | All | Pricing conflicts between sources. No price appears in any asset. | Truth J Blue | Approve prices separately if wanted. | PENDING |
+| A-10 | LM-07 | Mindset Labs prices and approvals are unrecorded in the Release Register. LM-07 points to the store generally. | Truth J Blue | Record approvals before naming specific labs. | PENDING |
+| A-11 | LM-10 | AI regulation statements (NIST AI RMF, EU AI Act Article 4) are hedged because status changes; recommend legal read before release. | Legal | Review or soften further. | PENDING |
+| A-12 | LM-06, LM-12 | Health-adjacent safety wording (crisis resources, 988 for US readers) needs LOGOS and, if possible, a qualified reviewer. | LOGOS | Review wording. | PENDING |
+| A-13 | All | Copyright line and privacy microcopy on the copyright page need legal / LOGOS review. | LOGOS + legal | Review. | PENDING |
+| A-14 | All | Reply-to inbox and physical mailing address placeholders in email copy (CAN-SPAM). Not filled. | Truth J Blue | Supply real values before any send. | PENDING |
+| A-15 | All | Live links could not be tested from the sandbox. Links were matched to the production repository only. | CIPHER | Click-test every link on the live site before release. | PENDING |
+| A-16 | All | Academic citations are not machine-verified against publisher records. | LOGOS | Verify each before print release. | PENDING |
+| A-17 | All | Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it. | Truth J Blue | None unless that changes. | PENDING |
+| A-18 | All | No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores. | LOGOS + human reviewer | Independent QA confirms or lowers scores. | PENDING |
+
+## Per-asset release sign-off
+
+| LM | Title | Builder score | Founder | LOGOS | Legal (if flagged) |
+|---|---|---|---|---|---|
+| LM-01 | Purpose Discovery Checklist | 92 | ☐ | ☐ | ☐ |
+| LM-02 | Inner-Work Reflection Guide | 92 | ☐ | ☐ | ☐ |
+| LM-03 | Seven Questions Beyond the Surface | 92 | ☐ | ☐ | ☐ |
+| LM-04 | Personal Growth SPURT Assessment | 89 | ☐ | ☐ | ☐ |
+| LM-05 | You Were Created to Serve — Companion Worksheet | 91 | ☐ | ☐ | ☐ |
+| LM-06 | Five Indicators of Inner Misalignment | 90 | ☐ | ☐ | ☐ |
+| LM-07 | Mindset Reset Challenge | 90 | ☐ | ☐ | ☐ |
+| LM-08 | Confident Communicator's Checklist | 92 | ☐ | ☐ | ☐ |
+| LM-09 | Personal Authority Inventory | 91 | ☐ | ☐ | ☐ |
+| LM-10 | AI Readiness Assessment | 90 | ☐ | ☐ | ☐ |
+| LM-11 | Growth by Choice Starter Guide | 91 | ☐ | ☐ | ☐ |
+| LM-12 | Private Mentorship Readiness Guide | 91 | ☐ | ☐ | ☐ |
