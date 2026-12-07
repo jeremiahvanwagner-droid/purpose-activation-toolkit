@@ -5,8 +5,8 @@
 Read first: `Go-Live-Runbook.md` (gates), `Approval-Register.md`, `Handoff-Index.md`. Per lead magnet files live in each `LM-xx-*/` folder.
 
 ## Tasks
-1. Host the 12 Digital and 12 Print PDFs and covers at stable URLs on the approved host (NOT the app's `/public` folder unless FORGE and the founder say so). Record each URL in `Asset-Registry.csv`.
-2. Build one opt-in page and one thank-you page per lead magnet from `06-Marketing-Copy/Marketing-Package.md` (3 headline options are given; pick with MUSE).
+1. Store the 12 Digital and 12 Print PDFs and covers in the GHL media library and record each URL in `Asset-Registry.csv`. Do NOT add them to the website repository or its `/public` folder unless FORGE and the founder say so.
+2. Default is GHL: with PATHWAY, build one opt-in funnel page and one thank-you funnel page per lead magnet in GHL from `06-Marketing-Copy/Marketing-Package.md` (3 headline options are given; pick with MUSE). Only if the founder prefers site pages, copy the existing free-eBook pattern (a site page that embeds a GHL form) and treat that as a website change needing its own review. Test every thank-you page on a phone: a recent site fix was needed for a tall GHL embed gap.
 3. Add the UTM tags from `Measurement-Summary.md` to every link out of the assets and emails.
 4. Click-test every link listed in each `QA-Automated-Report.md` and fix or report any that fail (gate G2).
 5. Confirm the `audit_leads.utm_source` field captures the new tags.
