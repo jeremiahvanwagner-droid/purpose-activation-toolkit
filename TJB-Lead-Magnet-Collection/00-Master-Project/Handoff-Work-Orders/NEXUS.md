@@ -5,7 +5,7 @@
 Read first: `Go-Live-Runbook.md` (gates), `Approval-Register.md`, `Handoff-Index.md`. Per lead magnet files live in each `LM-xx-*/` folder.
 
 ## Tasks
-1. Route every open item in `Approval-Register.md` to its owner and track it to closure.
+1. Route every open item in `Approval-Register.md` to its owner and track it to closure; `GHL-Build-Pack/approval-tracker.csv` is the same list as a tracker (add decided_by, date and notes as items close).
 2. Confirm each gate (G0-G5) before PATHWAY switches a wave on; keep LM-04 on hold until A-04 closes.
 3. Collect test results and sign-offs in one place.
 

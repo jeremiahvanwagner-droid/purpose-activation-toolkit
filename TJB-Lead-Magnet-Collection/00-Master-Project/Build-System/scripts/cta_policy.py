@@ -25,6 +25,9 @@ FACT = "It is a free, Christ-centered eBook by Jeremiah Van Wagner, available as
 
 def apply(LMS):
     for c, d in LMS.items():
+        if d.get("_cta_applied"):  # idempotent: several scripts import this
+            continue
+        d["_cta_applied"] = True
         # 1. next steps: free eBook first, then the rest in their previous order
         rest = [(n, u) for n, u in d["next"] if u != EBK and not n.startswith("Free eBook")]
         d["next"] = [("Free eBook: You Were Created to Serve", EBK)] + rest
