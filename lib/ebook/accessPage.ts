@@ -6,7 +6,7 @@ export function accessPageHtml(): string {
 <link rel="canonical" href="https://www.truthjblue.com/created-to-serve/access"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Your free eBook"><meta property="og:url" content="https://www.truthjblue.com/created-to-serve/access"><meta property="og:image" content="https://www.truthjblue.com/created-to-serve/cover.jpg"><meta property="og:site_name" content="Truth J Blue">
 <meta name="robots" content="noindex,follow">
-<link rel="stylesheet" href="/created-to-serve/funnel.css"><script src="/tjb-meta.js" data-brand-only defer></script><script src="/created-to-serve/analytics.js" defer></script></head>
+<link rel="stylesheet" href="/created-to-serve/funnel.css"><script src="/tjb-meta.js" data-brand-only defer></script><script src="/tjb-campaign.js" defer></script><script src="/created-to-serve/analytics.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="/" aria-label="Truth J Blue home"><span class="brand-mark" aria-hidden="true">✦</span> TRUTH J BLUE<span class="brand-line">GROWTH BY CHOICE</span></a><a class="header-link" href="/created-to-serve">The free eBook <span aria-hidden="true">↗</span></a></header>
 <main id="main">
