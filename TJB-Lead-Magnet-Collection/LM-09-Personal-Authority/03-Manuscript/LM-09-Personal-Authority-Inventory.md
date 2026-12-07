@@ -154,7 +154,7 @@ Decisions improve when we decide *how* we will decide before emotions run high. 
 :::
 
 ::: cta
-**Go deeper.** The Inner Alignment Audit can help you see where inner tension may be affecting how you decide: [truthjblue.com/audit](https://www.truthjblue.com/audit). For structured practice in making and explaining a decision, see *The End of Outsourced Authority* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
+**Your next step: the free eBook.** Deciding for yourself starts with knowing who you are. *You Were Created to Serve* explores identity before activity and how to serve through love: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** for structured practice in making and explaining a decision, see *The End of Outsourced Authority* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com). Also available: the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

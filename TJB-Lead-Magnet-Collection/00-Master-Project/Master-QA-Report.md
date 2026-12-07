@@ -13,18 +13,18 @@
 
 | LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |
 |---|---|---|---|---|---|---|---|
-| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1810 | 94 | 0 | 0 |
-| LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1480 | 94 | 0 | 0 |
-| LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1132 | 94 | 0 | 0 |
-| LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1299 | 91 | 0 | 1 |
-| LM-05 | You Were Created to Serve — Companion Worksheet | 11 | 10 | 1028 | 93 | 0 | 0 |
-| LM-06 | Five Indicators of Inner Misalignment | 11 | 8 | 1433 | 92 | 0 | 1 |
-| LM-07 | Mindset Reset Challenge | 10 | 8 | 1098 | 92 | 0 | 1 |
-| LM-08 | Confident Communicator's Checklist | 10 | 8 | 1119 | 94 | 0 | 0 |
-| LM-09 | Personal Authority Inventory | 10 | 9 | 1150 | 93 | 0 | 0 |
-| LM-10 | AI Readiness Assessment | 9 | 8 | 1278 | 92 | 0 | 1 |
-| LM-11 | Growth by Choice Starter Guide | 9 | 8 | 1117 | 93 | 0 | 1 |
-| LM-12 | Private Mentorship Readiness Guide | 10 | 8 | 1327 | 93 | 0 | 1 |
+| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1792 | 94 | 0 | 0 |
+| LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1500 | 94 | 0 | 0 |
+| LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1133 | 94 | 0 | 0 |
+| LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1324 | 91 | 0 | 1 |
+| LM-05 | You Were Created to Serve — Companion Worksheet | 11 | 10 | 1052 | 93 | 0 | 0 |
+| LM-06 | Five Indicators of Inner Misalignment | 11 | 8 | 1466 | 92 | 0 | 1 |
+| LM-07 | Mindset Reset Challenge | 10 | 8 | 1126 | 92 | 0 | 1 |
+| LM-08 | Confident Communicator's Checklist | 10 | 8 | 1146 | 94 | 0 | 0 |
+| LM-09 | Personal Authority Inventory | 10 | 9 | 1179 | 93 | 0 | 0 |
+| LM-10 | AI Readiness Assessment | 9 | 8 | 1304 | 92 | 0 | 1 |
+| LM-11 | Growth by Choice Starter Guide | 9 | 8 | 1149 | 93 | 0 | 1 |
+| LM-12 | Private Mentorship Readiness Guide | 10 | 8 | 1363 | 93 | 0 | 1 |
 
 ## Rubric (100 points)
 Accuracy and sourcing 20 · Instructional design 15 · Voice and brand compliance 15 · Visual design and accessibility 15 · Marketing readiness 10 · Technical delivery 10 · Governance and claims safety 10 · Completeness 5.

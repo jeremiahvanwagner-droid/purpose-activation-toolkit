@@ -159,7 +159,7 @@ Habit research suggests consistency matters more than intensity, though how long
 {{scr: Romans 12:2}}
 
 ::: cta
-**Next step:** The Inner Alignment Audit shows where your inner life is aligned and where it is under tension: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a longer, guided practice, explore the Mindset Labs and courses in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
+**Your next step: the free eBook.** After a week with your thoughts, you may want a longer, faith-centered reflection on who you are. *You Were Created to Serve* begins with identity: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). For a longer, guided practice, explore the Mindset Labs and courses in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

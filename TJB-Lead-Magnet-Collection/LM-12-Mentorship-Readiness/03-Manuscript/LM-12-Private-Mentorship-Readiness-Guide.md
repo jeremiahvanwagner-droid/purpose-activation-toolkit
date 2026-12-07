@@ -150,7 +150,7 @@ A good mentoring relationship is clear about what it offers, honest about what i
 {{scr: Proverbs 15:22}}
 
 ::: cta
-**If you feel ready,** you can request an interview for the Beyond the Veil Mentorship: [request an interview](https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH). It is a conversation, with no obligation. **If you are not sure,** start with the Inner Alignment Audit: [truthjblue.com/audit](https://www.truthjblue.com/audit).
+**Your next step: the free eBook.** If you are not sure you are ready, *You Were Created to Serve* is a gentle place to begin, free as a PDF and EPUB: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **If you feel ready,** you can request an interview for the Beyond the Veil Mentorship: [request an interview](https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH). It is a conversation, with no obligation. **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

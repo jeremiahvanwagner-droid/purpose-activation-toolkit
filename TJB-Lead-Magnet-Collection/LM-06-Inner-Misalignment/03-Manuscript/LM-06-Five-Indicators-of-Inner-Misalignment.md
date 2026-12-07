@@ -152,7 +152,7 @@ This table is a thinking aid and not a diagnosis.
 {{scr: Romans 12:2}}
 
 ::: cta
-**See where you stand.** The Inner Alignment Audit puts these questions into 28 statements across four domains, with clear scoring and a suggested place to begin: [truthjblue.com/audit](https://www.truthjblue.com/audit).
+**Your next step: the free eBook.** If these indicators left you wondering what you were made for, *You Were Created to Serve* is a gentle place to begin. It starts with identity, not performance: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life, with clear scoring and a suggested place to begin: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

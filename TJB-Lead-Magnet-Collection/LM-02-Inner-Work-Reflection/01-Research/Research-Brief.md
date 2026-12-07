@@ -44,7 +44,7 @@ In five 15-minute days, learn to separate what happened from what you decided it
 **Prohibited (release blockers):** income, health or outcome guarantees; testimonials or metrics we do not have; prices or discounts; urgency or scarcity; "journey" (use *adventure*); "self-help" in customer-facing copy (use *empowerment and encouragement*); "dear reader"; any depiction of Jesus or crosses in imagery; claims that this asset is a diagnosis, therapy or treatment.
 
 ## 8. Product alignment
-This asset points to: Inner Alignment Audit, Inner-Work Integration Course. It does not require any purchase to be completed or useful.
+This asset points to: Free eBook: You Were Created to Serve, Inner Alignment Audit, Inner-Work Integration Course. It does not require any purchase to be completed or useful.
 
 ## 9. Handoff
 LOGOS to fact-check §4–§6 and the Scripture references; MUSE for voice; AXIOM for strategy sign-off.

@@ -5,7 +5,7 @@
 **Do not load into HighLevel, schedule or send.** PATHWAY builds from this file only after approval, and the workflow is created inactive.
 
 ## Strategic map
-**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the Inner Alignment Audit (or the asset's named next step). **Secondary:** reply.
+**Sequence objective:** help the subscriber use the asset, then offer a relevant, optional next step. **Primary conversion:** click-through to the free eBook, *You Were Created to Serve* (founder decision A-19). **Secondary:** reply; optional mentions of the paid Inner Alignment Audit and the asset's other named next step. No price appears in any email.
 
 | # | Timing | Goal | Behavior we hope to see | CTA |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@
 | 3 | Day 3 | Deepen understanding (principle or story) | Re-open the asset | Open Before You Speak |
 | 4 | Day 5 | Build trust with honest research | Read to the end | Open While You Speak |
 | 5 | Day 7 | Invite to the primary next step | Click to next-step resource | Open the prep page |
-| 6 | Day 10 | Handle an obstacle or objection | Re-open or reply | Take the Inner Alignment Audit |
+| 6 | Day 10 | Handle an obstacle or objection | Re-open or reply | Get the free eBook |
 | 7 | Day 14 | Check in and invite a deeper step (optional) | Reply or click optional invitation | See the Eloquence workshops |
 
 ## Timing and send rules
@@ -22,7 +22,7 @@
 - Send in the subscriber's local morning where the platform supports it (PATHWAY to confirm).
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
-- Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
+- Suppress the eBook email for anyone who has already requested the eBook (PATHWAY to match the tag the live eBook form applies), and drop the optional Audit line from Email 7 for anyone tagged `audit_completed`.
 - Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
@@ -111,12 +111,14 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 
 ### Email 6 · Day 10
 **Goal:** Handle an obstacle or objection
-**Subject:** Start from clarity: the Inner Alignment Audit
-**Preview text:** Why we speak the way we do.
+**Subject:** A free next read: You Were Created to Serve
+**Preview text:** Free, in PDF and EPUB.
 
-How we communicate often reflects how aligned we feel inside. The Inner Alignment Audit looks at four domains of inner life and shows where there is tension.
+Clear speech starts with a clear sense of what you have been given to say. The free eBook, You Were Created to Serve, helps you recognize your gifts and put them to work in love.
 
-**Button/link:** [Take the Inner Alignment Audit](https://www.truthjblue.com/audit?utm_source=lm08_communicator_checklist&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=e6)
+It is a free, Christ-centered eBook by Jeremiah Van Wagner, available as a PDF and EPUB.
+
+**Button/link:** [Get the free eBook](https://www.truthjblue.com/created-to-serve?utm_source=lm08_communicator_checklist&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=e6)
 
 
 —
@@ -131,6 +133,8 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 **Preview text:** An optional next step.
 
 If you would like structured practice, the Eloquence self-study workshops in the Truth J Blue store give you cases for judging evidence, deciding and explaining aloud. They are optional. Reply and tell us which conversation you prepared for.
+
+Optional: if you would like a structured, paid self-assessment of four domains of your inner life, the Inner Alignment Audit is available in the Truth J Blue store: https://www.truthjblue.com/audit
 
 **Button/link:** [See the Eloquence workshops](https://store.truthjblue.com/product/eloquence-all-nine-self-study-workshops?utm_source=lm08_communicator_checklist&utm_medium=email&utm_campaign=lm08_communicator_checklist&utm_content=e7)
 

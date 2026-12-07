@@ -202,11 +202,7 @@ Reflection becomes direction when you choose a small, concrete step. Research on
 ## If you want to go further
 
 ::: cta
-Purpose is easier to hold when you can see where you stand. These are the next steps we offer:
-
-**1. Take the Inner Alignment Audit.** Twenty-eight statements across four domains of your inner life, with a clear picture of where you are aligned and where there is tension: [truthjblue.com/audit](https://www.truthjblue.com/audit)
-
-**2. Read the free eBook, *You Were Created to Serve*.** The story and the framework behind this checklist: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve)
+**Your next step: the free eBook.** *You Were Created to Serve* is the story and framework behind this checklist, free as a PDF and EPUB: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life, is available in the Truth J Blue store: [truthjblue.com/audit](https://www.truthjblue.com/audit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

@@ -13,7 +13,7 @@ For people considering guided one-to-one growth, the Private Mentorship Readines
 | **Differentiator** | Candid about 'not yet'; includes cautions about pressure and guaranteed results; does not pre-sell. |
 | **Voice** | We-voice, calm, invitational, faith-forward but non-dogmatic; *empowerment and encouragement*; *adventure* not *journey* |
 | **Proof we may use** | Only Truth J Blue's own facts and cited research. **No testimonials, user counts or results.** |
-| **Next steps we point to** | Request an interview for the Beyond the Veil Mentorship, Inner Alignment Audit |
+| **Next steps we point to** | Free eBook: You Were Created to Serve, Request an interview for the Beyond the Veil Mentorship, Inner Alignment Audit |
 
 ## 2. Opt-in page copy
 
@@ -67,11 +67,12 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 |---|---|
 | Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm12_mentorship_readiness&utm_content=bio-link` |
 | Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm12_mentorship_readiness&utm_content=signature` |
-| Delivery email → next step | `https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH?utm_source=lm12_mentorship_readiness&utm_medium=email&utm_campaign=lm12_mentorship_readiness&utm_content=delivery-cta` |
+| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm12_mentorship_readiness&utm_medium=email&utm_campaign=lm12_mentorship_readiness&utm_content=delivery-cta` |
 
 See `08-Quality-Assurance/Implementation-Spec.md` for the full measurement plan.
 
 ## 6. Next steps referenced (verified in the production repo)
+- Free eBook: You Were Created to Serve: https://www.truthjblue.com/created-to-serve
 - Request an interview for the Beyond the Veil Mentorship: https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH
 - Inner Alignment Audit: https://www.truthjblue.com/audit
 

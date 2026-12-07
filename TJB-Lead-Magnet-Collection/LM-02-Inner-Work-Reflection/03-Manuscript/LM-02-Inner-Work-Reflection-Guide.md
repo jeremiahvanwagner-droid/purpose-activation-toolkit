@@ -180,7 +180,7 @@ Five days will not change a lifetime of habits. They will show you that the gap 
 - [ ] One response I am glad I chose.
 
 ::: cta
-**If you would like a guided next step:** the Inner Alignment Audit helps you see where your inner life is aligned and where it is under tension: [truthjblue.com/audit](https://www.truthjblue.com/audit). For structured practice with nine everyday situations, see the *Inner-Work Integration Course* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
+**Your next step: the free eBook.** If this practice made you curious about who you are beneath the stories you tell, *You Were Created to Serve* starts with identity before activity: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). For structured practice with nine everyday situations, see the *Inner-Work Integration Course* in the Truth J Blue store: [store.truthjblue.com](https://store.truthjblue.com).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}

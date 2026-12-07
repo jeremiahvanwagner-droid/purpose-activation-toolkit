@@ -17,7 +17,7 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 ## 2. HighLevel build (create inactive)
 1. **Form** "LM-02 opt-in": First name, Email, consent checkbox; hidden fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`.
 2. **Tags on submit:** `lm:lm02_inner_work_guide`, `source:<utm_source>`; custom field `lm_segment = LM-02`.
-3. **Workflow** "LM-02 nurture" (inactive until approved): trigger = form submitted → tag → send delivery email → wait 1d → Email 2 → wait 2d → Email 3 → wait 2d → Email 4 → wait 2d → Email 5 (condition: skip CTA if `audit_completed`) → wait 3d → Email 6 → wait 4d → Email 7. **Exit** on unsubscribe, purchase tag or HAVEN flag.
+3. **Workflow** "LM-02 nurture" (inactive until approved): trigger = form submitted → tag → send delivery email → wait 1d → Email 2 → wait 2d → Email 3 → wait 2d → Email 4 → wait 2d → Email 5 (the eBook email; skip if the contact already requested the eBook) → wait 3d → Email 6 → wait 4d → Email 7. **Exit** on unsubscribe, purchase tag or HAVEN flag.
 4. **Thank-you page** with the copy in `06-Marketing-Copy/Marketing-Package.md`.
 5. **Compliance:** consent captured and stored; unsubscribe link and physical address in every email; double-check the privacy policy covers email marketing.
 
@@ -29,16 +29,16 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 - Use these for creative and channel decisions. They cannot identify a person.
 
 ### Buyer-level / subscriber-level (consented, contact-linked)
-- Opt-in → email opens/clicks → Audit start/completion → purchase, linked by HighLevel contact ID.
-- The repo's `app/api/audit-complete/route.ts` already stores `utm_source` as the lead's `source` in `audit_leads`; using `utm_source=lm02_inner_work_guide` on email CTAs to the Audit would let completions be attributed to this magnet **without code changes** (verify with CIPHER/PRISM).
+- Opt-in → email opens/clicks → eBook request (main CTA) → optional Audit start/completion or purchase, linked by HighLevel contact ID.
+- Main CTA is the free eBook. Its live page embeds a HighLevel form (`YWCTS — Free eBook Request`). To attribute eBook requests to this magnet, link with `utm_source=lm02_inner_work_guide` and ask CIPHER whether that form can capture UTM values in hidden fields (not verified). The repo's `app/api/audit-complete/route.ts` already stores `utm_source` for the optional Audit link, so Audit starts can be attributed **without code changes** (verify with CIPHER/PRISM).
 - Keep personal data minimal; no sensitive reflection content is ever collected (the PDFs are completed offline).
 - Retain according to the privacy policy; provide deletion on request.
 
 ### Events (names proposed)
-`lm_view` · `lm_optin_submit` · `lm_download_click` · `lm_email_click` (with `link_id`) · `lm_audit_click` · `lm_reply` (manual tag)
+`lm_view` · `lm_optin_submit` · `lm_download_click` · `lm_email_click` (with `link_id`) · `lm_ebook_click` (main CTA) · `lm_ebook_request` · `lm_audit_click` (optional) · `lm_reply` (manual tag)
 
 ### Metrics (set targets only after a baseline)
-Opt-in rate; delivery-email open and download-click rates; click-to-Audit rate; Audit completion rate from this source; unsubscribe and spam-complaint rates; reply rate. **No benchmark numbers are asserted in this package.**
+Opt-in rate; delivery-email open and download-click rates; click-to-eBook rate and eBook requests from this source (main CTA); optional click-to-Audit rate and Audit completions from this source; unsubscribe and spam-complaint rates; reply rate. **No benchmark numbers are asserted in this package.**
 
 ## 4. UTM scheme
 `utm_source=<platform or lm02_inner_work_guide>` · `utm_medium=<social|email|organic|ads>` · `utm_campaign=lm02_inner_work_guide` · `utm_content=<placement>`

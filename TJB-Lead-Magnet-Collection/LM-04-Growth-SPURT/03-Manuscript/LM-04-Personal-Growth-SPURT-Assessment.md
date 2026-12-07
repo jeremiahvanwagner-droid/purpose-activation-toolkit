@@ -155,7 +155,7 @@ Retake this assessment in about 90 days. Compare your totals, not to anyone else
 :::
 
 ::: cta
-**Go deeper on direction.** The Inner Alignment Audit looks at four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). **Turn clarity into action.** The Purpose Activation Toolkit offers four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
+**Your next step: the free eBook.** Direction starts with identity, then gifts, then everyday service. *You Were Created to Serve* walks through all three: [truthjblue.com/created-to-serve](https://www.truthjblue.com/created-to-serve). **Optional:** the Inner Alignment Audit, a paid self-assessment of four domains of your inner life: [truthjblue.com/audit](https://www.truthjblue.com/audit). To turn clarity into action, the Purpose Activation Toolkit offers four interactive modules for daily, aligned action: [store.truthjblue.com/product/purpose-activation-toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit).
 :::
 
 # Sources and Notes {kicker="Appendix" .appx}
