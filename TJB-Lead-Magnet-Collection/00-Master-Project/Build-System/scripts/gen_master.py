@@ -250,7 +250,7 @@ H = [("AXIOM", "Strategy owner (outside the 12-seat roster)", "Approves funnel p
      ("PRISM", "Measurement", "Implements Measurement-Summary events and reports."),
      ("HAVEN", "Community and sensitive inbound", "Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons.")]
 md = [f"# Handoff Index\n\n{DRAFT}\n",
-      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`.\n",
+      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`; paste-ready data is in `Handoff-Work-Orders/GHL-Build-Pack/`.\n",
       "| Agent | Role | Receives |", "|---|---|---|"]
 md += [f"| {a} | {r} | {t} |" for a, r, t in H]
 md += ["", "## Per lead magnet: where each deliverable goes", "", "| LM | PDFs and sources → FORGE | Landing / thank-you / delivery → CIPHER, PATHWAY | Copy and scripts → MUSE, ARCH | Measurement → PRISM |", "|---|---|---|---|---|"]
@@ -354,7 +354,7 @@ ORDERS = {
   "Do not change prices, checkout, or existing production pages."),
  "PATHWAY": ("Funnels and workflows",
   ["From each `08-Quality-Assurance/Implementation-Spec.md`, build the opt-in and thank-you funnel pages, the form, tags, delivery email and 7-step nurture workflow in HighLevel (GHL), all **switched off**. The main call to action is the free eBook (A-19); reuse the existing free-eBook form pattern where it fits.",
-   "Paste the delivery and nurture copy from `06-Marketing-Copy/Nurture-Sequence.md` exactly; insert the approved reply-to and mailing address (gate G1).",
+   "Use `Handoff-Work-Orders/GHL-Build-Pack/` (`lead-magnets.csv`, `emails.csv`) to paste the page, delivery and nurture copy exactly; insert the approved reply-to and mailing address (gate G1). The Markdown files in each lead magnet folder hold the same text.",
    "Run the internal test (gate G3) with internal addresses only; export the results to NEXUS.",
    "Turn a workflow on only when NEXUS confirms gates G0-G5 for that wave."],
   "Do not import any customer list. Do not enable sending before G5."),
@@ -386,7 +386,7 @@ ORDERS = {
    "Escalate anything urgent to a human immediately."],
   "Do not give clinical or crisis advice beyond directing people to qualified help."),
  "NEXUS": ("Queue lead",
-  ["Route every open item in `Approval-Register.md` to its owner and track it to closure.",
+  ["Route every open item in `Approval-Register.md` to its owner and track it to closure; `GHL-Build-Pack/approval-tracker.csv` is the same list as a tracker (add decided_by, date and notes as items close).",
    "Confirm each gate (G0-G5) before PATHWAY switches a wave on; keep LM-04 on hold until A-04 closes.",
    "Collect test results and sign-offs in one place."],
   "NEXUS does not approve releases; the founder does."),
@@ -445,5 +445,59 @@ md += ["", "## Findings",
        "3. A live free-eBook funnel already exists (HighLevel form 'YWCTS — Free eBook Request', with UTM source 'ywcts-ebook' and a Toolkit next step). PATHWAY and CIPHER should copy that pattern for the new lead magnets.",
        "4. The live footer shows the company mailing address and support@truthjblue.com, now used in the email copy pending your confirmation (A-14)."]
 w(MASTER / "Link-Test-Report.md", "\n".join(md))
+
+# ---------------------------------------------------------------- GHL build pack (paste-ready CSVs)
+import gen_docs  # noqa: E402  (same LMS, CTA policy already applied)
+EBK_URL = "https://www.truthjblue.com/created-to-serve"
+PACK = MASTER / "Handoff-Work-Orders" / "GHL-Build-Pack"
+PACK.mkdir(parents=True, exist_ok=True)
+ADDR = "Truth J Blue LLC, 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114"
+def csvw(name, fields, rows):
+    with open(PACK / name, "w", newline="", encoding="utf-8") as fh:
+        cw = csv.DictWriter(fh, fieldnames=fields); cw.writeheader(); cw.writerows(rows)
+lm_rows, em_rows, so_rows = [], [], []
+for code, d in LMS.items():
+    t = d["tag"]; m = d["marketing"]; wave = wave_of[code]
+    pdf = f"{d['file']}-Digital.pdf"; prt = f"{d['file']}-Print.pdf"
+    lm_rows.append(dict(lm=code, title=d["title"], wave=wave, status="DRAFT: do not publish until gates G0-G5 pass",
+        funnel_page_headline_options=" || ".join(m["headlines"]), subheadline=m["subhead"], bullets=" || ".join(m["bullets"]),
+        button_text=m["button"], form_fields="Email (required); First name (optional)", consent_text="See Marketing-Package.md; LOGOS to match the privacy policy",
+        thank_you_headline=m["ty_head"], thank_you_body=m["ty_body"], delivery_subject=m["d_subject"], delivery_preview=m["d_preview"],
+        delivery_body=m["d_body"], digital_pdf=pdf, print_pdf=prt, cover_png=f"{d['file']}-Cover.png", utm_source=t,
+        main_cta="Free eBook: You Were Created to Serve", main_cta_url=f"{EBK_URL}?{gen_docs.utm(t,'email','delivery-cta',src=t)}",
+        ghl_tag=f"lm:{t}", workflow_name=f"{code} nurture (build OFF)", reply_to="support@truthjblue.com (HAVEN to confirm monitored)", mailing_address=ADDR))
+    days = [0, 1, 3, 5, 7, 10, 14]
+    for i, e in enumerate(d["emails"]):
+        url = e[4]
+        if url.startswith("http"): url += ("&" if "?" in url else "?") + gen_docs.utm(t, "email", f"e{i+1}", src=t)
+        em_rows.append(dict(lm=code, step=i+1, send_day=days[i], subject=e[0], preview=e[1], body=e[2], button_text=e[3], button_url=url,
+                            footer=f"{ADDR} | {{{{unsubscribe_link}}}}", status="DRAFT"))
+    sc = d["social"]
+    for i, c in enumerate(sc["captions"], 1): so_rows.append(dict(lm=code, kind="caption", n=i, text=c, status="DRAFT"))
+    for i, c in enumerate(sc["hooks"], 1): so_rows.append(dict(lm=code, kind="hook", n=i, text=c, status="DRAFT"))
+    so_rows.append(dict(lm=code, kind="video script (30-60s)", n=1, text=" | ".join(" - ".join(x) if isinstance(x, tuple) else x for x in sc["script"]), status="DRAFT"))
+    so_rows.append(dict(lm=code, kind="carousel outline", n=1, text=" / ".join(sc["carousel"]), status="DRAFT"))
+    for i, c in enumerate(sc["visuals"], 1): so_rows.append(dict(lm=code, kind="promo visual concept", n=i, text=c, status="DRAFT"))
+csvw("lead-magnets.csv", list(lm_rows[0].keys()), lm_rows)
+csvw("emails.csv", list(em_rows[0].keys()), em_rows)
+csvw("social.csv", list(so_rows[0].keys()), so_rows)
+ap_rows = [dict(id=a[0], applies_to=a[1], issue=a[2], owner=a[3], recommended_action=a[4], status=("DECIDED 2026-12-07" if a[0] == "A-19" else "PENDING"), decided_by="", date="", notes="") for a in A]
+csvw("approval-tracker.csv", list(ap_rows[0].keys()), ap_rows)
+w(PACK / "README.md", f"""# GHL Build Pack
+
+{DRAFT}
+
+Paste-ready data for PATHWAY and CIPHER, one row per item, so nothing has to be retyped from the Markdown files. **Nothing here has been loaded into HighLevel.** Build everything switched off and follow `../../Go-Live-Runbook.md`.
+
+| File | Rows | Use |
+|---|---|---|
+| `lead-magnets.csv` | 12 | Funnel page copy, form fields, thank-you copy, delivery email, file names, UTM source, tag and workflow name per lead magnet |
+| `emails.csv` | 84 | The 7-email nurture sequence for each lead magnet: send day, subject, preview, body, button and tracked link, footer |
+| `social.csv` | {len(so_rows)} | Captions, hooks, 30-60 s scripts, carousel outlines and visual concepts. All drafts |
+| `approval-tracker.csv` | {len(ap_rows)} | The Approval Register as a tracker NEXUS can import: add decided_by, date and notes as items close |
+
+Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); the LM-04 row is on HOLD (A-04).
+Source of truth is `Build-System/scripts/lm_data*.py`; regenerate with `python3 -I scripts/gen_master.py`.
+""")
 
 print("master docs written:", len(rows), "registered files")

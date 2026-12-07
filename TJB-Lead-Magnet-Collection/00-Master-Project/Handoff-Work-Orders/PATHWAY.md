@@ -6,7 +6,7 @@ Read first: `Go-Live-Runbook.md` (gates), `Approval-Register.md`, `Handoff-Index
 
 ## Tasks
 1. From each `08-Quality-Assurance/Implementation-Spec.md`, build the opt-in and thank-you funnel pages, the form, tags, delivery email and 7-step nurture workflow in HighLevel (GHL), all **switched off**. The main call to action is the free eBook (A-19); reuse the existing free-eBook form pattern where it fits.
-2. Paste the delivery and nurture copy from `06-Marketing-Copy/Nurture-Sequence.md` exactly; insert the approved reply-to and mailing address (gate G1).
+2. Use `Handoff-Work-Orders/GHL-Build-Pack/` (`lead-magnets.csv`, `emails.csv`) to paste the page, delivery and nurture copy exactly; insert the approved reply-to and mailing address (gate G1). The Markdown files in each lead magnet folder hold the same text.
 3. Run the internal test (gate G3) with internal addresses only; export the results to NEXUS.
 4. Turn a workflow on only when NEXUS confirms gates G0-G5 for that wave.
 
