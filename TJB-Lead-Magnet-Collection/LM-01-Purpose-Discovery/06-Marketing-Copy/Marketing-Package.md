@@ -47,7 +47,7 @@ Check your inbox in the next few minutes for your download link. If it is not th
 ## 4. Delivery email
 **Subject:** Your Purpose Discovery Checklist is here
 **Preview text:** Thirty minutes, a pen and an honest cup of coffee.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your Purpose Discovery Checklist: [DOWNLOAD LINK].
 
@@ -63,7 +63,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)

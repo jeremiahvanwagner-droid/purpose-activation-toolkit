@@ -9,7 +9,7 @@ import lm_data2  # noqa: F401  (registers LM-07..12 into LMS)
 
 ROOT = Path(__file__).resolve().parents[3]
 DRAFT = "> **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**\n"
-UNSUB = "\n\n—\nTruth J Blue LLC · {{physical_address}}\n{{unsubscribe_link}}\n"
+UNSUB = "\n\n—\nTruth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114\n{{unsubscribe_link}}\n"
 
 def w(path: Path, text: str):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -171,7 +171,7 @@ def marketing(c, d):
 ## 4. Delivery email
 **Subject:** {m['d_subject']}
 **Preview text:** {m['d_preview']}
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 {m['d_body']}
 {UNSUB}
@@ -237,7 +237,7 @@ def nurture(c, d):
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
 - Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
-- Every email carries unsubscribe and physical-address placeholders (CAN-SPAM) that PATHWAY must fill.
+- Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
 {body}

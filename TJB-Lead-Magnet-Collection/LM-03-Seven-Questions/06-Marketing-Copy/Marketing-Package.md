@@ -47,7 +47,7 @@ Check your inbox for your download link in a few minutes. In the meantime, a fir
 ## 4. Delivery email
 **Subject:** Your Seven Questions Beyond the Surface
 **Preview text:** One question a day for a week works best.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your guide: [DOWNLOAD LINK].
 
@@ -59,7 +59,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)

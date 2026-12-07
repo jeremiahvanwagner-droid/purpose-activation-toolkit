@@ -10,14 +10,14 @@ No asset below has been published, sent, scheduled or linked from a live page.
 |---|---|---|---|---|---|---|---|---|
 | LM-01-001 | LM-01 | Research | `LM-01-Purpose-Discovery/01-Research/Research-Brief.md` | MD |  | 5066 | Draft — pending approval | LOGOS |
 | LM-01-002 | LM-01 | Educational blueprint | `LM-01-Purpose-Discovery/02-Educational-Blueprint/Educational-Blueprint.md` | MD |  | 2582 | Draft — pending approval | FORGE |
-| LM-01-003 | LM-01 | Manuscript (source of truth) | `LM-01-Purpose-Discovery/03-Manuscript/LM-01-Purpose-Discovery-Checklist.md` | MD |  | 10779 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-01-004 | LM-01 | Editable source | `LM-01-Purpose-Discovery/04-Editable-Design/LM-01-Purpose-Discovery-Checklist-Editable.docx` | DOCX |  | 16075 | Draft — pending approval | FORGE |
-| LM-01-005 | LM-01 | Editable source | `LM-01-Purpose-Discovery/04-Editable-Design/LM-01-Purpose-Discovery-Checklist-source.html` | HTML |  | 296832 | Draft — pending approval | FORGE |
+| LM-01-003 | LM-01 | Manuscript (source of truth) | `LM-01-Purpose-Discovery/03-Manuscript/LM-01-Purpose-Discovery-Checklist.md` | MD |  | 10774 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-01-004 | LM-01 | Editable source | `LM-01-Purpose-Discovery/04-Editable-Design/LM-01-Purpose-Discovery-Checklist-Editable.docx` | DOCX |  | 16073 | Draft — pending approval | FORGE |
+| LM-01-005 | LM-01 | Editable source | `LM-01-Purpose-Discovery/04-Editable-Design/LM-01-Purpose-Discovery-Checklist-source.html` | HTML |  | 296827 | Draft — pending approval | FORGE |
 | LM-01-006 | LM-01 | Designed asset | `LM-01-Purpose-Discovery/05-PDF-Deliverables/LM-01-Purpose-Discovery-Checklist-Cover.png` | PNG |  | 208012 | Draft — pending approval | Truth J Blue (founder) |
-| LM-01-007 | LM-01 | Designed asset | `LM-01-Purpose-Discovery/05-PDF-Deliverables/LM-01-Purpose-Discovery-Checklist-Digital.pdf` | PDF | 12 | 229176 | Draft — pending approval | Truth J Blue (founder) |
-| LM-01-008 | LM-01 | Designed asset | `LM-01-Purpose-Discovery/05-PDF-Deliverables/LM-01-Purpose-Discovery-Checklist-Print.pdf` | PDF | 10 | 227325 | Draft — pending approval | Truth J Blue (founder) |
-| LM-01-009 | LM-01 | Marketing copy | `LM-01-Purpose-Discovery/06-Marketing-Copy/Marketing-Package.md` | MD |  | 5317 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-01-010 | LM-01 | Marketing copy | `LM-01-Purpose-Discovery/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 7200 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-01-007 | LM-01 | Designed asset | `LM-01-Purpose-Discovery/05-PDF-Deliverables/LM-01-Purpose-Discovery-Checklist-Digital.pdf` | PDF | 12 | 229142 | Draft — pending approval | Truth J Blue (founder) |
+| LM-01-008 | LM-01 | Designed asset | `LM-01-Purpose-Discovery/05-PDF-Deliverables/LM-01-Purpose-Discovery-Checklist-Print.pdf` | PDF | 10 | 227322 | Draft — pending approval | Truth J Blue (founder) |
+| LM-01-009 | LM-01 | Marketing copy | `LM-01-Purpose-Discovery/06-Marketing-Copy/Marketing-Package.md` | MD |  | 5402 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-01-010 | LM-01 | Marketing copy | `LM-01-Purpose-Discovery/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 7567 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-01-011 | LM-01 | Promotional asset | `LM-01-Purpose-Discovery/07-Promotional-Assets/LM-01-Purpose-Discovery-Checklist-Promo-Card-4x5.png` | PNG |  | 155834 | Draft — pending approval | Truth J Blue (founder) |
 | LM-01-012 | LM-01 | Promotional asset | `LM-01-Purpose-Discovery/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 3294 | Draft — pending approval | Truth J Blue (founder) |
 | LM-01-013 | LM-01 | QA / spec | `LM-01-Purpose-Discovery/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5017 | Draft — pending approval | LOGOS |
@@ -31,8 +31,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-02-021 | LM-02 | Designed asset | `LM-02-Inner-Work-Reflection/05-PDF-Deliverables/LM-02-Inner-Work-Reflection-Guide-Cover.png` | PNG |  | 115868 | Draft — pending approval | Truth J Blue (founder) |
 | LM-02-022 | LM-02 | Designed asset | `LM-02-Inner-Work-Reflection/05-PDF-Deliverables/LM-02-Inner-Work-Reflection-Guide-Digital.pdf` | PDF | 12 | 179038 | Draft — pending approval | Truth J Blue (founder) |
 | LM-02-023 | LM-02 | Designed asset | `LM-02-Inner-Work-Reflection/05-PDF-Deliverables/LM-02-Inner-Work-Reflection-Guide-Print.pdf` | PDF | 10 | 177314 | Draft — pending approval | Truth J Blue (founder) |
-| LM-02-024 | LM-02 | Marketing copy | `LM-02-Inner-Work-Reflection/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4741 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-02-025 | LM-02 | Marketing copy | `LM-02-Inner-Work-Reflection/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6352 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-02-024 | LM-02 | Marketing copy | `LM-02-Inner-Work-Reflection/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4826 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-02-025 | LM-02 | Marketing copy | `LM-02-Inner-Work-Reflection/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6719 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-02-026 | LM-02 | Promotional asset | `LM-02-Inner-Work-Reflection/07-Promotional-Assets/LM-02-Inner-Work-Reflection-Guide-Promo-Card-4x5.png` | PNG |  | 107665 | Draft — pending approval | Truth J Blue (founder) |
 | LM-02-027 | LM-02 | Promotional asset | `LM-02-Inner-Work-Reflection/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2696 | Draft — pending approval | Truth J Blue (founder) |
 | LM-02-028 | LM-02 | QA / spec | `LM-02-Inner-Work-Reflection/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5013 | Draft — pending approval | LOGOS |
@@ -46,8 +46,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-03-036 | LM-03 | Designed asset | `LM-03-Seven-Questions/05-PDF-Deliverables/LM-03-Seven-Questions-Beyond-the-Surface-Cover.png` | PNG |  | 148303 | Draft — pending approval | Truth J Blue (founder) |
 | LM-03-037 | LM-03 | Designed asset | `LM-03-Seven-Questions/05-PDF-Deliverables/LM-03-Seven-Questions-Beyond-the-Surface-Digital.pdf` | PDF | 10 | 147883 | Draft — pending approval | Truth J Blue (founder) |
 | LM-03-038 | LM-03 | Designed asset | `LM-03-Seven-Questions/05-PDF-Deliverables/LM-03-Seven-Questions-Beyond-the-Surface-Print.pdf` | PDF | 8 | 145346 | Draft — pending approval | Truth J Blue (founder) |
-| LM-03-039 | LM-03 | Marketing copy | `LM-03-Seven-Questions/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4677 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-03-040 | LM-03 | Marketing copy | `LM-03-Seven-Questions/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6173 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-03-039 | LM-03 | Marketing copy | `LM-03-Seven-Questions/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4762 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-03-040 | LM-03 | Marketing copy | `LM-03-Seven-Questions/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6540 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-03-041 | LM-03 | Promotional asset | `LM-03-Seven-Questions/07-Promotional-Assets/LM-03-Seven-Questions-Beyond-the-Surface-Promo-Card-4x5.png` | PNG |  | 115104 | Draft — pending approval | Truth J Blue (founder) |
 | LM-03-042 | LM-03 | Promotional asset | `LM-03-Seven-Questions/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2649 | Draft — pending approval | Truth J Blue (founder) |
 | LM-03-043 | LM-03 | QA / spec | `LM-03-Seven-Questions/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5044 | Draft — pending approval | LOGOS |
@@ -61,8 +61,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-04-051 | LM-04 | Designed asset | `LM-04-Growth-SPURT/05-PDF-Deliverables/LM-04-Personal-Growth-SPURT-Assessment-Cover.png` | PNG |  | 115025 | Draft — pending approval | Truth J Blue (founder) |
 | LM-04-052 | LM-04 | Designed asset | `LM-04-Growth-SPURT/05-PDF-Deliverables/LM-04-Personal-Growth-SPURT-Assessment-Digital.pdf` | PDF | 10 | 248673 | Draft — pending approval | Truth J Blue (founder) |
 | LM-04-053 | LM-04 | Designed asset | `LM-04-Growth-SPURT/05-PDF-Deliverables/LM-04-Personal-Growth-SPURT-Assessment-Print.pdf` | PDF | 8 | 247692 | Draft — pending approval | Truth J Blue (founder) |
-| LM-04-054 | LM-04 | Marketing copy | `LM-04-Growth-SPURT/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4770 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-04-055 | LM-04 | Marketing copy | `LM-04-Growth-SPURT/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6052 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-04-054 | LM-04 | Marketing copy | `LM-04-Growth-SPURT/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4855 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-04-055 | LM-04 | Marketing copy | `LM-04-Growth-SPURT/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6419 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-04-056 | LM-04 | Promotional asset | `LM-04-Growth-SPURT/07-Promotional-Assets/LM-04-Personal-Growth-SPURT-Assessment-Promo-Card-4x5.png` | PNG |  | 119797 | Draft — pending approval | Truth J Blue (founder) |
 | LM-04-057 | LM-04 | Promotional asset | `LM-04-Growth-SPURT/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2598 | Draft — pending approval | Truth J Blue (founder) |
 | LM-04-058 | LM-04 | QA / spec | `LM-04-Growth-SPURT/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5022 | Draft — pending approval | LOGOS |
@@ -76,8 +76,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-05-066 | LM-05 | Designed asset | `LM-05-Created-to-Serve/05-PDF-Deliverables/LM-05-Created-to-Serve-Companion-Worksheet-Cover.png` | PNG |  | 173829 | Draft — pending approval | Truth J Blue (founder) |
 | LM-05-067 | LM-05 | Designed asset | `LM-05-Created-to-Serve/05-PDF-Deliverables/LM-05-Created-to-Serve-Companion-Worksheet-Digital.pdf` | PDF | 11 | 173416 | Draft — pending approval | Truth J Blue (founder) |
 | LM-05-068 | LM-05 | Designed asset | `LM-05-Created-to-Serve/05-PDF-Deliverables/LM-05-Created-to-Serve-Companion-Worksheet-Print.pdf` | PDF | 10 | 171971 | Draft — pending approval | Truth J Blue (founder) |
-| LM-05-069 | LM-05 | Marketing copy | `LM-05-Created-to-Serve/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4656 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-05-070 | LM-05 | Marketing copy | `LM-05-Created-to-Serve/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5462 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-05-069 | LM-05 | Marketing copy | `LM-05-Created-to-Serve/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4741 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-05-070 | LM-05 | Marketing copy | `LM-05-Created-to-Serve/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5829 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-05-071 | LM-05 | Promotional asset | `LM-05-Created-to-Serve/07-Promotional-Assets/LM-05-Created-to-Serve-Companion-Worksheet-Promo-Card-4x5.png` | PNG |  | 111590 | Draft — pending approval | Truth J Blue (founder) |
 | LM-05-072 | LM-05 | Promotional asset | `LM-05-Created-to-Serve/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2422 | Draft — pending approval | Truth J Blue (founder) |
 | LM-05-073 | LM-05 | QA / spec | `LM-05-Created-to-Serve/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5067 | Draft — pending approval | LOGOS |
@@ -92,8 +92,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-06-082 | LM-06 | Designed asset | `LM-06-Inner-Misalignment/05-PDF-Deliverables/LM-06-Five-Indicators-of-Inner-Misalignment-Cover.png` | PNG |  | 138162 | Draft — pending approval | Truth J Blue (founder) |
 | LM-06-083 | LM-06 | Designed asset | `LM-06-Inner-Misalignment/05-PDF-Deliverables/LM-06-Five-Indicators-of-Inner-Misalignment-Digital.pdf` | PDF | 11 | 165523 | Draft — pending approval | Truth J Blue (founder) |
 | LM-06-084 | LM-06 | Designed asset | `LM-06-Inner-Misalignment/05-PDF-Deliverables/LM-06-Five-Indicators-of-Inner-Misalignment-Print.pdf` | PDF | 8 | 159992 | Draft — pending approval | Truth J Blue (founder) |
-| LM-06-085 | LM-06 | Marketing copy | `LM-06-Inner-Misalignment/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4643 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-06-086 | LM-06 | Marketing copy | `LM-06-Inner-Misalignment/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5679 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-06-085 | LM-06 | Marketing copy | `LM-06-Inner-Misalignment/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4728 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-06-086 | LM-06 | Marketing copy | `LM-06-Inner-Misalignment/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6046 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-06-087 | LM-06 | Promotional asset | `LM-06-Inner-Misalignment/07-Promotional-Assets/LM-06-Five-Indicators-of-Inner-Misalignment-Promo-Card-4x5.png` | PNG |  | 116985 | Draft — pending approval | Truth J Blue (founder) |
 | LM-06-088 | LM-06 | Promotional asset | `LM-06-Inner-Misalignment/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2493 | Draft — pending approval | Truth J Blue (founder) |
 | LM-06-089 | LM-06 | QA / spec | `LM-06-Inner-Misalignment/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5059 | Draft — pending approval | LOGOS |
@@ -107,8 +107,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-07-097 | LM-07 | Designed asset | `LM-07-Mindset-Reset/05-PDF-Deliverables/LM-07-Mindset-Reset-Challenge-Cover.png` | PNG |  | 134387 | Draft — pending approval | Truth J Blue (founder) |
 | LM-07-098 | LM-07 | Designed asset | `LM-07-Mindset-Reset/05-PDF-Deliverables/LM-07-Mindset-Reset-Challenge-Digital.pdf` | PDF | 10 | 151491 | Draft — pending approval | Truth J Blue (founder) |
 | LM-07-099 | LM-07 | Designed asset | `LM-07-Mindset-Reset/05-PDF-Deliverables/LM-07-Mindset-Reset-Challenge-Print.pdf` | PDF | 8 | 148905 | Draft — pending approval | Truth J Blue (founder) |
-| LM-07-100 | LM-07 | Marketing copy | `LM-07-Mindset-Reset/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4697 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-07-101 | LM-07 | Marketing copy | `LM-07-Mindset-Reset/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5471 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-07-100 | LM-07 | Marketing copy | `LM-07-Mindset-Reset/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4782 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-07-101 | LM-07 | Marketing copy | `LM-07-Mindset-Reset/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5838 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-07-102 | LM-07 | Promotional asset | `LM-07-Mindset-Reset/07-Promotional-Assets/LM-07-Mindset-Reset-Challenge-Promo-Card-4x5.png` | PNG |  | 124022 | Draft — pending approval | Truth J Blue (founder) |
 | LM-07-103 | LM-07 | Promotional asset | `LM-07-Mindset-Reset/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2350 | Draft — pending approval | Truth J Blue (founder) |
 | LM-07-104 | LM-07 | QA / spec | `LM-07-Mindset-Reset/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 4981 | Draft — pending approval | LOGOS |
@@ -122,8 +122,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-08-112 | LM-08 | Designed asset | `LM-08-Confident-Communicator/05-PDF-Deliverables/LM-08-Confident-Communicators-Checklist-Cover.png` | PNG |  | 148432 | Draft — pending approval | Truth J Blue (founder) |
 | LM-08-113 | LM-08 | Designed asset | `LM-08-Confident-Communicator/05-PDF-Deliverables/LM-08-Confident-Communicators-Checklist-Digital.pdf` | PDF | 10 | 166077 | Draft — pending approval | Truth J Blue (founder) |
 | LM-08-114 | LM-08 | Designed asset | `LM-08-Confident-Communicator/05-PDF-Deliverables/LM-08-Confident-Communicators-Checklist-Print.pdf` | PDF | 8 | 162958 | Draft — pending approval | Truth J Blue (founder) |
-| LM-08-115 | LM-08 | Marketing copy | `LM-08-Confident-Communicator/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4836 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-08-116 | LM-08 | Marketing copy | `LM-08-Confident-Communicator/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5720 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-08-115 | LM-08 | Marketing copy | `LM-08-Confident-Communicator/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4921 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-08-116 | LM-08 | Marketing copy | `LM-08-Confident-Communicator/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6087 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-08-117 | LM-08 | Promotional asset | `LM-08-Confident-Communicator/07-Promotional-Assets/LM-08-Confident-Communicators-Checklist-Promo-Card-4x5.png` | PNG |  | 118699 | Draft — pending approval | Truth J Blue (founder) |
 | LM-08-118 | LM-08 | Promotional asset | `LM-08-Confident-Communicator/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2309 | Draft — pending approval | Truth J Blue (founder) |
 | LM-08-119 | LM-08 | QA / spec | `LM-08-Confident-Communicator/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5068 | Draft — pending approval | LOGOS |
@@ -137,8 +137,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-09-127 | LM-09 | Designed asset | `LM-09-Personal-Authority/05-PDF-Deliverables/LM-09-Personal-Authority-Inventory-Cover.png` | PNG |  | 132731 | Draft — pending approval | Truth J Blue (founder) |
 | LM-09-128 | LM-09 | Designed asset | `LM-09-Personal-Authority/05-PDF-Deliverables/LM-09-Personal-Authority-Inventory-Digital.pdf` | PDF | 10 | 211529 | Draft — pending approval | Truth J Blue (founder) |
 | LM-09-129 | LM-09 | Designed asset | `LM-09-Personal-Authority/05-PDF-Deliverables/LM-09-Personal-Authority-Inventory-Print.pdf` | PDF | 9 | 211213 | Draft — pending approval | Truth J Blue (founder) |
-| LM-09-130 | LM-09 | Marketing copy | `LM-09-Personal-Authority/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4816 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-09-131 | LM-09 | Marketing copy | `LM-09-Personal-Authority/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5780 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-09-130 | LM-09 | Marketing copy | `LM-09-Personal-Authority/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4901 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-09-131 | LM-09 | Marketing copy | `LM-09-Personal-Authority/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6147 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-09-132 | LM-09 | Promotional asset | `LM-09-Personal-Authority/07-Promotional-Assets/LM-09-Personal-Authority-Inventory-Promo-Card-4x5.png` | PNG |  | 110070 | Draft — pending approval | Truth J Blue (founder) |
 | LM-09-133 | LM-09 | Promotional asset | `LM-09-Personal-Authority/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2301 | Draft — pending approval | Truth J Blue (founder) |
 | LM-09-134 | LM-09 | QA / spec | `LM-09-Personal-Authority/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5030 | Draft — pending approval | LOGOS |
@@ -152,8 +152,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-10-142 | LM-10 | Designed asset | `LM-10-AI-Readiness/05-PDF-Deliverables/LM-10-AI-Readiness-Assessment-Cover.png` | PNG |  | 156120 | Draft — pending approval | Truth J Blue (founder) |
 | LM-10-143 | LM-10 | Designed asset | `LM-10-AI-Readiness/05-PDF-Deliverables/LM-10-AI-Readiness-Assessment-Digital.pdf` | PDF | 9 | 226072 | Draft — pending approval | Truth J Blue (founder) |
 | LM-10-144 | LM-10 | Designed asset | `LM-10-AI-Readiness/05-PDF-Deliverables/LM-10-AI-Readiness-Assessment-Print.pdf` | PDF | 8 | 226247 | Draft — pending approval | Truth J Blue (founder) |
-| LM-10-145 | LM-10 | Marketing copy | `LM-10-AI-Readiness/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4641 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-10-146 | LM-10 | Marketing copy | `LM-10-AI-Readiness/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5639 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-10-145 | LM-10 | Marketing copy | `LM-10-AI-Readiness/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4726 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-10-146 | LM-10 | Marketing copy | `LM-10-AI-Readiness/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6006 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-10-147 | LM-10 | Promotional asset | `LM-10-AI-Readiness/07-Promotional-Assets/LM-10-AI-Readiness-Assessment-Promo-Card-4x5.png` | PNG |  | 128319 | Draft — pending approval | Truth J Blue (founder) |
 | LM-10-148 | LM-10 | Promotional asset | `LM-10-AI-Readiness/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2359 | Draft — pending approval | Truth J Blue (founder) |
 | LM-10-149 | LM-10 | QA / spec | `LM-10-AI-Readiness/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 4977 | Draft — pending approval | LOGOS |
@@ -167,8 +167,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-11-157 | LM-11 | Designed asset | `LM-11-Growth-by-Choice/05-PDF-Deliverables/LM-11-Growth-by-Choice-Starter-Guide-Cover.png` | PNG |  | 136015 | Draft — pending approval | Truth J Blue (founder) |
 | LM-11-158 | LM-11 | Designed asset | `LM-11-Growth-by-Choice/05-PDF-Deliverables/LM-11-Growth-by-Choice-Starter-Guide-Digital.pdf` | PDF | 9 | 164590 | Draft — pending approval | Truth J Blue (founder) |
 | LM-11-159 | LM-11 | Designed asset | `LM-11-Growth-by-Choice/05-PDF-Deliverables/LM-11-Growth-by-Choice-Starter-Guide-Print.pdf` | PDF | 8 | 163450 | Draft — pending approval | Truth J Blue (founder) |
-| LM-11-160 | LM-11 | Marketing copy | `LM-11-Growth-by-Choice/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4563 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-11-161 | LM-11 | Marketing copy | `LM-11-Growth-by-Choice/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5378 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-11-160 | LM-11 | Marketing copy | `LM-11-Growth-by-Choice/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4648 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-11-161 | LM-11 | Marketing copy | `LM-11-Growth-by-Choice/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5745 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-11-162 | LM-11 | Promotional asset | `LM-11-Growth-by-Choice/07-Promotional-Assets/LM-11-Growth-by-Choice-Starter-Guide-Promo-Card-4x5.png` | PNG |  | 127615 | Draft — pending approval | Truth J Blue (founder) |
 | LM-11-163 | LM-11 | Promotional asset | `LM-11-Growth-by-Choice/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2288 | Draft — pending approval | Truth J Blue (founder) |
 | LM-11-164 | LM-11 | QA / spec | `LM-11-Growth-by-Choice/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5028 | Draft — pending approval | LOGOS |
@@ -182,8 +182,8 @@ No asset below has been published, sent, scheduled or linked from a live page.
 | LM-12-172 | LM-12 | Designed asset | `LM-12-Mentorship-Readiness/05-PDF-Deliverables/LM-12-Private-Mentorship-Readiness-Guide-Cover.png` | PNG |  | 142088 | Draft — pending approval | Truth J Blue (founder) |
 | LM-12-173 | LM-12 | Designed asset | `LM-12-Mentorship-Readiness/05-PDF-Deliverables/LM-12-Private-Mentorship-Readiness-Guide-Digital.pdf` | PDF | 10 | 221917 | Draft — pending approval | Truth J Blue (founder) |
 | LM-12-174 | LM-12 | Designed asset | `LM-12-Mentorship-Readiness/05-PDF-Deliverables/LM-12-Private-Mentorship-Readiness-Guide-Print.pdf` | PDF | 8 | 220517 | Draft — pending approval | Truth J Blue (founder) |
-| LM-12-175 | LM-12 | Marketing copy | `LM-12-Mentorship-Readiness/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4796 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
-| LM-12-176 | LM-12 | Marketing copy | `LM-12-Mentorship-Readiness/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 5696 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-12-175 | LM-12 | Marketing copy | `LM-12-Mentorship-Readiness/06-Marketing-Copy/Marketing-Package.md` | MD |  | 4881 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
+| LM-12-176 | LM-12 | Marketing copy | `LM-12-Mentorship-Readiness/06-Marketing-Copy/Nurture-Sequence.md` | MD |  | 6063 | Draft — pending approval | Truth J Blue (founder) + LOGOS |
 | LM-12-177 | LM-12 | Promotional asset | `LM-12-Mentorship-Readiness/07-Promotional-Assets/LM-12-Private-Mentorship-Readiness-Guide-Promo-Card-4x5.png` | PNG |  | 118098 | Draft — pending approval | Truth J Blue (founder) |
 | LM-12-178 | LM-12 | Promotional asset | `LM-12-Mentorship-Readiness/07-Promotional-Assets/Social-Media-Set.md` | MD |  | 2360 | Draft — pending approval | Truth J Blue (founder) |
 | LM-12-179 | LM-12 | QA / spec | `LM-12-Mentorship-Readiness/08-Quality-Assurance/Implementation-Spec.md` | MD |  | 5064 | Draft — pending approval | LOGOS |

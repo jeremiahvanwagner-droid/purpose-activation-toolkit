@@ -47,7 +47,7 @@ Check your inbox for your download link. If you have not read You Were Created t
 ## 4. Delivery email
 **Subject:** Your Companion Worksheet for You Were Created to Serve
 **Preview text:** Read a chapter, answer a few questions, take one step.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your worksheet: [DOWNLOAD LINK].
 
@@ -59,7 +59,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)

@@ -23,7 +23,7 @@
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
 - Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
-- Every email carries unsubscribe and physical-address placeholders (CAN-SPAM) that PATHWAY must fill.
+- Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
 
@@ -40,7 +40,7 @@ Start with your one sentence: 'I want you to ____ because ____.' Say it aloud tw
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -56,7 +56,7 @@ You may have heard that 93% of communication is non-verbal. That is a misreading
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -72,7 +72,7 @@ Silent rehearsal feels like preparation, but speaking aloud exposes the places y
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -88,7 +88,7 @@ Active listening means trying to understand the other person's point of view and
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -104,7 +104,7 @@ Difficult conversations tend to go better when you separate what happened, how e
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -120,7 +120,7 @@ How we communicate often reflects how aligned we feel inside. The Inner Alignmen
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -136,7 +136,7 @@ If you would like structured practice, the Eloquence self-study workshops in the
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---

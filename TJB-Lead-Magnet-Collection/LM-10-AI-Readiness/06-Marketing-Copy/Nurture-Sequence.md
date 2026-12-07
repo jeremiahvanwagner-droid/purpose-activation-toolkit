@@ -23,7 +23,7 @@
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
 - Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
-- Every email carries unsubscribe and physical-address placeholders (CAN-SPAM) that PATHWAY must fill.
+- Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
 
@@ -40,7 +40,7 @@ Start with the 20 statements. Then read the priority rule: fix Privacy and Judgm
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -56,7 +56,7 @@ Never paste passwords, health or financial records, or private details about oth
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -72,7 +72,7 @@ AI can produce confident answers that are wrong. A simple routine: ask what woul
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -88,7 +88,7 @@ In a field experiment with consultants, AI helped on some tasks and hurt on othe
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -104,7 +104,7 @@ How we use any powerful tool reflects our inner alignment. The Inner Alignment A
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -120,7 +120,7 @@ Write what you use AI for, what you will not use it for and who decides. One pag
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -136,7 +136,7 @@ If you want structured practice, the self-study course Consciousness in the Age 
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---

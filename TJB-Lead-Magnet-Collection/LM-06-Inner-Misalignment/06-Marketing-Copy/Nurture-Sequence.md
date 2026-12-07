@@ -23,7 +23,7 @@
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
 - Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
-- Every email carries unsubscribe and physical-address placeholders (CAN-SPAM) that PATHWAY must fill.
+- Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
 
@@ -40,7 +40,7 @@ Read the five indicators slowly. You do not need to fix anything today. Tomorrow
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -56,7 +56,7 @@ We often value one thing and organize our calendar around another. Psychology ha
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -72,7 +72,7 @@ If you spend energy managing how you appear, you are in good company. The cost i
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -88,7 +88,7 @@ Persistent tiredness, flatness and loss of interest can come from many causes, i
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -104,7 +104,7 @@ The guide names five indicators. The Inner Alignment Audit gives you a structure
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -120,7 +120,7 @@ Pick the indicator you checked most. Name the value you want your actions to hon
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -136,7 +136,7 @@ If you take the Inner Alignment Audit and want a way to act on what you find, th
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---

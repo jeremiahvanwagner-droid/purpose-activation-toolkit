@@ -7,13 +7,13 @@
 - Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).
 - Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.
 - Target is ≥ 90 / 100. 12 of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.
-- Live links, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).
+- The LM-12 booking link, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).
 
 ## Scores
 
 | LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |
 |---|---|---|---|---|---|---|---|
-| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1811 | 94 | 0 | 0 |
+| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1810 | 94 | 0 | 0 |
 | LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1480 | 94 | 0 | 0 |
 | LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1132 | 94 | 0 | 0 |
 | LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1299 | 91 | 0 | 1 |
@@ -38,7 +38,7 @@ Accuracy and sourcing 20 · Instructional design 15 · Voice and brand complianc
 | Wrong entity ownership | No ownership claims; A-06 open |
 | Restricted disclosure | No private Notion content reproduced; internal audit notes kept in internal folders |
 | Unsupported health or income claims | Scans clean; safety notes present |
-| Broken links | **Not testable from the sandbox** (A-15) |
+| Broken links | 9 of 10 distinct URLs fetched read-only on 2026-12-07 and respond; the HighLevel booking link could not be fetched from here (A-15, Link-Test-Report.md) |
 | Missing deliverables | Automated check passes for all 12 |
 | Brand-restriction violations | Term scans clean; no crosses or likenesses in any motif |
 

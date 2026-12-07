@@ -47,7 +47,7 @@ Look for your download link in your inbox. A small question to carry until then:
 ## 4. Delivery email
 **Subject:** Your Personal Authority Inventory
 **Preview text:** Own your decisions. Keep your counselors.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your inventory: [DOWNLOAD LINK].
 
@@ -59,7 +59,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)

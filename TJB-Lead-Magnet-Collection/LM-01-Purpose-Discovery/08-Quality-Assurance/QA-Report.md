@@ -59,9 +59,9 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Term scan: 'free' price statements need approval (check context) | PASS |  |
 | Scripture: 3 passages resolved from verified WEB cache and present in PDF | PASS |  |
 | Digital: tagged PDF, title metadata, fonts embedded (12 pages) | PASS | tagged=True title=True unembedded=0 |
-| Digital: text is extractable (accessibility) | PASS | 2307 words |
+| Digital: text is extractable (accessibility) | PASS | 2306 words |
 | Print: tagged PDF, title metadata, fonts embedded (10 pages) | PASS | tagged=True title=True unembedded=0 |
-| Print: text is extractable (accessibility) | PASS | 2294 words |
+| Print: text is extractable (accessibility) | PASS | 2293 words |
 | Links: 7 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
 | Spelling: no unknown lowercase words | PASS |  |
 
