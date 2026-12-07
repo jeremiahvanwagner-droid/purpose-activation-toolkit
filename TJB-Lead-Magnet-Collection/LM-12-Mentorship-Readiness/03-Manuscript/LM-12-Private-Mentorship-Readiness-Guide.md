@@ -24,7 +24,7 @@ Mentorship can be one of the most valuable relationships in a person's growth. I
 
 ## What the research suggests, with honesty about its limits
 
-Studies of mentoring in work and career settings have found that people who are mentored tend to report more positive career and attitude outcomes, but the effects are generally modest and depend on the quality of the relationship (Allen et al., 2004; Eby et al., 2008). In other words, *how* you show up matters. That is why readiness is worth examining.
+Studies of mentoring in work and career settings have found that people who are mentored tend to report more positive career and attitude outcomes (Allen et al., 2004; Eby et al., 2008). The effects are generally modest, though, and depend on the quality of the relationship. In other words, *how* you show up matters. That is why readiness is worth examining.
 
 ::: note
 This guide is for personal reflection and education. Mentorship is not therapy, medical or mental-health treatment, and it does not replace any of these. If you are in crisis or experiencing a mental-health emergency, please contact a qualified professional or emergency services (in the U.S., call or text 988).

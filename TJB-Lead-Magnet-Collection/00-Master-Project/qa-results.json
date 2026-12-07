@@ -86,7 +86,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2288 words"
+          "detail": "2287 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (10 pages)",
@@ -96,7 +96,7 @@
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2276 words"
+          "detail": "2275 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -107,6 +107,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 5.8 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "746 words of running prose, 12.9 words per sentence"
         }
       ],
       "blockers": [],
@@ -114,7 +119,8 @@
       "pages_digital": 12,
       "pages_print": 10,
       "spelling_unknown": [],
-      "words": 1792
+      "fk_grade": 5.8,
+      "words": 1791
     },
     "LM-02": {
       "code": "LM-02",
@@ -223,6 +229,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.3 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "803 words of running prose, 13.2 words per sentence"
         }
       ],
       "blockers": [],
@@ -230,6 +241,7 @@
       "pages_digital": 12,
       "pages_print": 10,
       "spelling_unknown": [],
+      "fk_grade": 7.3,
       "words": 1500
     },
     "LM-03": {
@@ -339,6 +351,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 5.0 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "609 words of running prose, 11.1 words per sentence"
         }
       ],
       "blockers": [],
@@ -346,6 +363,7 @@
       "pages_digital": 10,
       "pages_print": 8,
       "spelling_unknown": [],
+      "fk_grade": 5.0,
       "words": 1133
     },
     "LM-04": {
@@ -455,6 +473,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": "psychometrically"
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 6.1 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "665 words of running prose, 11.7 words per sentence"
         }
       ],
       "blockers": [],
@@ -466,6 +489,7 @@
       "spelling_unknown": [
         "psychometrically"
       ],
+      "fk_grade": 6.1,
       "words": 1324
     },
     "LM-05": {
@@ -575,6 +599,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.5 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "322 words of running prose, 14.6 words per sentence"
         }
       ],
       "blockers": [],
@@ -582,6 +611,7 @@
       "pages_digital": 11,
       "pages_print": 10,
       "spelling_unknown": [],
+      "fk_grade": 7.5,
       "words": 1052
     },
     "LM-06": {
@@ -691,6 +721,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": "multicomponent"
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.6 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "793 words of running prose, 14.4 words per sentence"
         }
       ],
       "blockers": [],
@@ -702,6 +737,7 @@
       "spelling_unknown": [
         "multicomponent"
       ],
+      "fk_grade": 7.6,
       "words": 1466
     },
     "LM-07": {
@@ -811,6 +847,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.2 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "461 words of running prose, 13.2 words per sentence"
         }
       ],
       "blockers": [],
@@ -820,6 +861,7 @@
       "pages_digital": 10,
       "pages_print": 8,
       "spelling_unknown": [],
+      "fk_grade": 7.2,
       "words": 1126
     },
     "LM-08": {
@@ -929,6 +971,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 8.3 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "359 words of running prose, 13.3 words per sentence"
         }
       ],
       "blockers": [],
@@ -936,6 +983,7 @@
       "pages_digital": 10,
       "pages_print": 8,
       "spelling_unknown": [],
+      "fk_grade": 8.3,
       "words": 1146
     },
     "LM-09": {
@@ -1045,6 +1093,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.5 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "592 words of running prose, 13.2 words per sentence"
         }
       ],
       "blockers": [],
@@ -1052,6 +1105,7 @@
       "pages_digital": 10,
       "pages_print": 9,
       "spelling_unknown": [],
+      "fk_grade": 7.5,
       "words": 1179
     },
     "LM-10": {
@@ -1161,6 +1215,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.7 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "724 words of running prose, 13.9 words per sentence"
         }
       ],
       "blockers": [],
@@ -1170,6 +1229,7 @@
       "pages_digital": 9,
       "pages_print": 8,
       "spelling_unknown": [],
+      "fk_grade": 7.7,
       "words": 1304
     },
     "LM-11": {
@@ -1279,6 +1339,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": ""
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 6.2 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "499 words of running prose, 10.8 words per sentence"
         }
       ],
       "blockers": [],
@@ -1288,6 +1353,7 @@
       "pages_digital": 9,
       "pages_print": 8,
       "spelling_unknown": [],
+      "fk_grade": 6.2,
       "words": 1149
     },
     "LM-12": {
@@ -1397,6 +1463,11 @@
           "name": "Spelling: no unknown lowercase words",
           "pass": true,
           "detail": "proteges"
+        },
+        {
+          "name": "Readability: Flesch-Kincaid grade 7.6 (target 9 or lower for a general audience)",
+          "pass": true,
+          "detail": "728 words of running prose, 14.3 words per sentence"
         }
       ],
       "blockers": [],
@@ -1408,6 +1479,7 @@
       "spelling_unknown": [
         "proteges"
       ],
+      "fk_grade": 7.6,
       "words": 1363
     }
   },

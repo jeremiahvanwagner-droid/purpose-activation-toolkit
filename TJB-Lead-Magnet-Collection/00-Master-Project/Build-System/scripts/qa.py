@@ -132,6 +132,28 @@ for lm in sorted(ROOT.glob("LM-??-*")):
         rep["spelling_unknown"] = unk[:30]
     except Exception as e:
         chk("Spelling check ran", False, str(e))
+    # 7 readability (Flesch-Kincaid grade on running prose; tables, checklists, scripture tokens and the appendix excluded)
+    def _syl(w):
+        w = re.sub(r"[^a-z]", "", w.lower())
+        if not w: return 0
+        n = len(re.findall(r"[aeiouy]+", w))
+        if w.endswith("e") and not w.endswith(("le", "ee")) and n > 1: n -= 1
+        return max(n, 1)
+    prose = body.split("Sources and Notes")[0]
+    prose = re.sub(r"\{\{scr:[^}]*\}\}", "", prose)
+    prose = re.sub(r":::+ *\w*[^\n]*\n", "\n", prose)
+    prose = re.sub(r"^\|.*$", "", prose, flags=re.M)
+    prose = re.sub(r"^\s*[-*] \[.\].*$", "", prose, flags=re.M)
+    prose = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", prose)
+    prose = re.sub(r"[*_`#>]|\{[^}]*\}", "", prose)
+    paras = [x for x in re.split(r"\n\s*\n", prose) if len(x.split()) > 8]
+    txt = " ".join(paras)
+    sents = [x for x in re.split(r"(?<=[.!?])\s+", txt) if len(x.split()) > 2]
+    wds = re.findall(r"[A-Za-z']+", txt)
+    if sents and wds:
+        fk = 0.39 * len(wds) / len(sents) + 11.8 * sum(_syl(w) for w in wds) / len(wds) - 15.59
+        rep["fk_grade"] = round(fk, 1)
+        chk(f"Readability: Flesch-Kincaid grade {fk:.1f} (target 9 or lower for a general audience)", fk <= 9, f"{len(wds)} words of running prose, {len(wds)/len(sents):.1f} words per sentence")
     rep["words"] = len(body.split())
     results[code] = rep
     # write report

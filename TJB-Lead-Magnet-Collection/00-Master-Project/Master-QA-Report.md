@@ -3,7 +3,7 @@
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
 ## Honest summary
-- 12 lead magnets built; 181 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were not re-viewed after the final Likert-legend fix.
+- 12 lead magnets built; 181 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.
 - Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).
 - Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.
 - Target is ≥ 90 / 100. 12 of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.
@@ -11,20 +11,20 @@
 
 ## Scores
 
-| LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |
-|---|---|---|---|---|---|---|---|
-| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1792 | 94 | 0 | 0 |
-| LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1500 | 94 | 0 | 0 |
-| LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1133 | 94 | 0 | 0 |
-| LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1324 | 91 | 0 | 1 |
-| LM-05 | You Were Created to Serve — Companion Worksheet | 11 | 10 | 1052 | 93 | 0 | 0 |
-| LM-06 | Five Indicators of Inner Misalignment | 11 | 8 | 1466 | 92 | 0 | 1 |
-| LM-07 | Mindset Reset Challenge | 10 | 8 | 1126 | 92 | 0 | 1 |
-| LM-08 | Confident Communicator's Checklist | 10 | 8 | 1146 | 94 | 0 | 0 |
-| LM-09 | Personal Authority Inventory | 10 | 9 | 1179 | 93 | 0 | 0 |
-| LM-10 | AI Readiness Assessment | 9 | 8 | 1304 | 92 | 0 | 1 |
-| LM-11 | Growth by Choice Starter Guide | 9 | 8 | 1149 | 93 | 0 | 1 |
-| LM-12 | Private Mentorship Readiness Guide | 10 | 8 | 1363 | 93 | 0 | 1 |
+| LM | Title | Digital pp | Print pp | Words | Reading grade (FK) | Score | Blockers | Warnings |
+|---|---|---|---|---|---|---|---|---|
+| LM-01 | Purpose Discovery Checklist | 12 | 10 | 1791 | 5.8 | 94 | 0 | 0 |
+| LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1500 | 7.3 | 94 | 0 | 0 |
+| LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1133 | 5.0 | 94 | 0 | 0 |
+| LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1324 | 6.1 | 91 | 0 | 1 |
+| LM-05 | You Were Created to Serve — Companion Worksheet | 11 | 10 | 1052 | 7.5 | 93 | 0 | 0 |
+| LM-06 | Five Indicators of Inner Misalignment | 11 | 8 | 1466 | 7.6 | 92 | 0 | 1 |
+| LM-07 | Mindset Reset Challenge | 10 | 8 | 1126 | 7.2 | 92 | 0 | 1 |
+| LM-08 | Confident Communicator's Checklist | 10 | 8 | 1146 | 8.3 | 94 | 0 | 0 |
+| LM-09 | Personal Authority Inventory | 10 | 9 | 1179 | 7.5 | 93 | 0 | 0 |
+| LM-10 | AI Readiness Assessment | 9 | 8 | 1304 | 7.7 | 92 | 0 | 1 |
+| LM-11 | Growth by Choice Starter Guide | 9 | 8 | 1149 | 6.2 | 93 | 0 | 1 |
+| LM-12 | Private Mentorship Readiness Guide | 10 | 8 | 1363 | 7.6 | 93 | 0 | 1 |
 
 ## Rubric (100 points)
 Accuracy and sourcing 20 · Instructional design 15 · Voice and brand compliance 15 · Visual design and accessibility 15 · Marketing readiness 10 · Technical delivery 10 · Governance and claims safety 10 · Completeness 5.
