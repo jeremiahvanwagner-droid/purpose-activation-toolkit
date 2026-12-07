@@ -1,0 +1,168 @@
+/* Truth J Blue — Lead Magnet Collection design system.
+   Palette: Imperial Blue #081F3A · Solar Gold #C9A24D · Sacred White #F5F7FA · Stone Gray #8A8F98 · Veil Black #0A0D14
+   Fonts (OFL, embedded): Libre Caslon Text (body) + Inter (UI/headings). */
+
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;src:url("fonts/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-style:normal;src:url("fonts/inter-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-style:normal;src:url("fonts/inter-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-style:normal;src:url("fonts/inter-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-style:italic;src:url("fonts/inter-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Libre Caslon Text";font-weight:400;font-style:normal;src:url("fonts/libre-caslon-text-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Libre Caslon Text";font-weight:700;font-style:normal;src:url("fonts/libre-caslon-text-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Libre Caslon Text";font-weight:400;font-style:italic;src:url("fonts/libre-caslon-text-latin-400-italic.woff2") format("woff2")}
+
+:root{
+  --blue:#081F3A; --gold:#C9A24D; --white:#F5F7FA; --gray:#8A8F98; --black:#0A0D14;
+  --gold-ink:#7A5C14;      /* gold darkened for text on white: contrast ≥ 5.6:1 */
+  --gray-ink:#4B5059;      /* gray darkened for small text on white: ≥ 7:1 */
+  --rule:#D9DDE3; --tint:#EEF1F5; --gold-tint:#F7F0DE;
+  --serif:"Libre Caslon Text",Georgia,serif; --sans:"Inter",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{lang:en}
+body{margin:0;font-family:var(--serif);color:var(--black);background:#fff;
+  font-size:var(--fs,10.4pt);line-height:1.55;font-variant-numeric:oldstyle-nums;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:manual;orphans:3;widows:3}
+.ed-print{--fs:10.8pt}
+.ed-digital{--fs:10.4pt}
+
+/* ───────── Pages ───────── */
+.ed-digital{--pw:6in;--ph:9in}
+.ed-print{--pw:8.5in;--ph:11in}
+@page cover{ margin:0 }
+@page body{ margin:.72in .62in .82in }
+.ed-print{ }
+.cover{page:cover;break-after:page}
+.copy,.main{page:body}
+/* margin boxes (Chromium ≥131) */
+/* @page size + margin boxes are injected per edition by build.mjs */
+
+/* ───────── Cover ───────── */
+.cover{width:var(--pw);height:calc(var(--ph) - .02in);position:relative;overflow:hidden;
+  background:var(--blue);color:var(--white);font-family:var(--sans)}
+.cover svg.motif{position:absolute;inset:0;width:100%;height:100%}
+.cover .c-top{position:absolute;left:.62in;right:.62in;top:.6in;display:flex;justify-content:space-between;
+  font:600 7.4pt var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.cover .c-code{color:var(--gray);font-weight:500}
+.cover .c-body{position:absolute;left:.62in;right:.62in;bottom:1.15in}
+.cover .c-kicker{font:600 8pt var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.16in}
+.cover h1.c-title{font:700 var(--ct,30pt)/1.08 var(--serif);margin:0 0 .16in;color:var(--white);letter-spacing:-.005em;border:0;padding:0;break-before:auto}
+.cover .c-sub{font:400 11pt/1.45 var(--serif);font-style:italic;color:#D6DCE6;max-width:4.4in}
+.cover .c-rule{width:.9in;height:2px;background:var(--gold);margin:.22in 0}
+.cover .c-foot{position:absolute;left:.62in;right:.62in;bottom:.5in;display:flex;justify-content:space-between;
+  font:500 7.2pt var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#B7BEC9}
+.ed-print .cover{--ct:40pt}
+.ed-print .cover .c-sub{font-size:13pt;max-width:5.6in}
+.ed-print .cover .c-top,.ed-print .cover .c-body,.ed-print .cover .c-foot{left:.9in;right:.9in}
+.ed-print .cover .c-body{bottom:1.6in}
+.ed-print .cover .c-foot{bottom:.75in}
+.ed-print .cover .c-top{top:.85in}
+/* Print edition keeps the dark cover (it is a front page) but body pages are white to save ink. */
+
+/* ───────── Copyright / about page ───────── */
+.copy{break-after:page;font:400 8.2pt/1.55 var(--sans);color:var(--gray-ink)}
+.copy h2{font:600 8pt var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin:1.1em 0 .4em;border:0}
+.copy p{margin:.4em 0}
+.copy .big{font:700 15pt var(--serif);color:var(--blue);margin:.2in 0 .06in;letter-spacing:0}
+.copy a{color:var(--blue)}
+
+/* ───────── Headings ───────── */
+.main h1{break-after:avoid;break-inside:avoid;font:700 21pt/1.15 var(--serif);color:var(--blue);margin:0 0 .14in;padding-top:.04in;break-before:auto;margin-top:.42in;
+  border-top:3px solid var(--gold);padding-top:.18in}
+.main h1:first-child,.main h1.nobreak{margin-top:0}
+.main h1.pb{break-before:page;margin-top:0}
+.main h1 .kick{display:block;font:600 7.6pt var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.08in}
+.main h2{font:700 13.2pt/1.25 var(--serif);color:var(--blue);margin:.28in 0 .08in;break-after:avoid}
+.main h3{font:600 8.4pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);margin:.22in 0 .05in;break-after:avoid}
+.main h4{font:600 10pt var(--sans);color:var(--blue);margin:.16in 0 .04in;break-after:avoid}
+.main p{margin:.0 0 .13in}
+.main p.lead{font-size:1.12em;line-height:1.5;color:var(--blue)}
+.main a{color:var(--blue);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:2px}
+.main strong{font-weight:700}
+.main em{font-style:italic}
+.main ul,.main ol{margin:.04in 0 .14in;padding-left:1.15em}
+.main li{margin:.03in 0}
+.main li::marker{color:var(--gold-ink)}
+.main hr{border:0;border-top:1px solid var(--rule);margin:.2in 0}
+.main blockquote{margin:.16in 0;padding:.02in 0 .02in .18in;border-left:3px solid var(--gold);color:var(--blue);font-style:italic}
+
+/* ───────── Components ───────── */
+.main .scripture{margin:.18in 0;padding:.14in .2in;background:var(--tint);border-left:4px solid var(--gold);break-inside:avoid}
+.main .scripture p{margin:0 0 .06in;font-style:italic;color:var(--blue)}
+.main .scripture .ref p{font:600 7.8pt var(--sans);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin:0}
+.main .callout,.main .reflect,.main .try,.main .note,.main .warn{margin:.18in 0;padding:.13in .18in;break-inside:avoid;border-radius:3px;font-size:.96em}
+.main .callout{background:var(--blue);color:var(--white)}
+.main .callout p,.main .callout li{color:var(--white)}
+.main .callout h4,.main .callout .t{color:var(--gold)}
+.main .callout strong{color:#fff}
+.main .callout a{color:var(--gold)}
+.main .reflect{background:var(--gold-tint);border:1px solid #E5D6A8}
+.main .try{background:#fff;border:1.5px solid var(--blue)}
+.main .note{background:var(--tint);font-family:var(--sans);font-size:8.6pt;line-height:1.5;color:var(--gray-ink)}
+.main .warn{background:#fff;border:1.5px solid var(--gold-ink);font-family:var(--sans);font-size:8.6pt;line-height:1.5}
+.main .t{font:700 7.6pt var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 .06in}
+.main .reflect>p:last-child,.main .callout>p:last-child,.main .try>p:last-child,.main .note>p:last-child,.main .warn>p:last-child{margin-bottom:0}
+.main .fine{font:400 7.8pt/1.5 var(--sans);color:var(--gray-ink)}
+.main .center{text-align:center}
+.main .pagebreak{break-after:page;height:0}
+.main .keep{break-inside:avoid}
+.main .cols{display:grid;grid-template-columns:1fr 1fr;gap:.2in}
+.main .card{border:1px solid var(--rule);border-top:3px solid var(--gold);padding:.1in .14in;break-inside:avoid;background:#fff}
+.main .card h4{margin-top:0}
+
+/* Checklists: pandoc 3 emits <li><label><input type=checkbox> text</label></li> */
+.main li:has(>label>input[type=checkbox]),.main li:has(>input[type=checkbox]){list-style:none;margin-left:-1.15em;padding:.045in 0;border-bottom:1px solid #EDEFF3;break-inside:avoid}
+.main li:has(>label>input[type=checkbox]):last-child{border-bottom:0}
+.main li>label{display:block;position:relative;padding-left:1.5em}
+.main li>label>input[type=checkbox],.main li>input[type=checkbox]{appearance:none;-webkit-appearance:none;position:absolute;left:0;top:.28em;margin:0;width:.95em;height:.95em;border:1.5px solid var(--blue);border-radius:2px;background:#fff}
+.main ul:has(input[type=checkbox]){list-style:none;padding-left:1.15em}
+
+/* Rating rows (Likert) */
+.main .rate{margin:.1in 0 .18in}
+.main .rate .head{display:flex;justify-content:space-between;font:600 6.8pt var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gray-ink);margin-bottom:.04in}
+.main .rate .row{display:flex;align-items:center;gap:.14in;padding:.07in 0;border-bottom:1px solid var(--rule);break-inside:avoid}
+.main .rate .row .n{flex:none;width:1.4em;font:700 8pt var(--sans);color:var(--gold-ink)}
+.main .rate .row .tx{flex:1;font-size:.96em;line-height:1.4}
+.main .rate .row .dots{flex:none;display:flex;gap:.06in}
+.main .rate .row .dots i{display:block;width:.2in;height:.2in;border:1.4px solid var(--blue);border-radius:50%;font:500 6.4pt/.17in var(--sans);font-style:normal;text-align:center;color:var(--gray-ink)}
+
+/* Writing space */
+.main .write{margin:.1in 0 .18in;break-inside:avoid}
+.main .write .lab{font:600 7.4pt var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.02in}
+.main .write .ln{height:var(--lh,.3in);border-bottom:1px solid #B9BFC8}
+.ed-digital .main .write .ln{--lh:.27in}
+.ed-print .main .write .ln{--lh:.32in}
+
+/* Tables */
+.main table{border-collapse:collapse;width:100%;margin:.14in 0 .18in;font:400 8.6pt/1.4 var(--sans);break-inside:auto}
+.main thead th{background:var(--blue);color:var(--white);font-weight:600;text-align:left;padding:.07in .1in;font-size:8pt;letter-spacing:.03em}
+.main tbody td{padding:.07in .1in;border-bottom:1px solid var(--rule);vertical-align:top}
+.main tbody tr:nth-child(even) td{background:#F8F9FB}
+.main tr{break-inside:avoid}
+.main td strong{color:var(--blue)}
+
+/* Closing call-to-action panel */
+.main .cta{margin:.28in 0 0;padding:.2in .24in;background:var(--blue);color:var(--white);break-inside:avoid;border-top:4px solid var(--gold)}
+.main .cta h2{color:#fff;margin-top:0}
+.main .cta p{color:#DCE2EC}
+.main .cta a{color:var(--gold);font-weight:600;text-decoration-color:var(--gold)}
+.main .cta .t{color:var(--gold)}
+
+/* Print edition tweaks */
+.ed-print .main h1{font-size:25pt}
+.ed-print .main h2{font-size:14.5pt}
+.ed-print .main .rate .row .dots i{width:.24in;height:.24in;line-height:.21in}
+.ed-print .main table{font-size:9.2pt}
+@media print{ a{color:inherit} }
+
+/* keep lead-in paragraphs with the box that follows */
+.main p:has(+ .cols),.main p:has(+ .try),.main p:has(+ .write),.main p:has(+ .scripture),.main p:has(+ .rate),.main p:has(+ ul){break-after:avoid}
+.main .cols{break-inside:avoid}
+
+/* Appendix: compact so the sources list does not strand a last page */
+.main h1.appx ~ ul{font-size:8.8pt;line-height:1.38;margin-bottom:.06in}
+.main h1.appx ~ ul li{margin:.015in 0}
+.main h1.appx ~ p{font-size:7.6pt;line-height:1.4;margin:.04in 0}
+.main h1.appx ~ p.fine{margin-top:.06in}
+.ed-print .cover svg.motif{inset:auto;top:.55in;left:1.085in;width:6.33in;height:9.5in}
+.main .rate .head{break-after:avoid}.main .rate .head+.row{break-before:avoid}.main .rate{orphans:2}

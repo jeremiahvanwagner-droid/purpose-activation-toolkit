@@ -1,0 +1,127 @@
+{
+ "LM-01": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Checkbox lists render with full first letters; Five Lenses table intact.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-02": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Writing lines present on every day page; Day 1 pause callout renders.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-03": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Ladder prompts have write lines; no orphan pages remain.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-04": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: 24 Likert rows render with 1-5 dots; reading-bands table intact. Residual: none noted.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-05": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Part and chapter headings follow the eBook's titles only; no eBook text reproduced.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-06": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Quick-check boxes and crisis-resources note render; results tables kept together.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-07": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Residual (minor): in the Print edition a Day heading and its practice line sit at a page foot with write lines on the next page.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ],
+   [
+    "Visual design and accessibility",
+    1,
+    "Minor heading/write-line split at a Print page foot"
+   ]
+  ]
+ },
+ "LM-08": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Practice-plan table intact; one-sentence builder callout renders.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-09": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Likert legends kept with rows after fix; authority-map table intact.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-10": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Five dimension tables and Likert rows render; regulatory note present.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-11": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: The '☐' glyph in the 14-day tracker renders correctly in the embedded font; table kept on one page.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ },
+ "LM-12": {
+  "notes": "Every page of both editions was reviewed on contact sheets after the final build. Defects found and fixed during review: forced section page breaks that stranded scripture boxes and near-empty pages (sections now flow); split section headings (h1 now keeps together); results tables splitting across pages (rows now never split; a split table repeats its header row); Likert legends separated from their rows; appendix spillover onto a nearly empty last page (appendix set more compactly); Print cover motif overlapping the title (re-positioned); promo-card motif overlapping the headline (re-positioned). Cover PNG and 4:5 promo card were viewed in a contact sheet. LM-specific: Readiness results table and caution callout render; booking link text visible.",
+  "deductions": [
+   [
+    "Visual design and accessibility",
+    1,
+    "Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader"
+   ]
+  ]
+ }
+}
