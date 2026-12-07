@@ -24,6 +24,7 @@ Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint,
 - `00-Master-Project/Approval-Register.md` — decisions needed from the founder, LOGOS and legal.
 - `00-Master-Project/Asset-Registry.md` (and `.csv`) — every file.
 - `00-Master-Project/Handoff-Index.md` — who receives what.
+- `00-Master-Project/Lead-Magnet-Map.pdf` — one page: who each lead magnet is for, where it leads, who builds it (also `.md`).
 
 ## Rebuild
 ```bash
