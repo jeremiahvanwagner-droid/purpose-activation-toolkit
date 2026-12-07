@@ -2,7 +2,7 @@
 
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning.
+Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`.
 
 | Agent | Role | Receives |
 |---|---|---|

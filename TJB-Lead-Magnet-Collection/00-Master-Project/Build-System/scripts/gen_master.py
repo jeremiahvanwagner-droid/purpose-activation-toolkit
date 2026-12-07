@@ -247,7 +247,7 @@ H = [("AXIOM", "Strategy owner (outside the 12-seat roster)", "Approves funnel p
      ("PRISM", "Measurement", "Implements Measurement-Summary events and reports."),
      ("HAVEN", "Community and sensitive inbound", "Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons.")]
 md = [f"# Handoff Index\n\n{DRAFT}\n",
-      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning.\n",
+      "Roles are as recorded in the Notion roster at the time of the build; confirm them with NEXUS before assigning. The sequence, gates and per-agent tasks are in `Go-Live-Runbook.md` and `Handoff-Work-Orders/`.\n",
       "| Agent | Role | Receives |", "|---|---|---|"]
 md += [f"| {a} | {r} | {t} |" for a, r, t in H]
 md += ["", "## Per lead magnet: where each deliverable goes", "", "| LM | PDFs and sources → FORGE | Landing / thank-you / delivery → CIPHER, PATHWAY | Copy and scripts → MUSE, ARCH | Measurement → PRISM |", "|---|---|---|---|---|"]
@@ -328,4 +328,95 @@ Scripture text comes from the public-domain WEB data package via `scripts/fetch-
 ## Status
 Everything is a **draft**. Nothing has been published, sent, scheduled or activated; no prices, products or payment links were created or changed.
 """)
+
+# ---------------------------------------------------------------- go-live runbook and per-agent work orders
+WAVES = [("Wave 1 — lowest risk", ["LM-01", "LM-02", "LM-03", "LM-05"]),
+         ("Wave 2", ["LM-07", "LM-08", "LM-09", "LM-11"]),
+         ("Wave 3 — needs extra review (legal or health-adjacent wording)", ["LM-10", "LM-06", "LM-12"]),
+         ("HOLD — IP / attribution decision first (A-04)", ["LM-04"])]
+GATES = [
+ ("G0", "Founder approval of each lead magnet (A-01) and decisions A-03 (WEB vs BSB) and A-13 (copyright/privacy wording).", "Truth J Blue + LOGOS"),
+ ("G1", "Real values for the reply-to inbox and physical mailing address replace the placeholders in every email (A-14). No email may be sent with a placeholder.", "Truth J Blue"),
+ ("G2", "Every link in every asset is click-tested on the live site (A-15), and the PDFs are hosted at stable URLs.", "CIPHER"),
+ ("G3", "Internal test: each form, delivery email and nurture step is run end to end with internal addresses only.", "PATHWAY + NEXUS"),
+ ("G4", "Measurement events from the Measurement Summary are firing and visible to PRISM.", "PRISM"),
+ ("G5", "Wave sign-off by the founder. Only then does anything go public or reach a customer.", "Truth J Blue")]
+ORDERS = {
+ "CIPHER": ("Website and funnel systems",
+  ["Host the 12 Digital and 12 Print PDFs and covers at stable URLs on the approved host (NOT the app's `/public` folder unless FORGE and the founder say so). Record each URL in `Asset-Registry.csv`.",
+   "Build one opt-in page and one thank-you page per lead magnet from `06-Marketing-Copy/Marketing-Package.md` (3 headline options are given; pick with MUSE).",
+   "Add the UTM tags from `Measurement-Summary.md` to every link out of the assets and emails.",
+   "Click-test every link listed in each `QA-Automated-Report.md` and fix or report any that fail (gate G2).",
+   "Confirm the `audit_leads.utm_source` field captures the new tags."],
+  "Do not change prices, checkout, or existing production pages."),
+ "PATHWAY": ("Funnels and workflows",
+  ["From each `08-Quality-Assurance/Implementation-Spec.md`, build the form, tags, delivery email and 7-step nurture workflow in HighLevel **switched off**.",
+   "Paste the delivery and nurture copy from `06-Marketing-Copy/Nurture-Sequence.md` exactly; insert the approved reply-to and mailing address (gate G1).",
+   "Run the internal test (gate G3) with internal addresses only; export the results to NEXUS.",
+   "Turn a workflow on only when NEXUS confirms gates G0-G5 for that wave."],
+  "Do not import any customer list. Do not enable sending before G5."),
+ "MUSE": ("Copy and scripts",
+  ["Choose one headline per lead magnet; edit opt-in, thank-you and email copy for voice. Keep 'adventure' (never 'journey'), no prices, no outcome promises.",
+   "Finalise captions, hooks and the 30-60 second script in each `07-Promotional-Assets/Social-Media-Set.md`.",
+   "Hand finished scripts to ARCH; return edited copy to LOGOS for a facts-and-voice check."],
+  "Do not add statistics, testimonials or claims that are not already sourced."),
+ "ARCH": ("Video",
+  ["Produce one 30-60 second video per lead magnet from the approved script (no crosses, no depiction of Jesus, no invented likenesses).",
+   "Caption every video. Deliver files to NEXUS; do not upload to any channel."],
+  "No videos exist yet; the connected YouTube channels have nothing to publish until these are made and approved."),
+ "FORGE": ("Products and books",
+  ["Review the 12 manuscripts, PDFs and DOCX files; decide A-02 (Purpose Activation Blueprint) and A-07 (eBook conflicts) with the founder.",
+   "Confirm LM-05 matches the current eBook chapter titles; do not edit the eBook without approval.",
+   "Own any rebuild: run `Build-System/scripts/build.mjs` after approved edits."],
+  "Do not publish a product or payment link."),
+ "LOGOS": ("Facts and voice",
+  ["Verify the two unconfirmed page ranges (Neff 2003; Reynolds & Gutman 1988) and spot-check the other citations (A-16).",
+   "Review health-adjacent wording in LM-06 and LM-12 (A-12), and the AI-regulation wording in LM-10 with legal (A-11).",
+   "Check against the Banned Claims register and Voice Guide; sign off per lead magnet in `Approval-Register.md`."],
+  "A lead magnet is not released until LOGOS signs off."),
+ "PRISM": ("Measurement",
+  ["Implement the events and UTM reading in `Measurement-Summary.md`; report anonymous and lead-level views separately.",
+   "Confirm gate G4 for each wave."],
+  "Do not join lead-level data with anything a reader wrote in a PDF; none is collected."),
+ "HAVEN": ("Community and sensitive inbound",
+  ["Own the reply-to inbox for LM-06 and LM-12 emails; prepare a short, kind response plan for readers who disclose a hard season or crisis.",
+   "Escalate anything urgent to a human immediately."],
+  "Do not give clinical or crisis advice beyond directing people to qualified help."),
+ "NEXUS": ("Queue lead",
+  ["Route every open item in `Approval-Register.md` to its owner and track it to closure.",
+   "Confirm each gate (G0-G5) before PATHWAY switches a wave on; keep LM-04 on hold until A-04 closes.",
+   "Collect test results and sign-offs in one place."],
+  "NEXUS does not approve releases; the founder does."),
+ "AXIOM": ("Strategy",
+  ["Confirm wave order and the first-step funnel proposal (A-08).",
+   "Review Measurement Summary results after the first wave before starting the next."],
+  "No pricing or offer changes as part of this rollout."),
+}
+md = [f"# Go-Live Runbook\n\n{DRAFT}\n",
+      "This is the sequence and the gates for taking the twelve lead magnets live. **Nothing here has been executed.** In the build session no HighLevel connector, no hosting for the PDFs and no landing or opt-in pages existed, and the only connected social accounts were two YouTube channels with no videos to post. Publishing, sending or activating from that state would have produced dead links, so the work is written as orders for the agents who own each step.\n",
+      "## Gates (all must pass before a wave goes public)", "", "| Gate | Requirement | Owner |", "|---|---|---|"]
+md += [f"| {g} | {r} | {o} |" for g, r, o in GATES]
+md += ["", "## Sequence", "1. NEXUS opens the Approval Register items; owners close G0 and G1.",
+       "2. CIPHER hosts the PDFs and builds opt-in and thank-you pages; PATHWAY builds forms and workflows switched off.",
+       "3. Internal test (G3) and link test (G2); PRISM confirms measurement (G4).",
+       "4. Founder signs off a wave (G5); PATHWAY switches that wave's workflows on; MUSE and ARCH release the social set for that wave.",
+       "5. PRISM reports after two weeks; AXIOM decides whether to start the next wave.",
+       "", "## Waves", ""]
+for name, lms in WAVES:
+    md.append(f"**{name}:** " + ", ".join(f"{c} {LMS[c]['title']}" for c in lms))
+    md.append("")
+md += ["## Per lead magnet checklist", "", "| LM | Title | Wave | Approved | LOGOS | Hosted URL | Form built (off) | Internal test | Links tested | Live |", "|---|---|---|---|---|---|---|---|---|---|"]
+wave_of = {c: n.split(" —")[0] for n, l in WAVES for c in l}
+for c, d in LMS.items():
+    md.append(f"| {c} | {d['title']} | {wave_of[c]} | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |")
+md += ["", "## Rollback", "Switch the wave's workflows off, unpublish its opt-in pages, and leave the files archived. No customer data depends on any asset; nothing a reader writes in a PDF is collected.",
+       "", "## Work orders", "One file per agent in `Handoff-Work-Orders/`."]
+w(MASTER / "Go-Live-Runbook.md", "\n".join(md))
+for ag, (role, tasks, dont) in ORDERS.items():
+    body = [f"# Work order — {ag} ({role})\n", DRAFT + "\n",
+            "Read first: `Go-Live-Runbook.md` (gates), `Approval-Register.md`, `Handoff-Index.md`. Per lead magnet files live in each `LM-xx-*/` folder.\n", "## Tasks"]
+    body += [f"{i}. {t}" for i, t in enumerate(tasks, 1)]
+    body += ["", "## Do not", dont, "", "## Done when", "Each task is recorded against the lead magnets it covers in the Go-Live Runbook checklist, and NEXUS has the evidence."]
+    w(MASTER / "Handoff-Work-Orders" / f"{ag}.md", "\n".join(body))
+
 print("master docs written:", len(rows), "registered files")
