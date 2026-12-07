@@ -17,7 +17,10 @@ For people considering guided one-to-one growth, the Private Mentorship Readines
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** Is This the Season to Be Mentored? An Honest Readiness Guide
+*Why:* Honest and mirrors the guide's own opening question; fits a no-pressure mentorship conversation.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Mentorship Works Best When You Arrive Ready. Here Is How to Know.
 2. Is This the Season to Be Mentored? An Honest Readiness Guide
 3. Before You Commit: A Readiness Guide for Guided Growth

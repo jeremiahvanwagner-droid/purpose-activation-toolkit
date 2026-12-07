@@ -17,7 +17,10 @@ For people who sense something is off but cannot name it, Five Indicators of Inn
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** Something Feels Off. These Five Indicators Can Help You Name It.
+*Why:* Meets the reader where they are (something feels off) and hedges honestly with 'can help'.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Drift Is Quiet. Here Are Five Signs You Can Learn to Hear.
 2. Something Feels Off. These Five Indicators Can Help You Name It.
 3. When What You Believe and How You Live Drift Apart

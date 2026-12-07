@@ -14,6 +14,7 @@ import citations  # noqa: E402
 import lm_data2  # noqa: F401,E402
 from lm_data1 import LMS  # noqa: E402
 import cta_policy  # noqa: E402
+import headline_picks  # noqa: E402
 cta_policy.apply(LMS)  # A-19: free eBook is the main CTA
 
 MASTER = HERE.parent.parent
@@ -316,6 +317,7 @@ Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint,
 - `00-Master-Project/Approval-Register.md` — decisions needed from the founder, LOGOS and legal.
 - `00-Master-Project/Asset-Registry.md` (and `.csv`) — every file.
 - `00-Master-Project/Handoff-Index.md` — who receives what.
+- `00-Master-Project/Headline-Recommendations.md` — the recommended opt-in headline for each lead magnet.
 - `00-Master-Project/Lead-Magnet-Map.pdf` — one page: who each lead magnet is for, where it leads, who builds it (also `.md`).
 
 ## Rebuild
@@ -461,7 +463,7 @@ for code, d in LMS.items():
     t = d["tag"]; m = d["marketing"]; wave = wave_of[code]
     pdf = f"{d['file']}-Digital.pdf"; prt = f"{d['file']}-Print.pdf"
     lm_rows.append(dict(lm=code, title=d["title"], wave=wave, status="DRAFT: do not publish until gates G0-G5 pass",
-        funnel_page_headline_options=" || ".join(m["headlines"]), subheadline=m["subhead"], bullets=" || ".join(m["bullets"]),
+        recommended_headline=m["headlines"][headline_picks.PICKS[code]["n"]-1], recommended_option=headline_picks.PICKS[code]["n"], social_hook_option=headline_picks.PICKS[code]["social"], funnel_page_headline_options=" || ".join(m["headlines"]), subheadline=m["subhead"], bullets=" || ".join(m["bullets"]),
         button_text=m["button"], form_fields="Email (required); First name (optional)", consent_text="See Marketing-Package.md; LOGOS to match the privacy policy",
         thank_you_headline=m["ty_head"], thank_you_body=m["ty_body"], delivery_subject=m["d_subject"], delivery_preview=m["d_preview"],
         delivery_body=m["d_body"], digital_pdf=pdf, print_pdf=prt, cover_png=f"{d['file']}-Cover.png", utm_source=t,
@@ -611,5 +613,19 @@ try:
     subprocess.run(["node", str(HERE / "render-map.mjs"), str(MASTER / "Lead-Magnet-Map.html"), str(MASTER / "Lead-Magnet-Map.pdf")], check=True, timeout=120)
 except Exception as e:
     print("map PDF not rendered:", e)
+
+# ---------------------------------------------------------------- headline recommendations
+hl = [f"# Headline Recommendations\n\n{DRAFT}\n",
+      "One recommended opt-in headline per lead magnet, chosen on 2026-12-07 from the three options drafted for each. Tests applied: (1) it says plainly what the person gets; (2) it is accurate to the asset and makes no outcome promise; (3) it fits the calm Truth J Blue voice (no hype, urgency, 'journey' or prices); (4) it is distinct from the other eleven. The founder and MUSE make the final call; the recommended headline is the default in `GHL-Build-Pack/lead-magnets.csv`, and the other two stay available for A/B testing.\n",
+      "| LM | Recommended headline | Why | Social hook / challenger | Avoid |", "|---|---|---|---|---|"]
+for code, d in LMS.items():
+    k = headline_picks.PICKS[code]; H = d["marketing"]["headlines"]
+    hl.append(f"| {code} | **{H[k['n']-1]}** (option {k['n']}) | {k['why']} | {H[k['social']-1]} (option {k['social']}) | {k['caution'] or '-'} |")
+hl += ["", "## Notes",
+       "- The social-hook column is a suggestion, not a requirement. Hooks and captions have their own drafts in each `Social-Media-Set.md`.",
+       "- Two options make outcome promises (LM-02 option 3, LM-11 option 2) and should not be used even for testing.",
+       "- LM-04's option 3 uses the program's stage names; keep it out until the IP decision (A-04).",
+       "- A/B test only after a wave is live and PRISM's events are working, and compare on equal views; no benchmark is claimed here."]
+w(MASTER / "Headline-Recommendations.md", "\n".join(hl))
 
 print("master docs written:", len(rows), "registered files")

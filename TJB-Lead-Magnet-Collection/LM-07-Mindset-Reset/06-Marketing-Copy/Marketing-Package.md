@@ -17,7 +17,10 @@ For people whose thoughts run harder than they would like, the Mindset Reset Cha
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 3):** Ten Minutes a Day to Catch, Test and Reframe a Thought
+*Why:* Names the method and the time (ten minutes, catch, test, reframe), which is what the seven days teach.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. You Cannot Always Control the First Thought. You Can Choose the Second.
 2. A 7-Day Mindset Reset That Starts With Evidence, Not Slogans
 3. Ten Minutes a Day to Catch, Test and Reframe a Thought

@@ -17,7 +17,10 @@ For people who feel stuck beneath their own plans, Seven Questions Beyond the Su
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 3):** Go One Layer Deeper Than Your Goals
+*Why:* Says the benefit in seven words and matches the title ('beyond the surface').
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. The Question You Avoid Is Often the One That Holds the Door
 2. Seven Honest Questions for a Season That Needs Them
 3. Go One Layer Deeper Than Your Goals

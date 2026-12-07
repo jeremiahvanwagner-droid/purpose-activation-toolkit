@@ -17,7 +17,10 @@ For individuals and small teams who use or are considering AI, the AI Readiness 
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** Are You Ready to Use AI Wisely? A 20-Statement Self-Check
+*Why:* Plain, names the format (20 statements) and the goal (using AI wisely).
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. AI Can Draft the Answer. It Cannot Own the Decision.
 2. Are You Ready to Use AI Wisely? A 20-Statement Self-Check
 3. Use AI With Judgment, Privacy and Integrity

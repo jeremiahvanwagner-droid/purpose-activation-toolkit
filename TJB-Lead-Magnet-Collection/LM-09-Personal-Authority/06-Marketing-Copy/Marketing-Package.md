@@ -17,7 +17,10 @@ For thoughtful adults who realize they have been deferring their decisions, the 
 
 ## 2. Opt-in page copy
 
-**Headline options (A/B test candidates)**
+**Recommended headline (option 2):** Where Are You Deciding for Yourself, and Where Are You Deferring?
+*Why:* A question that mirrors the inventory itself and invites an honest answer.
+
+**All headline options (A/B test candidates; option 1 suits a social hook)**
 1. Wise People Take Counsel. They Do Not Hand Over the Decision.
 2. Where Are You Deciding for Yourself, and Where Are You Deferring?
 3. The Personal Authority Inventory
