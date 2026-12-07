@@ -23,7 +23,7 @@
 - **Exit rules:** stop the sequence on unsubscribe, on purchase of the product referenced in a CTA, or on a reply that HAVEN has flagged for personal follow-up.
 - **No urgency, scarcity, discounts or prices** appear in any email.
 - Suppress Email 5's Audit CTA for anyone who already completed the Audit (tag `audit_completed`).
-- Every email carries unsubscribe and physical-address placeholders (CAN-SPAM) that PATHWAY must fill.
+- Every email carries the unsubscribe merge field and the mailing address shown in the live site footer (checked 2026-12-07; founder to confirm it is the address to use under CAN-SPAM). PATHWAY must keep both in every email.
 
 ## Emails
 
@@ -40,7 +40,7 @@ Pick your time and place. Day 1 is simple: notice and write down three thoughts.
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -56,7 +56,7 @@ Setting reminders helps. When one goes off, write what you were just thinking. O
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -72,7 +72,7 @@ Write the evidence for and against your thought. Then ask: what would I say to a
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -88,7 +88,7 @@ Large studies of mindset interventions find modest average effects, and context 
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -104,7 +104,7 @@ After a week of looking at your thoughts, you may be curious about the larger pi
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -120,7 +120,7 @@ A missed day is information, not a verdict. Ask what got in the way and make it 
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---
@@ -136,7 +136,7 @@ What is the one thought pattern you now catch faster? Reply and tell us. If you 
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ---

@@ -47,7 +47,7 @@ Look for an email with your download link in a few minutes. A small thing to try
 ## 4. Delivery email
 **Subject:** Your Confident Communicator's Checklist
 **Preview text:** Before, during, after. Clarity you can prepare.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your checklist: [DOWNLOAD LINK].
 
@@ -59,7 +59,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)

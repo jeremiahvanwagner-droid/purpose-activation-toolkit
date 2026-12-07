@@ -2,7 +2,7 @@
 
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Audit is free at `/audit`; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).
+Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Inner Alignment Audit is a **paid** store product (live store page and the live Toolkit page both show $97 on 2026-12-07); `/audit` redirects to it and keeps UTM tags; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).
 
 | LM | Title | Funnel stage | Audience | Next steps offered (links used) |
 |---|---|---|---|---|

@@ -138,7 +138,7 @@ A visible "Release status: DRAFT v1.0 — pending Truth J Blue approval" line on
 
 # ---------------------------------------------------------------- product alignment
 md = [f"# Product Alignment Matrix\n\n{DRAFT}\n",
-      "Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Audit is free at `/audit`; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).\n",
+      "Each lead magnet points only to offers that exist in the production repository's store overlay or routes. The Inner Alignment Audit is a **paid** store product (live store page and the live Toolkit page both show $97 on 2026-12-07); `/audit` redirects to it and keeps UTM tags; the eBook is at `/created-to-serve`; the Toolkit is a store product. **No price is stated anywhere**; the repository and Notion disagree on some prices (Approval Register A-09).\n",
       "| LM | Title | Funnel stage | Audience | Next steps offered (links used) |", "|---|---|---|---|---|"]
 for code, d in LMS.items():
     nxt = "; ".join(f"{n} (`{u}`)" for n, u in d["next"])
@@ -160,15 +160,16 @@ A = [
  ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018–19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording.", "Truth J Blue + legal", "Hold LM-04 until confirmed, whatever its score; it has the largest governance deduction."),
  ("A-05", "LM-10", "Agentic AI Mastery: instructor bio ('Brock Hamilton') and ROI copy are unverified in Notion, and the AAMA relationship is unverified. LM-10 names the workshop only.", "LOGOS", "Keep bio and ROI out until verified."),
  ("A-06", "LM-11", "'Growth by Choice' entity ambiguity (Growth by Choice Inc. vs IBM). No ownership claim is made.", "Truth J Blue + legal", "Confirm ownership before any trademark-style use."),
- ("A-07", "LM-05", "Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed.", "Truth J Blue", "Decide whether to revise the eBook separately."),
+ ("A-07", "LM-05", "Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed.", "Truth J Blue", "Decide whether to revise the eBook separately. The live eBook page says '100 pages', which settles the 97/100/168 conflict in favour of 100 unless you say otherwise."),
  ("A-08", "All", "First Step spec (the funnel step after the download) is a proposal built inactive, not an existing workflow.", "PATHWAY + Truth J Blue", "Approve the spec before any HighLevel build."),
- ("A-09", "All", "Pricing conflicts between sources. No price appears in any asset.", "Truth J Blue", "Approve prices separately if wanted."),
+ ("A-09", "All", "Pricing: sources conflicted earlier; the live site on 2026-12-07 shows Audit $97 and Toolkit $247 consistently. No price appears in any asset.", "Truth J Blue", "Approve prices separately if wanted."),
  ("A-10", "LM-07", "Mindset Labs prices and approvals are unrecorded in the Release Register. LM-07 points to the store generally.", "Truth J Blue", "Record approvals before naming specific labs."),
  ("A-11", "LM-10", "AI regulation statements (NIST AI RMF, EU AI Act Article 4) are hedged because status changes; recommend legal read before release.", "Legal", "Review or soften further."),
  ("A-12", "LM-06, LM-12", "Health-adjacent safety wording (crisis resources, 988 for US readers) needs LOGOS and, if possible, a qualified reviewer.", "LOGOS", "Review wording."),
  ("A-13", "All", "Copyright line and privacy microcopy on the copyright page need legal / LOGOS review.", "LOGOS + legal", "Review."),
- ("A-14", "All", "Reply-to inbox and physical mailing address placeholders in email copy (CAN-SPAM). Not filled.", "Truth J Blue", "Supply real values before any send."),
- ("A-15", "All", "Live links could not be tested from the sandbox. Links were matched to the production repository only.", "CIPHER", "Click-test every link on the live site before release."),
+ ("A-14", "All", "Reply-to inbox and mailing address. Candidate values from the live site footer were filled into the email copy: support@truthjblue.com and Truth J Blue LLC, 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114. Not yet confirmed by you.", "Truth J Blue", "Confirm these are the values to use (and that HAVEN monitors the inbox)."),
+ ("A-19", "All", "The Inner Alignment Audit is a paid product, not free. LM-01 said 'free' and was corrected; every lead magnet now points to the Audit as a next step without calling it free. Decide whether a paid product should be the main next-step CTA or whether the free eBook should lead.", "Truth J Blue + AXIOM", "Decide CTA order per lead magnet."),
+ ("A-15", "All", "Live links: 9 of 10 distinct URLs were fetched read-only on 2026-12-07 and respond (see Link-Test-Report.md). The HighLevel booking link (LM-12) could not be fetched from here.", "CIPHER", "Click-test the booking link and re-run the rest from a browser before release."),
  ("A-16", "All", "Academic citations are not machine-verified against publisher records.", "LOGOS", "Confirm the two flagged page ranges and spot-check the rest before print release."),
  ("A-17", "All", "Deep Dive is superseded (not an active offer per the Dec 3, 2026 record). No asset references it.", "Truth J Blue", "None unless that changes."),
  ("A-18", "All", "No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores.", "LOGOS + human reviewer", "Independent QA confirms or lowers scores."),
@@ -191,7 +192,7 @@ md = [f"# Master QA Report\n\n{DRAFT}\n",
       "- Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).",
       "- Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.",
       f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.",
-      "- Live links, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
+      "- The LM-12 booking link, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
       "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|"]
 for code, d in LMS.items():
     r = qa["lms"][code]
@@ -206,7 +207,7 @@ md += ["", "## Rubric (100 points)",
        "| Wrong entity ownership | No ownership claims; A-06 open |",
        "| Restricted disclosure | No private Notion content reproduced; internal audit notes kept in internal folders |",
        "| Unsupported health or income claims | Scans clean; safety notes present |",
-       "| Broken links | **Not testable from the sandbox** (A-15) |",
+       "| Broken links | 9 of 10 distinct URLs fetched read-only on 2026-12-07 and respond; the HighLevel booking link could not be fetched from here (A-15, Link-Test-Report.md) |",
        "| Missing deliverables | Automated check passes for all 12 |",
        "| Brand-restriction violations | Term scans clean; no crosses or likenesses in any motif |",
        "", "## Defects found and fixed in page review",
@@ -265,7 +266,7 @@ What was found, how it was used, and what was deliberately **not** reused.
 
 | Existing item | Found in | How it was used | Not reused / flag |
 |---|---|---|---|
-| Inner Alignment Audit (free at /audit; four domains: Spiritual Perception, Emotional Regulation, Identity Integration, Life Structure) | Repository routes and store copy | Named as the next step in most lead magnets; LM-06 maps its indicators to the four domains by name only | Audit statements are not reproduced |
+| Inner Alignment Audit (paid, $97 on the live store; `/audit` redirects to its store page; four domains: Spiritual Perception, Emotional Regulation, Identity Integration, Life Structure) | Repository routes and store copy | Named as the next step in most lead magnets; LM-06 maps its indicators to the four domains by name only | Audit statements are not reproduced |
 | Founder eBook *You Were Created to Serve* (4 parts, 11 chapters) | Drive / Notion / repository route | LM-05 follows part and chapter titles only | Text not reproduced or edited; audit findings in LM-05 eBook-Audit.md (A-07) |
 | Purpose Activation Toolkit (store product) | Store overlay | Named as a next step in LM-04, LM-05, LM-11 | No price stated |
 | Growth S.P.U.R.T. program | Legacy material | Stage names (Discovery, Development, Formulation) in LM-04 | Hill-derived principles, KJV passages, 2018–19 income and graduation-bonus content not reused (A-04) |
@@ -418,5 +419,29 @@ for ag, (role, tasks, dont) in ORDERS.items():
     body += [f"{i}. {t}" for i, t in enumerate(tasks, 1)]
     body += ["", "## Do not", dont, "", "## Done when", "Each task is recorded against the lead magnets it covers in the Go-Live Runbook checklist, and NEXUS has the evidence."]
     w(MASTER / "Handoff-Work-Orders" / f"{ag}.md", "\n".join(body))
+
+# ---------------------------------------------------------------- live link test report
+LT = [
+ ("https://www.truthjblue.com/audit", "307 → https://store.truthjblue.com/product/inner-alignment-audit (200). UTM query string is preserved through the redirect (tested with the LM-01 delivery-email URL).", "OK. Note: the target is the PAID Audit (A-19)."),
+ ("https://www.truthjblue.com/created-to-serve", "200. Free eBook page with a HighLevel form (YWCTS — Free eBook Request); states '100 pages · PDF + EPUB'.", "OK"),
+ ("https://www.truthjblue.com/created-to-serve/toolkit", "200. Toolkit offer page; shows the Toolkit price and calls the Audit 'paid'.", "OK"),
+ ("https://store.truthjblue.com/product/purpose-activation-toolkit", "200", "OK"),
+ ("https://store.truthjblue.com/product/inner-work-integration-course", "200", "OK"),
+ ("https://store.truthjblue.com/product/the-end-of-outsourced-authority-self-study", "200", "OK"),
+ ("https://store.truthjblue.com/product/consciousness-in-the-age-of-ai", "200", "OK"),
+ ("https://store.truthjblue.com/product/eloquence-all-nine-self-study-workshops", "200 (page title: From Evidence to Eloquence: Complete Series)", "OK. Page title differs from the slug; the guide names 'the Eloquence workshops' only."),
+ ("https://store.truthjblue.com", "Not fetched separately; it is the host of every product page above, all of which returned 200.", "Presumed OK"),
+ ("https://site.truthjblue.com/widget/booking/I04z14pF1pX97tGFqMWH", "Not fetched: a HighLevel host, outside the Vercel project the test used. Other HighLevel widget URLs on the same host are embedded on live pages.", "NOT VERIFIED. Click-test in a browser."),
+]
+md = [f"# Link Test Report\n\n{DRAFT}\n",
+      "Date: 2026-12-07. Method: read-only page fetches through the Vercel connector for the Vercel-hosted domains (www and store). The sandbox itself cannot reach truthjblue.com. Every URL below appears in a manuscript, marketing, nurture or social file. A browser click-test is still needed for the booking link and as a final pass.\n",
+      "| URL | Result | Verdict |", "|---|---|---|"]
+md += [f"| `{u}` | {r} | {v} |" for u, r, v in LT]
+md += ["", "## Findings",
+       "1. The Inner Alignment Audit is paid ($97 on the live store page). LM-01 called it 'free'; that was corrected (A-19).",
+       "2. The live eBook page says '100 pages'. Use it to settle the page-count question in the eBook audit (A-07).",
+       "3. A live free-eBook funnel already exists (HighLevel form 'YWCTS — Free eBook Request', with UTM source 'ywcts-ebook' and a Toolkit next step). PATHWAY and CIPHER should copy that pattern for the new lead magnets.",
+       "4. The live footer shows the company mailing address and support@truthjblue.com, now used in the email copy pending your confirmation (A-14)."]
+w(MASTER / "Link-Test-Report.md", "\n".join(md))
 
 print("master docs written:", len(rows), "registered files")

@@ -47,7 +47,7 @@ Look for your download link in your inbox within minutes. When it arrives, plan 
 ## 4. Delivery email
 **Subject:** Your Personal Growth SPURT Assessment
 **Preview text:** Ten minutes. Three stages. One clear next step.
-**From:** Truth J Blue · **Reply-to:** *(HAVEN to confirm monitored inbox)*
+**From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
 Here is your assessment: [DOWNLOAD LINK].
 
@@ -59,7 +59,7 @@ The Truth J Blue team
 
 
 —
-Truth J Blue LLC · {{physical_address}}
+Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 {{unsubscribe_link}}
 
 ## 5. Tracking links (UTM)
