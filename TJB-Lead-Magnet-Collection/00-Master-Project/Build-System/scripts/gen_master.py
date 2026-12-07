@@ -246,7 +246,7 @@ H = [("AXIOM", "Strategy owner (outside the 12-seat roster)", "Approves funnel p
      ("MUSE", "Copy and scripts", "Edits opt-in, thank-you, email and social copy; finalises the 30–60 second scripts."),
      ("ARCH", "Video", "Produces the 30–60 second videos from the scripts in each Social-Media-Set."),
      ("PATHWAY", "Funnels and workflows", "Builds the opt-in forms and HighLevel workflows **inactive** from each Implementation-Spec; activates only after approval."),
-     ("CIPHER", "Website and funnel systems", "Hosts landing and thank-you pages, tests every link (A-15), implements UTM tags."),
+     ("CIPHER", "Website and funnel systems", "Supports the GHL build: stores the PDFs in the GHL media library, tests every link (A-15), implements UTM tags. Touches the website only if the founder chooses site pages over GHL funnel pages."),
      ("PRISM", "Measurement", "Implements Measurement-Summary events and reports."),
      ("HAVEN", "Community and sensitive inbound", "Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons.")]
 md = [f"# Handoff Index\n\n{DRAFT}\n",
@@ -340,20 +340,20 @@ WAVES = [("Wave 1 — lowest risk", ["LM-01", "LM-02", "LM-03", "LM-05"]),
 GATES = [
  ("G0", "Founder approval of each lead magnet (A-01) and decisions A-03 (WEB vs BSB) and A-13 (copyright/privacy wording).", "Truth J Blue + LOGOS"),
  ("G1", "Real values for the reply-to inbox and physical mailing address replace the placeholders in every email (A-14). No email may be sent with a placeholder.", "Truth J Blue"),
- ("G2", "Every link in every asset is click-tested on the live site (A-15), and the PDFs are hosted at stable URLs.", "CIPHER"),
+ ("G2", "Every link in every asset is click-tested on the live site (A-15), and the PDFs are stored in the GHL media library (or another approved host) at stable URLs.", "CIPHER"),
  ("G3", "Internal test: each form, delivery email and nurture step is run end to end with internal addresses only.", "PATHWAY + NEXUS"),
  ("G4", "Measurement events from the Measurement Summary are firing and visible to PRISM.", "PRISM"),
  ("G5", "Wave sign-off by the founder. Only then does anything go public or reach a customer.", "Truth J Blue")]
 ORDERS = {
  "CIPHER": ("Website and funnel systems",
-  ["Host the 12 Digital and 12 Print PDFs and covers at stable URLs on the approved host (NOT the app's `/public` folder unless FORGE and the founder say so). Record each URL in `Asset-Registry.csv`.",
-   "Build one opt-in page and one thank-you page per lead magnet from `06-Marketing-Copy/Marketing-Package.md` (3 headline options are given; pick with MUSE).",
+  ["Store the 12 Digital and 12 Print PDFs and covers in the GHL media library and record each URL in `Asset-Registry.csv`. Do NOT add them to the website repository or its `/public` folder unless FORGE and the founder say so.",
+   "Default is GHL: with PATHWAY, build one opt-in funnel page and one thank-you funnel page per lead magnet in GHL from `06-Marketing-Copy/Marketing-Package.md` (3 headline options are given; pick with MUSE). Only if the founder prefers site pages, copy the existing free-eBook pattern (a site page that embeds a GHL form) and treat that as a website change needing its own review. Test every thank-you page on a phone: a recent site fix was needed for a tall GHL embed gap.",
    "Add the UTM tags from `Measurement-Summary.md` to every link out of the assets and emails.",
    "Click-test every link listed in each `QA-Automated-Report.md` and fix or report any that fail (gate G2).",
    "Confirm the `audit_leads.utm_source` field captures the new tags."],
   "Do not change prices, checkout, or existing production pages."),
  "PATHWAY": ("Funnels and workflows",
-  ["From each `08-Quality-Assurance/Implementation-Spec.md`, build the form, tags, delivery email and 7-step nurture workflow in HighLevel **switched off**.",
+  ["From each `08-Quality-Assurance/Implementation-Spec.md`, build the opt-in and thank-you funnel pages, the form, tags, delivery email and 7-step nurture workflow in HighLevel (GHL), all **switched off**. The main call to action is the free eBook (A-19); reuse the existing free-eBook form pattern where it fits.",
    "Paste the delivery and nurture copy from `06-Marketing-Copy/Nurture-Sequence.md` exactly; insert the approved reply-to and mailing address (gate G1).",
    "Run the internal test (gate G3) with internal addresses only; export the results to NEXUS.",
    "Turn a workflow on only when NEXUS confirms gates G0-G5 for that wave."],
@@ -396,11 +396,11 @@ ORDERS = {
   "No pricing or offer changes as part of this rollout."),
 }
 md = [f"# Go-Live Runbook\n\n{DRAFT}\n",
-      "This is the sequence and the gates for taking the twelve lead magnets live. **Nothing here has been executed.** In the build session no HighLevel connector, no hosting for the PDFs and no landing or opt-in pages existed, and the only connected social accounts were two YouTube channels with no videos to post. Publishing, sending or activating from that state would have produced dead links, so the work is written as orders for the agents who own each step.\n",
+      "This is the sequence and the gates for taking the twelve lead magnets live. **Nothing here has been executed.** In the build session no HighLevel connector, no place for the PDFs to be stored and no GHL funnel pages or opt-in forms for these lead magnets existed, and the only connected social accounts were two YouTube channels with no videos to post. Publishing, sending or activating from that state would have produced dead links, so the work is written as orders for the agents who own each step.\n",
       "## Gates (all must pass before a wave goes public)", "", "| Gate | Requirement | Owner |", "|---|---|---|"]
 md += [f"| {g} | {r} | {o} |" for g, r, o in GATES]
 md += ["", "## Sequence", "1. NEXUS opens the Approval Register items; owners close G0 and G1.",
-       "2. CIPHER hosts the PDFs and builds opt-in and thank-you pages; PATHWAY builds forms and workflows switched off.",
+       "2. PATHWAY builds the opt-in and thank-you funnel pages, forms and workflows in GHL, all switched off; CIPHER stores the PDFs in the GHL media library and supports tracking. No website change is needed unless the founder chooses site pages.",
        "3. Internal test (G3) and link test (G2); PRISM confirms measurement (G4).",
        "4. Founder signs off a wave (G5); PATHWAY switches that wave's workflows on; MUSE and ARCH release the social set for that wave.",
        "5. PRISM reports after two weeks; AXIOM decides whether to start the next wave.",

@@ -13,7 +13,7 @@ Roles are as recorded in the Notion roster at the time of the build; confirm the
 | MUSE | Copy and scripts | Edits opt-in, thank-you, email and social copy; finalises the 30–60 second scripts. |
 | ARCH | Video | Produces the 30–60 second videos from the scripts in each Social-Media-Set. |
 | PATHWAY | Funnels and workflows | Builds the opt-in forms and HighLevel workflows **inactive** from each Implementation-Spec; activates only after approval. |
-| CIPHER | Website and funnel systems | Hosts landing and thank-you pages, tests every link (A-15), implements UTM tags. |
+| CIPHER | Website and funnel systems | Supports the GHL build: stores the PDFs in the GHL media library, tests every link (A-15), implements UTM tags. Touches the website only if the founder chooses site pages over GHL funnel pages. |
 | PRISM | Measurement | Implements Measurement-Summary events and reports. |
 | HAVEN | Community and sensitive inbound | Handles replies, especially to LM-06 and LM-12 emails where readers may disclose hard seasons. |
 
