@@ -3,7 +3,7 @@
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
 ## Honest summary
-- 12 lead magnets built; 181 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.
+- 12 lead magnets built; 185 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.
 - Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).
 - Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.
 - Target is ≥ 90 / 100. 12 of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.

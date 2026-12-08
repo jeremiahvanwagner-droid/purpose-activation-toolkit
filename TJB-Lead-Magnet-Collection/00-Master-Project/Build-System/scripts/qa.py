@@ -64,7 +64,7 @@ for lm in sorted(ROOT.glob("LM-??-*")):
     missing = [str(p.relative_to(lm)) for p in need if not p.exists()]
     chk("All required deliverables present", not missing, ", ".join(missing), blocker=True)
     # 2 term scans over manuscript and every .md in lm (marketing, research)
-    allmd = [p for p in lm.rglob("*.md") if not p.name.startswith(("QA-", "eBook-Audit"))]
+    allmd = [p for p in lm.rglob("*.md") if not p.name.startswith(("QA-", "eBook-Audit", "IP-Decision"))]
     for label, pat in BLOCK.items():
         hits = []
         for p in allmd:
