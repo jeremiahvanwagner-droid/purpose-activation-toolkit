@@ -1,5 +1,7 @@
 # LM-04 · IP and attribution decision memo
 
+> **DECISION RECORDED 2026-12-08: Option C applied.** LM-04 is now the *Personal Growth Stage Assessment*, with no program name, acronym or Hill reference. The folder is `LM-04-Growth-Stages`. Option B is kept in `IP-Options/Option-B-Manuscript.md` in case counsel later clears the program name. Two checks remain before release: the founder confirms the three stages and 24 statements are Truth J Blue's own wording, and LOGOS reads the rewritten text. The memo below is the record of the options considered.
+
 > **DRAFT v1.0 — pending Truth J Blue approval. Internal decision document. Not for publication.**
 
 **Decision needed (Approval Register A-04):** how LM-04 should relate to the older *Growth S.P.U.R.T.* program, and to Napoleon Hill's *Think and Grow Rich*, before it is released. LM-04 is on HOLD until you choose. This memo is not legal advice; counsel should confirm the legal points below.

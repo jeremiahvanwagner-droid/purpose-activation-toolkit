@@ -16,7 +16,7 @@ Use `utm_source=<tag>` on every link from the asset to the site. The main CTA is
 | LM-01 | `lm01_purpose_checklist` |
 | LM-02 | `lm02_inner_work_guide` |
 | LM-03 | `lm03_seven_questions` |
-| LM-04 | `lm04_growth_spurt` |
+| LM-04 | `lm04_growth_stages` |
 | LM-05 | `lm05_ebook_companion` |
 | LM-06 | `lm06_five_indicators` |
 | LM-07 | `lm07_mindset_reset` |

@@ -1,11 +1,11 @@
-# LM-04 · Research Brief — Personal Growth SPURT Assessment
+# LM-04 · Research Brief — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
 **Prepared by:** AXIOM (Claude) · **Date:** December 2026 · **Status:** v1.0 draft
 
 ## 1. Purpose of this brief
-Establish what is known, what is claimed and what must not be claimed for **Personal Growth SPURT Assessment**, before copy or design is approved.
+Establish what is known, what is claimed and what must not be claimed for **Personal Growth Stage Assessment**, before copy or design is approved.
 
 ## 2. Audience and need
 - **Audience:** People who want to grow but are unsure whether to clarify direction, build skills or make a plan; young and emerging adults; mentors and group facilitators.
@@ -15,7 +15,7 @@ Establish what is known, what is claimed and what must not be claimed for **Pers
 ## 3. Promise (what the asset is allowed to say)
 In about ten minutes, see which of three growth stages (Discovery, Development, Formulation) is strongest and which needs attention next, with a 14-day focus for each.
 
-**Differentiator:** Stage-based rather than topic-based, so the output is a sequence, not a pile of advice. Rooted in the original Growth S.P.U.R.T. program's three stages.
+**Differentiator:** Stage-based rather than topic-based, so the output is a sequence, not a pile of advice. Built on three plain-language stages: Discovery, Development and Formulation.
 
 ## 4. Key findings that shaped the design
 - Goal clarity and specificity are associated with better performance when paired with commitment and feedback (Locke & Latham, 2002).
@@ -29,14 +29,13 @@ In about ten minutes, see which of three growth stages (Discovery, Development, 
 | Bandura (1977), Psychological Review 84(2), 191–215 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Lally et al. (2010), Eur J Soc Psychol 40(6), 998–1009 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | Proverbs 21:5; Psalm 139:23-24; Ecclesiastes 4:9-10; Habakkuk 2:2 (WEB) | Programmatic WEB; refs verified |
-| Internal: Growth SPURT abstract/timeline (2018–19), Purpose Unleashed Instructor Guide (2025) | Read from Drive; internal program documents |
+| Internal: Truth J Blue's own three-stage structure and 24 statements, written for this guide. Earlier program documents were read for IP screening only; none of their text is used. | Read from Drive; internal |
 
 **How to read the statuses.** Scripture text is pulled programmatically from the public-domain World English Bible dataset (`@midvash/bible-data`) and the reference is checked by the build; it is not retyped. Academic citations were selected by the author from the established literature and are given with the details the author is confident of. **On 2026-12-07 each external source was checked by web search against PubMed, DOI, publisher or library records** (abstract level; full texts were not read). Items whose page ranges or details could not be confirmed say so in the table and still need a check by LOGOS or a librarian before print release. Regulatory facts (NIST, EU AI Act) were checked by web search where noted. Internal sources were read directly from Truth J Blue's Drive, SharePoint, Notion and code repository.
 
 ## 6. Gaps, risks and open questions
-- IP/attribution: the Growth SPURT lesson list matches the seventeen success principles popularised by Napoleon Hill (Think and Grow Rich), and the 'Lesson and Scripture breakdown' document uses KJV text and Hill-derived principle definitions. LM-04 uses NONE of that text; the statements are original. Legal/IP review is required before any public reuse of the lesson materials.
-- The 2018–19 program documents describe graduation bonuses, income streams, debit cards, and an MLM-like distribution plan. None of this is reproduced; it would conflict with the no-income-claims rule.
-- SPURT's expansion ('Success Principle Understanding Reformative Training') appears in the program documents. Confirm it is still the official expansion before the guide is published.
+- IP/attribution (Option C applied 2026-12-08, A-04): the guide no longer uses the earlier program's name or acronym and does not mention Napoleon Hill. Earlier program lesson materials (which use Hill-derived principle definitions and King James text) were reviewed for screening only; no text, definitions or scripture breakdown from them is used. Founder to confirm that the three stages and the 24 statements are Truth J Blue's own wording, not drawn from legacy lesson exercises.
+- Earlier program documents describe graduation bonuses, income streams and a distribution plan. None of it is reproduced; it would conflict with the no-income-claims rule.
 - The 24-statement assessment is not psychometrically validated; the guide says so.
 
 ## 7. Claims rules for this asset

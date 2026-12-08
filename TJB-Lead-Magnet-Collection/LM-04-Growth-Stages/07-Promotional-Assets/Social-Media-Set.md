@@ -1,12 +1,12 @@
-# LM-04 · Social Media Set — Personal Growth SPURT Assessment
+# LM-04 · Social Media Set — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-**Do not post or schedule.** Link in all captions = the opt-in page (to be created by CIPHER); append `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm04_growth_spurt&utm_content=<platform>`.
+**Do not post or schedule.** Link in all captions = the opt-in page (to be created by CIPHER); append `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm04_growth_stages&utm_content=<platform>`.
 
 ## Captions (3)
 1. Growth happens in stages: Discovery, Development, Formulation. Which are you in? Our free 24-statement assessment shows you in about ten minutes. Link in bio. [DRAFT]
-2. A strong plan built on unclear direction tends to be abandoned. Know your stage before you plan. Free SPURT Assessment in bio. [DRAFT]
+2. A strong plan built on unclear direction tends to be abandoned. Know your stage before you plan. Free Stage Assessment in bio. [DRAFT]
 3. Retake it in 90 days and compare with who you were, not with anyone else. [DRAFT]
 
 ## Hooks (3)
@@ -39,7 +39,7 @@ Voice: calm, warm, we-voice. No stock imagery of Jesus or crosses. Narrator is a
 2. Profile card mockup with three totals
 3. Quote: 'Know your stage before you plan.'
 
-**Rendered draft card:** `LM-04-Personal-Growth-SPURT-Assessment-Promo-Card-4x5.png` (4:5, 1080 × 1350, marked "Draft promo concept · not for publication").
+**Rendered draft card:** `LM-04-Personal-Growth-Stage-Assessment-Promo-Card-4x5.png` (4:5, 1080 × 1350, marked "Draft promo concept · not for publication").
 
 ## Brand guardrails
 Palette only: Imperial Blue #081F3A, Solar Gold #C9A24D, Sacred White #F5F7FA, Stone Gray #8A8F98, Veil Black #0A0D14. Fonts: Libre Caslon Text (headlines), Inter (body). No crosses, no depiction of Jesus, no fabricated likeness. Alt text on every image.

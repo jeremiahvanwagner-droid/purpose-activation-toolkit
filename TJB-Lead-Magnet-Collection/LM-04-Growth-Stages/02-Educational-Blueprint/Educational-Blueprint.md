@@ -1,4 +1,4 @@
-# LM-04 · Educational Blueprint — Personal Growth SPURT Assessment
+# LM-04 · Educational Blueprint — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 

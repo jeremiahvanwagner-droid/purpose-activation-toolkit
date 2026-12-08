@@ -26,11 +26,9 @@ This is the sequence and the gates for taking the twelve lead magnets live. **No
 
 **Wave 1 — lowest risk:** LM-01 Purpose Discovery Checklist, LM-02 Inner-Work Reflection Guide, LM-03 Seven Questions Beyond the Surface, LM-05 You Were Created to Serve — Companion Worksheet
 
-**Wave 2:** LM-07 Mindset Reset Challenge, LM-08 Confident Communicator's Checklist, LM-09 Personal Authority Inventory, LM-11 Growth by Choice Starter Guide
+**Wave 2:** LM-07 Mindset Reset Challenge, LM-08 Confident Communicator's Checklist, LM-09 Personal Authority Inventory, LM-11 Growth by Choice Starter Guide, LM-04 Personal Growth Stage Assessment
 
 **Wave 3 — needs extra review (legal or health-adjacent wording):** LM-10 AI Readiness Assessment, LM-06 Five Indicators of Inner Misalignment, LM-12 Private Mentorship Readiness Guide
-
-**HOLD — IP / attribution decision first (A-04):** LM-04 Personal Growth SPURT Assessment
 
 ## Per lead magnet checklist
 
@@ -39,7 +37,7 @@ This is the sequence and the gates for taking the twelve lead magnets live. **No
 | LM-01 | Purpose Discovery Checklist | Wave 1 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | LM-02 | Inner-Work Reflection Guide | Wave 1 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | LM-03 | Seven Questions Beyond the Surface | Wave 1 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| LM-04 | Personal Growth SPURT Assessment | HOLD | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| LM-04 | Personal Growth Stage Assessment | Wave 2 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | LM-05 | You Were Created to Serve — Companion Worksheet | Wave 1 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | LM-06 | Five Indicators of Inner Misalignment | Wave 3 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | LM-07 | Mindset Reset Challenge | Wave 2 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |

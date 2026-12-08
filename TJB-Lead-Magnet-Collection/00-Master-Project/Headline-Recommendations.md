@@ -9,7 +9,7 @@ One recommended opt-in headline per lead magnet, chosen on 2026-12-07 from the t
 | LM-01 | **Thirty Honest Minutes to Where Your Gifts, Care and Calling Meet** (option 2) | Concrete and time-bound: thirty minutes matches the guide. The promise is noticing, not finding a purpose for you. | Stop Waiting for a Lightning Bolt. Start Noticing Your Purpose. (option 1) | - |
 | LM-02 | **A Five-Day Practice for Pausing Before You React** (option 2) | Plain and accurate: a five-day practice that builds in a pause before responding. | What Happened Is One Thing. What You Decided It Meant Is Another. (option 1) | Option 3 ('changes how you respond') promises an outcome. |
 | LM-03 | **Go One Layer Deeper Than Your Goals** (option 3) | Says the benefit in seven words and matches the title ('beyond the surface'). | The Question You Avoid Is Often the One That Holds the Door (option 1) | - |
-| LM-04 | **Which Stage of Growth Are You In? Find Out in Ten Minutes** (option 1) | Asks the exact question the assessment answers; 'ten minutes' matches the guide's own instruction. | Stop Working on the Wrong Thing First (option 2) | Option 3 names the program's stages; hold it until the IP question (A-04) is settled. |
+| LM-04 | **Which Stage of Growth Are You In? Find Out in Ten Minutes** (option 1) | Asks the exact question the assessment answers; 'ten minutes' matches the guide's own instruction. | Stop Working on the Wrong Thing First (option 2) | - |
 | LM-05 | **Turn Eleven Chapters into One Act of Service** (option 3) | Turns eleven chapters into one concrete act, which is what the gifts-to-service plan ends with. | Don't Just Read It. Live One Page of It This Week. (option 1) | Option 1 opens with 'Don't', which can read as scolding to someone who did not finish the book. |
 | LM-06 | **Something Feels Off. These Five Indicators Can Help You Name It.** (option 2) | Meets the reader where they are (something feels off) and hedges honestly with 'can help'. | Drift Is Quiet. Here Are Five Signs You Can Learn to Hear. (option 1) | - |
 | LM-07 | **Ten Minutes a Day to Catch, Test and Reframe a Thought** (option 3) | Names the method and the time (ten minutes, catch, test, reframe), which is what the seven days teach. | You Cannot Always Control the First Thought. You Can Choose the Second. (option 1) | - |
@@ -22,5 +22,5 @@ One recommended opt-in headline per lead magnet, chosen on 2026-12-07 from the t
 ## Notes
 - The social-hook column is a suggestion, not a requirement. Hooks and captions have their own drafts in each `Social-Media-Set.md`.
 - Two options make outcome promises (LM-02 option 3, LM-11 option 2) and should not be used even for testing.
-- LM-04's option 3 uses the program's stage names; keep it out until the IP decision (A-04).
+- LM-04's option 3 names only the three generic stages, which is acceptable now that the program name is gone (A-04, Option C).
 - A/B test only after a wave is live and PRISM's events are working, and compare on equal views; no benchmark is claimed here.
