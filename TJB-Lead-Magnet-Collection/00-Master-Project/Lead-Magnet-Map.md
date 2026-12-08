@@ -18,7 +18,7 @@ No price appears in any asset, and nothing urgent or scarce is claimed.
 |---|---|---|---|---|---|---|
 | LM-01 | Purpose Discovery Checklist | Checklist + Worksheet (12 pp digital) | People who sense there is more to their life but cannot name it | Inner Alignment Audit; Purpose Activation Toolkit | Wave 1 | Standard gates only |
 | LM-03 | Seven Questions Beyond the Surface | 7 Questions (10 pp digital) | Thoughtful adults who have done the goal-setting but sense something unspoken is driving their choices | Inner Alignment Audit | Wave 1 | Standard gates only |
-| LM-04 | Personal Growth SPURT Assessment | 24-Statement Assessment (10 pp digital) | People who want to grow but are unsure whether to clarify direction, build skills or make a plan | Inner Alignment Audit; Purpose Activation Toolkit | Hold | HOLD: IP / attribution decision (A-04) |
+| LM-04 | Personal Growth Stage Assessment | 24-Statement Assessment (10 pp digital) | People who want to grow but are unsure whether to clarify direction, build skills or make a plan | Inner Alignment Audit; Purpose Activation Toolkit | Wave 2 | Two checks: founder confirms stages and 24 statements are original; LOGOS read (A-04) |
 | LM-05 | You Were Created to Serve — Companion Worksheet | eBook Companion (11 pp digital) | Readers who downloaded the eBook and did not finish it (the companion) | Inner Alignment Audit; Purpose Activation Toolkit | Wave 1 | Standard gates only |
 
 ### Understand your inner life
@@ -51,7 +51,7 @@ No price appears in any asset, and nothing urgent or scarce is claimed.
 | "I feel there is more but I cannot name it" | LM-01, or LM-06 if the feeling is that something is off |
 | "I keep replaying conversations" / "I react too fast" | LM-02 |
 | "I have done the goal-setting and it is still not working" | LM-03 |
-| "Where should I focus: direction, skills or a plan?" | LM-04 (on hold) |
+| "Where should I focus: direction, skills or a plan?" | LM-04 |
 | "I downloaded the eBook but never finished" | LM-05 |
 | "My thoughts are harsh on me" | LM-07 (not therapy; the guide says so) |
 | "I have to speak or lead and it scares me" | LM-08 |
@@ -75,8 +75,7 @@ No price appears in any asset, and nothing urgent or scarce is claimed.
 ## Order of release
 
 - **Wave 1 — lowest risk:** LM-01, LM-02, LM-03, LM-05
-- **Wave 2:** LM-07, LM-08, LM-09, LM-11
+- **Wave 2:** LM-07, LM-08, LM-09, LM-11, LM-04
 - **Wave 3 — needs extra review (legal or health-adjacent wording):** LM-10, LM-06, LM-12
-- **HOLD — IP / attribution decision first (A-04):** LM-04
 
 Nothing goes public until gates G0 to G5 in `Go-Live-Runbook.md` pass for its wave and the founder signs it off.

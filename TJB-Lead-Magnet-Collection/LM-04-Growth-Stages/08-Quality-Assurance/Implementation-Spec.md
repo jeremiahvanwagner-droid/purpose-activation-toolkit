@@ -1,4 +1,4 @@
-# LM-04 · Implementation Spec — Personal Growth SPURT Assessment
+# LM-04 · Implementation Spec — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
@@ -7,16 +7,16 @@
 ## 1. Deliverables to host
 | File | Use |
 |---|---|
-| `LM-04-Personal-Growth-SPURT-Assessment-Digital.pdf` | Primary download (phone/tablet/desktop) |
-| `LM-04-Personal-Growth-SPURT-Assessment-Print.pdf` | Printable edition (offer as second link) |
-| `LM-04-Personal-Growth-SPURT-Assessment-Cover.png` | Landing page and email header |
-| `LM-04-Personal-Growth-SPURT-Assessment-Editable.docx` | Internal editing only |
+| `LM-04-Personal-Growth-Stage-Assessment-Digital.pdf` | Primary download (phone/tablet/desktop) |
+| `LM-04-Personal-Growth-Stage-Assessment-Print.pdf` | Printable edition (offer as second link) |
+| `LM-04-Personal-Growth-Stage-Assessment-Cover.png` | Landing page and email header |
+| `LM-04-Personal-Growth-Stage-Assessment-Editable.docx` | Internal editing only |
 
 Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the app's `/public` folder without a separate engineering review.
 
 ## 2. HighLevel build (create inactive)
 1. **Form** "LM-04 opt-in": First name, Email, consent checkbox; hidden fields `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`.
-2. **Tags on submit:** `lm:lm04_growth_spurt`, `source:<utm_source>`; custom field `lm_segment = LM-04`.
+2. **Tags on submit:** `lm:lm04_growth_stages`, `source:<utm_source>`; custom field `lm_segment = LM-04`.
 3. **Workflow** "LM-04 nurture" (inactive until approved): trigger = form submitted → tag → send delivery email → wait 1d → Email 2 → wait 2d → Email 3 → wait 2d → Email 4 → wait 2d → Email 5 (the eBook email; skip if the contact already requested the eBook) → wait 3d → Email 6 → wait 4d → Email 7. **Exit** on unsubscribe, purchase tag or HAVEN flag.
 4. **Thank-you page** with the copy in `06-Marketing-Copy/Marketing-Package.md`.
 5. **Compliance:** consent captured and stored; unsubscribe link and physical address in every email; double-check the privacy policy covers email marketing.
@@ -30,7 +30,7 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 
 ### Buyer-level / subscriber-level (consented, contact-linked)
 - Opt-in → email opens/clicks → eBook request (main CTA) → optional Audit start/completion or purchase, linked by HighLevel contact ID.
-- Main CTA is the free eBook. Its live page embeds a HighLevel form (`YWCTS — Free eBook Request`). To attribute eBook requests to this magnet, link with `utm_source=lm04_growth_spurt` and ask CIPHER whether that form can capture UTM values in hidden fields (not verified). The repo's `app/api/audit-complete/route.ts` already stores `utm_source` for the optional Audit link, so Audit starts can be attributed **without code changes** (verify with CIPHER/PRISM).
+- Main CTA is the free eBook. Its live page embeds a HighLevel form (`YWCTS — Free eBook Request`). To attribute eBook requests to this magnet, link with `utm_source=lm04_growth_stages` and ask CIPHER whether that form can capture UTM values in hidden fields (not verified). The repo's `app/api/audit-complete/route.ts` already stores `utm_source` for the optional Audit link, so Audit starts can be attributed **without code changes** (verify with CIPHER/PRISM).
 - Keep personal data minimal; no sensitive reflection content is ever collected (the PDFs are completed offline).
 - Retain according to the privacy policy; provide deletion on request.
 
@@ -41,7 +41,7 @@ Host PDFs on a stable, non-expiring URL (CIPHER). Do **not** place files in the 
 Opt-in rate; delivery-email open and download-click rates; click-to-eBook rate and eBook requests from this source (main CTA); optional click-to-Audit rate and Audit completions from this source; unsubscribe and spam-complaint rates; reply rate. **No benchmark numbers are asserted in this package.**
 
 ## 4. UTM scheme
-`utm_source=<platform or lm04_growth_spurt>` · `utm_medium=<social|email|organic|ads>` · `utm_campaign=lm04_growth_spurt` · `utm_content=<placement>`
+`utm_source=<platform or lm04_growth_stages>` · `utm_medium=<social|email|organic|ads>` · `utm_campaign=lm04_growth_stages` · `utm_content=<placement>`
 
 ## 5. QA before launch
 Links resolve (CIPHER, from a normal network); PDF opens and bookmarks work; all forms deliver the right file; sequence tested with an internal address; unsubscribe works; mobile preview checked; LOGOS sign-off recorded in the Approval Register.

@@ -148,7 +148,7 @@ for code, d in LMS.items():
     md.append(f"| {code} | {d['title']} | {d['stage']} | {d['audience']} | {nxt} |")
 md += ["", "## Alignment notes",
        "- **LM-05** is a companion to the existing founder eBook and follows its four parts and eleven chapters by title only. No eBook text is reproduced and the eBook was not edited.",
-       "- **LM-04** uses the Growth S.P.U.R.T. name and the three stages (Discovery, Development, Formulation) as the only carry-over. The 24 statements are original wording. Napoleon Hill attribution and IP status need founder confirmation (A-04).",
+       "- **LM-04** is now the *Personal Growth Stage Assessment* (Option C, decided 2026-12-08): no program name, acronym or Hill reference. It keeps three generic stage names (Discovery, Development, Formulation) and 24 statements in Truth J Blue's own wording; the founder confirms that (A-04).",
        "- **LM-10** mentions the store's *Consciousness in the Age of AI* and the *Agentic AI Mastery* pilot workshop by title only. It does not repeat the instructor bio or ROI copy, which are unverified in Notion (A-05).",
        "- **LM-11** uses \"Growth by Choice\" as a method name and makes no ownership claim (A-06).",
        "- **LM-12** sends readers to the existing Beyond the Veil Mentorship interview booking link only; no fees, terms or outcomes are stated.",
@@ -156,11 +156,12 @@ md += ["", "## Alignment notes",
 w(MASTER / "Product-Alignment-Matrix.md", "\n".join(md))
 
 # ---------------------------------------------------------------- approval register
+DECIDED_ON = {"A-19": "DECIDED 2026-12-07", "A-04": "DECIDED 2026-12-08 (2 checks open)"}
 A = [
  ("A-01", "All", "Release approval for each lead magnet (manuscript, PDFs, editable source, covers).", "Truth J Blue (founder)", "Nothing is released until approved."),
  ("A-02", "All", "'Purpose Activation Blueprint' is not a verified product (the store lists a Divine Alignment Blueprint; PF-B01 production status unclear). Do not name it until confirmed.", "Truth J Blue + FORGE", "Keep out of all copy."),
  ("A-03", "All", "Scripture translation: copy uses WEB (public domain) because the BSB could not be retrieved. Voice Guide default is BSB.", "Truth J Blue + LOGOS", "Approve WEB, or supply BSB text and rebuild (tokens make this a cache swap)."),
- ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. 2018-19 income and graduation-bonus content in the legacy material must not be reused. Confirm the SPURT expansion wording. OPTIONS PREPARED: see LM-04-Growth-SPURT/08-Quality-Assurance/IP-Decision-Memo.md (options 0, A, B, C; Option B and C manuscripts and exact changes in IP-Options/).", "Truth J Blue + legal", "Choose an option. Recommendation: Option C (neutral name, no program name, no Hill). LM-04 stays on hold until chosen."),
+ ("A-04", "LM-04", "Growth S.P.U.R.T. / Napoleon Hill IP and attribution. DECIDED by the founder on 2026-12-08: Option C applied. LM-04 is now the Personal Growth Stage Assessment with no program name, acronym or Hill reference (see LM-04-Growth-Stages/08-Quality-Assurance/IP-Decision-Memo.md). Still needed: (1) the founder confirms the three stages and the 24 statements are Truth J Blue's own wording, not drawn from legacy lesson exercises; (2) LOGOS reads the rewritten text. The 2018-19 income and bonus content stays excluded.", "Truth J Blue + LOGOS", "Confirm the two items, then LM-04 can go live in Wave 2."),
  ("A-05", "LM-10", "Agentic AI Mastery: instructor bio ('Brock Hamilton') and ROI copy are unverified in Notion, and the AAMA relationship is unverified. LM-10 names the workshop only.", "LOGOS", "Keep bio and ROI out until verified."),
  ("A-06", "LM-11", "'Growth by Choice' entity ambiguity (Growth by Choice Inc. vs IBM). No ownership claim is made.", "Truth J Blue + legal", "Confirm ownership before any trademark-style use."),
  ("A-07", "LM-05", "Founder eBook conflicts: 97 vs 100 vs ~168 pages; 'Forward' vs 'Foreword'; 'journey' six times; no Toolkit bridge. See LM-05/08-Quality-Assurance/eBook-Audit.md. The eBook was not changed.", "Truth J Blue", "Decide whether to revise the eBook separately. The live eBook page says '100 pages', which settles the 97/100/168 conflict in favour of 100 unless you say otherwise."),
@@ -178,10 +179,10 @@ A = [
  ("A-18", "All", "No independent human proofread or screen-reader pass has happened. Scores in this collection are builder self-scores.", "LOGOS + human reviewer", "Independent QA confirms or lowers scores."),
 ]
 md = [f"# Approval Register\n\n{DRAFT}\n",
-      "Every item below is **PENDING** except A-19, which the founder decided on 2026-12-07. Nothing in this collection has been approved for release, published, sent, scheduled or activated.\n",
+      "Every item below is **PENDING** except A-19 (decided 2026-12-07) and A-04 (decided 2026-12-08, with two confirmations still open). Nothing in this collection has been approved for release, published, sent, scheduled or activated.\n",
       "| ID | Applies to | Issue / decision | Owner | Recommended action | Status |", "|---|---|---|---|---|---|"]
 for a in A:
-    md.append(f"| {a[0]} | {a[1]} | {a[2]} | {a[3]} | {a[4]} | {'DECIDED 2026-12-07' if a[0] == 'A-19' else 'PENDING'} |")
+    md.append(f"| {a[0]} | {a[1]} | {a[2]} | {a[3]} | {a[4]} | {DECIDED_ON.get(a[0], 'PENDING')} |")
 md += ["", "## Per-asset release sign-off", "", "| LM | Title | Builder score | Founder | LOGOS | Legal (if flagged) |", "|---|---|---|---|---|---|"]
 for code, d in LMS.items():
     md.append(f"| {code} | {d['title']} | {scores[code]} | ☐ | ☐ | ☐ |")
@@ -194,7 +195,7 @@ md = [f"# Master QA Report\n\n{DRAFT}\n",
       f"- 12 lead magnets built; {len(rows)} registered files; {tot_pages} PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.",
       "- Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).",
       "- Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.",
-      f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.",
+      f"- Target is ≥ 90 / 100. {sum(1 for v in scores.values() if v >= 90)} of 12 meet it as builder self-scores. **LM-04's rename (A-04, Option C) is applied**; it still needs two checks before release: the founder confirms the stages and 24 statements are original, and LOGOS reads the rewritten text.",
       "- The LM-12 booking link, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).",
       "", "## Scores", "", "| LM | Title | Digital pp | Print pp | Words | Reading grade (FK) | Score | Blockers | Warnings |", "|---|---|---|---|---|---|---|---|---|"]
 for code, d in LMS.items():
@@ -206,7 +207,7 @@ md += ["", "## Rubric (100 points)",
        "| Blocker | Status |", "|---|---|",
        "| Fabricated sources | None found: every external source located in PubMed/DOI/publisher/library records on 2026-12-07; two page ranges flagged (A-16) |",
        "| Wrong Bible references | Scripture pulled programmatically from WEB data; every reference resolved by the build |",
-       "| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 held for review (A-04) |",
+       "| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 renamed to remove program-IP dependencies (A-04, Option C) |",
        "| Wrong entity ownership | No ownership claims; A-06 open |",
        "| Restricted disclosure | No private Notion content reproduced; internal audit notes kept in internal folders |",
        "| Unsupported health or income claims | Scans clean; safety notes present |",
@@ -272,7 +273,7 @@ What was found, how it was used, and what was deliberately **not** reused.
 | Inner Alignment Audit (paid, $97 on the live store; `/audit` redirects to its store page; four domains: Spiritual Perception, Emotional Regulation, Identity Integration, Life Structure) | Repository routes and store copy | Named as the next step in most lead magnets; LM-06 maps its indicators to the four domains by name only | Audit statements are not reproduced |
 | Founder eBook *You Were Created to Serve* (4 parts, 11 chapters) | Drive / Notion / repository route | LM-05 follows part and chapter titles only | Text not reproduced or edited; audit findings in LM-05 eBook-Audit.md (A-07) |
 | Purpose Activation Toolkit (store product) | Store overlay | Named as a next step in LM-04, LM-05, LM-11 | No price stated |
-| Growth S.P.U.R.T. program | Legacy material | Stage names (Discovery, Development, Formulation) in LM-04 | Hill-derived principles, KJV passages, 2018–19 income and graduation-bonus content not reused (A-04) |
+| Growth S.P.U.R.T. program | Legacy material | Nothing by name. Option C (2026-12-08) removed the program name, acronym and Hill reference; LM-04 keeps only three generic stage names | Program name, acronym, Hill-derived principles, KJV passages, 2018–19 income and graduation-bonus content not used (A-04) |
 | Beyond the Veil Mentorship booking link | Store overlay | LM-12 call to action | Fees, terms, outcomes omitted |
 | Mindset Labs, Eloquence workshops, *Consciousness in the Age of AI*, *The End of Outsourced Authority* | Store overlay | Named generally in LM-07, LM-08, LM-10, LM-09 | Specific prices and approvals unrecorded (A-10) |
 | Agentic AI Mastery | Store and Notion | Named by title in LM-10 | Instructor bio and ROI copy unverified (A-05) |
@@ -337,9 +338,8 @@ Everything is a **draft**. Nothing has been published, sent, scheduled or activa
 
 # ---------------------------------------------------------------- go-live runbook and per-agent work orders
 WAVES = [("Wave 1 — lowest risk", ["LM-01", "LM-02", "LM-03", "LM-05"]),
-         ("Wave 2", ["LM-07", "LM-08", "LM-09", "LM-11"]),
-         ("Wave 3 — needs extra review (legal or health-adjacent wording)", ["LM-10", "LM-06", "LM-12"]),
-         ("HOLD — IP / attribution decision first (A-04)", ["LM-04"])]
+         ("Wave 2", ["LM-07", "LM-08", "LM-09", "LM-11", "LM-04"]),
+         ("Wave 3 — needs extra review (legal or health-adjacent wording)", ["LM-10", "LM-06", "LM-12"])]
 GATES = [
  ("G0", "Founder approval of each lead magnet (A-01) and decisions A-03 (WEB vs BSB) and A-13 (copyright/privacy wording).", "Truth J Blue + LOGOS"),
  ("G1", "Real values for the reply-to inbox and physical mailing address replace the placeholders in every email (A-14). No email may be sent with a placeholder.", "Truth J Blue"),
@@ -390,7 +390,7 @@ ORDERS = {
   "Do not give clinical or crisis advice beyond directing people to qualified help."),
  "NEXUS": ("Queue lead",
   ["Route every open item in `Approval-Register.md` to its owner and track it to closure; `GHL-Build-Pack/approval-tracker.csv` is the same list as a tracker (add decided_by, date and notes as items close).",
-   "Confirm each gate (G0-G5) before PATHWAY switches a wave on; keep LM-04 on hold until A-04 closes.",
+   "Confirm each gate (G0-G5) before PATHWAY switches a wave on; LM-04 (Wave 2) goes live only after its two checks (founder confirms the 24 statements are original; LOGOS reads the rewritten text, A-04).",
    "Collect test results and sign-offs in one place."],
   "NEXUS does not approve releases; the founder does."),
  "AXIOM": ("Strategy",
@@ -484,7 +484,7 @@ for code, d in LMS.items():
 csvw("lead-magnets.csv", list(lm_rows[0].keys()), lm_rows)
 csvw("emails.csv", list(em_rows[0].keys()), em_rows)
 csvw("social.csv", list(so_rows[0].keys()), so_rows)
-ap_rows = [dict(id=a[0], applies_to=a[1], issue=a[2], owner=a[3], recommended_action=a[4], status=("DECIDED 2026-12-07" if a[0] == "A-19" else "PENDING"), decided_by="", date="", notes="") for a in A]
+ap_rows = [dict(id=a[0], applies_to=a[1], issue=a[2], owner=a[3], recommended_action=a[4], status=DECIDED_ON.get(a[0], "PENDING"), decided_by="", date="", notes="") for a in A]
 csvw("approval-tracker.csv", list(ap_rows[0].keys()), ap_rows)
 w(PACK / "README.md", f"""# GHL Build Pack
 
@@ -499,7 +499,7 @@ Paste-ready data for PATHWAY and CIPHER, one row per item, so nothing has to be 
 | `social.csv` | {len(so_rows)} | Captions, hooks, 30-60 s scripts, carousel outlines and visual concepts. All drafts |
 | `approval-tracker.csv` | {len(ap_rows)} | The Approval Register as a tracker NEXUS can import: add decided_by, date and notes as items close |
 
-Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); the LM-04 row is on HOLD (A-04).
+Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); LM-04 needs two checks before it goes live (A-04).
 Source of truth is `Build-System/scripts/lm_data*.py`; regenerate with `python3 -I scripts/gen_master.py`.
 """)
 
@@ -527,7 +527,7 @@ CLUSTERS = [("Find direction", ["LM-01", "LM-03", "LM-04", "LM-05"]),
             ("Understand your inner life", ["LM-02", "LM-06", "LM-07"]),
             ("Decide and act", ["LM-09", "LM-11"]),
             ("Skills and readiness", ["LM-08", "LM-10", "LM-12"])]
-HOLD = {"LM-04": "HOLD: IP / attribution decision (A-04)", "LM-06": "Health-adjacent wording review (A-12)", "LM-12": "Health-adjacent wording review (A-12); main CTA is the eBook, interview link is the 'if you feel ready' step",
+HOLD = {"LM-04": "Two checks: founder confirms stages and 24 statements are original; LOGOS read (A-04)", "LM-06": "Health-adjacent wording review (A-12)", "LM-12": "Health-adjacent wording review (A-12); main CTA is the eBook, interview link is the 'if you feel ready' step",
         "LM-10": "Legal read on AI-regulation wording (A-11); eBook fit check (A-19)", "LM-08": "eBook fit check (A-19)"}
 def _opt(c):
     names = [n for n, u in LMS[c]["next"] if not n.startswith("Free eBook")]
@@ -550,7 +550,7 @@ md += ["## Which one to offer", "",
        "| \"I feel there is more but I cannot name it\" | LM-01, or LM-06 if the feeling is that something is off |",
        "| \"I keep replaying conversations\" / \"I react too fast\" | LM-02 |",
        "| \"I have done the goal-setting and it is still not working\" | LM-03 |",
-       "| \"Where should I focus: direction, skills or a plan?\" | LM-04 (on hold) |",
+       "| \"Where should I focus: direction, skills or a plan?\" | LM-04 |",
        "| \"I downloaded the eBook but never finished\" | LM-05 |",
        "| \"My thoughts are harsh on me\" | LM-07 (not therapy; the guide says so) |",
        "| \"I have to speak or lead and it scares me\" | LM-08 |",
@@ -606,7 +606,7 @@ tr.grp td{{background:#f0eadb;color:#7a5f1c;font:600 6.8pt IN;letter-spacing:.12
 <div class="box"><b>2 · Main next step</b>The free eBook, <i>You Were Created to Serve</i> (PDF and EPUB). Founder decision A-19.</div><div class="arrow">›</div>
 <div class="box"><b>3 · Optional</b>The paid Inner Alignment Audit, then the lead magnet's own store offer. LM-12 ends in a conversation about mentorship.</div></div>
 <table><tr><th>LM</th><th>Title and format</th><th>Best for</th><th>Optional next steps</th><th>Wave</th><th>Check</th></tr>{rows_html}</table>
-<div class="foot">Build: PATHWAY (GHL funnel pages, forms, workflows, all off) and CIPHER (files, links, tags) from <b>GHL-Build-Pack</b>. Check: LOGOS facts, voice, health and legal wording. Measure: PRISM. Replies: HAVEN. Gates G0 to G5 in the Go-Live Runbook must pass before any wave goes public. No prices appear in any asset. Wave 1 is lowest risk; Wave 3 needs extra review; LM-04 is on hold.</div>
+<div class="foot">Build: PATHWAY (GHL funnel pages, forms, workflows, all off) and CIPHER (files, links, tags) from <b>GHL-Build-Pack</b>. Check: LOGOS facts, voice, health and legal wording. Measure: PRISM. Replies: HAVEN. Gates G0 to G5 in the Go-Live Runbook must pass before any wave goes public. No prices appear in any asset. Wave 1 is lowest risk; Wave 3 needs extra review; LM-04 (Wave 2) needs two checks first.</div>
 </body></html>"""
 (MASTER / "Lead-Magnet-Map.html").write_text(page, encoding="utf-8")
 try:
@@ -624,7 +624,7 @@ for code, d in LMS.items():
 hl += ["", "## Notes",
        "- The social-hook column is a suggestion, not a requirement. Hooks and captions have their own drafts in each `Social-Media-Set.md`.",
        "- Two options make outcome promises (LM-02 option 3, LM-11 option 2) and should not be used even for testing.",
-       "- LM-04's option 3 uses the program's stage names; keep it out until the IP decision (A-04).",
+       "- LM-04's option 3 names only the three generic stages, which is acceptable now that the program name is gone (A-04, Option C).",
        "- A/B test only after a wave is live and PRISM's events are working, and compare on equal views; no benchmark is claimed here."]
 w(MASTER / "Headline-Recommendations.md", "\n".join(hl))
 

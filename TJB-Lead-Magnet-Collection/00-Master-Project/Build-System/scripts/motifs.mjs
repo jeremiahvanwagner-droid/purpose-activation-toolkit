@@ -25,7 +25,7 @@ export const MOTIFS = {
       .map(([x, y], i) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${i === 3 ? 26 : 20}" ${i === 3 ? `fill="${G}"` : `fill="none" stroke="${G}" stroke-width="3"`} opacity="${i === 3 ? 1 : 0.85}"/>`)
       .join("") + `<path d="M100 470 A200 200 0 0 1 500 470" fill="none" stroke="${L}" stroke-width="2"/>`,
 
-  spurt: () =>
+  stages: () =>
     [0, 1, 2, 3, 4, 5]
       .map((i) => {
         const h = 70 + i * 48, x = 110 + i * 66;

@@ -11,5 +11,5 @@ Paste-ready data for PATHWAY and CIPHER, one row per item, so nothing has to be 
 | `social.csv` | 132 | Captions, hooks, 30-60 s scripts, carousel outlines and visual concepts. All drafts |
 | `approval-tracker.csv` | 19 | The Approval Register as a tracker NEXUS can import: add decided_by, date and notes as items close |
 
-Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); the LM-04 row is on HOLD (A-04).
+Rules that still apply: no prices; 'adventure', not 'journey'; main call to action is the free eBook (A-19); the reply-to inbox and mailing address are candidates awaiting founder confirmation (A-14); LM-04 needs two checks before it goes live (A-04).
 Source of truth is `Build-System/scripts/lm_data*.py`; regenerate with `python3 -I scripts/gen_master.py`.

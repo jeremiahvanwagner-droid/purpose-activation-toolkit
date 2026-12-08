@@ -1,16 +1,16 @@
-# LM-04 · Marketing Package — Personal Growth SPURT Assessment
+# LM-04 · Marketing Package — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
 ## 1. Positioning brief
-For people who want to grow but are not sure what to work on first, the Personal Growth SPURT Assessment is a ten-minute self-assessment that shows whether Discovery, Development or Formulation should come next, and gives a 14-day focus for each.
+For people who want to grow but are not sure what to work on first, the Personal Growth Stage Assessment is a ten-minute self-assessment that shows whether Discovery, Development or Formulation should come next, and gives a 14-day focus for each.
 
 | Element | Statement |
 |---|---|
 | **Audience** | People who want to grow but are unsure whether to clarify direction, build skills or make a plan; young and emerging adults; mentors and group facilitators. |
 | **Problem** | People work on the wrong stage: planning before they know what matters, or exploring forever without starting. |
 | **Promise** | In about ten minutes, see which of three growth stages (Discovery, Development, Formulation) is strongest and which needs attention next, with a 14-day focus for each. |
-| **Differentiator** | Stage-based rather than topic-based, so the output is a sequence, not a pile of advice. Rooted in the original Growth S.P.U.R.T. program's three stages. |
+| **Differentiator** | Stage-based rather than topic-based, so the output is a sequence, not a pile of advice. Built on three plain-language stages: Discovery, Development and Formulation. |
 | **Voice** | We-voice, calm, invitational, faith-forward but non-dogmatic; *empowerment and encouragement*; *adventure* not *journey* |
 | **Proof we may use** | Only Truth J Blue's own facts and cited research. **No testimonials, user counts or results.** |
 | **Next steps we point to** | Free eBook: You Were Created to Serve, Inner Alignment Audit, Purpose Activation Toolkit |
@@ -18,7 +18,7 @@ For people who want to grow but are not sure what to work on first, the Personal
 ## 2. Opt-in page copy
 
 **Recommended headline (option 1):** Which Stage of Growth Are You In? Find Out in Ten Minutes
-*Why:* Asks the exact question the assessment answers; 'ten minutes' matches the guide's own instruction. **Avoid:** Option 3 names the program's stages; hold it until the IP question (A-04) is settled.
+*Why:* Asks the exact question the assessment answers; 'ten minutes' matches the guide's own instruction.
 
 **All headline options (A/B test candidates; option 2 suits a social hook)**
 1. Which Stage of Growth Are You In? Find Out in Ten Minutes
@@ -38,17 +38,17 @@ For people who want to grow but are not sure what to work on first, the Personal
 **Button:** Send me the assessment
 **Microcopy under button:** "No spam. Unsubscribe any time. We never sell your information."  *(LOGOS to confirm this privacy statement matches the actual privacy policy before use.)*
 
-**Cover image:** `05-PDF-Deliverables/LM-04-Personal-Growth-SPURT-Assessment-Cover.png`  ·  **Alt text:** "Cover of Personal Growth SPURT Assessment: LM-04, Truth J Blue."
+**Cover image:** `05-PDF-Deliverables/LM-04-Personal-Growth-Stage-Assessment-Cover.png`  ·  **Alt text:** "Cover of Personal Growth Stage Assessment: LM-04, Truth J Blue."
 
 ## 3. Thank-you page copy
-**Headline:** Your Personal Growth SPURT Assessment is on its way.
+**Headline:** Your Personal Growth Stage Assessment is on its way.
 
 Look for your download link in your inbox within minutes. When it arrives, plan about ten minutes, answer quickly and honestly, and remember: a low score is just where to begin.
 
 **Secondary link:** Read more from Truth J Blue at truthjblue.com.
 
 ## 4. Delivery email
-**Subject:** Your Personal Growth SPURT Assessment
+**Subject:** Your Personal Growth Stage Assessment
 **Preview text:** Ten minutes. Three stages. One clear next step.
 **From:** Truth J Blue · **Reply-to:** support@truthjblue.com *(live site contact address; HAVEN to confirm it is monitored)*
 
@@ -68,9 +68,9 @@ Truth J Blue LLC · 8301 State Line Rd Ste 220 #3245, Kansas City, MO 64114
 ## 5. Tracking links (UTM)
 | Placement | Link pattern |
 |---|---|
-| Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm04_growth_spurt&utm_content=bio-link` |
-| Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm04_growth_spurt&utm_content=signature` |
-| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm04_growth_spurt&utm_medium=email&utm_campaign=lm04_growth_spurt&utm_content=delivery-cta` |
+| Opt-in page (organic social) | `?utm_source=truthjblue&utm_medium=social&utm_campaign=lm04_growth_stages&utm_content=bio-link` |
+| Opt-in page (email signature) | `?utm_source=truthjblue&utm_medium=email&utm_campaign=lm04_growth_stages&utm_content=signature` |
+| Delivery email → next step | `https://www.truthjblue.com/created-to-serve?utm_source=lm04_growth_stages&utm_medium=email&utm_campaign=lm04_growth_stages&utm_content=delivery-cta` |
 
 See `08-Quality-Assurance/Implementation-Spec.md` for the full measurement plan.
 

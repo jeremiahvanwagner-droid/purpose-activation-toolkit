@@ -9,7 +9,7 @@ Twelve educational lead magnets (LM-01 to LM-12), each with research, blueprint,
 | LM-01 | [Purpose Discovery Checklist](LM-01-Purpose-Discovery/) | 12 / 10 | 94 |
 | LM-02 | [Inner-Work Reflection Guide](LM-02-Inner-Work-Reflection/) | 12 / 10 | 94 |
 | LM-03 | [Seven Questions Beyond the Surface](LM-03-Seven-Questions/) | 10 / 8 | 94 |
-| LM-04 | [Personal Growth SPURT Assessment](LM-04-Growth-SPURT/) | 10 / 8 | 91 |
+| LM-04 | [Personal Growth Stage Assessment](LM-04-Growth-Stages/) | 10 / 8 | 93 |
 | LM-05 | [You Were Created to Serve — Companion Worksheet](LM-05-Created-to-Serve/) | 11 / 10 | 93 |
 | LM-06 | [Five Indicators of Inner Misalignment](LM-06-Inner-Misalignment/) | 11 / 8 | 92 |
 | LM-07 | [Mindset Reset Challenge](LM-07-Mindset-Reset/) | 10 / 8 | 92 |

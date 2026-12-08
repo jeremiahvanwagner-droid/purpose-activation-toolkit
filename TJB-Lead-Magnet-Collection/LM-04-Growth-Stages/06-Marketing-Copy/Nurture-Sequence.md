@@ -1,4 +1,4 @@
-# LM-04 · 7-Email Nurture Sequence — Personal Growth SPURT Assessment
+# LM-04 · 7-Email Nurture Sequence — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
@@ -29,7 +29,7 @@
 
 ### Email 1 · Day 0
 **Goal:** Deliver and set the first small action
-**Subject:** Your Personal Growth SPURT Assessment
+**Subject:** Your Personal Growth Stage Assessment
 **Preview text:** Ten minutes. Three stages. One clear next step.
 
 Here is your assessment: [DOWNLOAD LINK].
@@ -110,7 +110,7 @@ Direction needs a next step you can actually take. The free eBook, You Were Crea
 
 It is a free, Christ-centered eBook by Jeremiah Van Wagner, available as a PDF and EPUB.
 
-**Button/link:** [Get the free eBook](https://www.truthjblue.com/created-to-serve?utm_source=lm04_growth_spurt&utm_medium=email&utm_campaign=lm04_growth_spurt&utm_content=e5)
+**Button/link:** [Get the free eBook](https://www.truthjblue.com/created-to-serve?utm_source=lm04_growth_stages&utm_medium=email&utm_campaign=lm04_growth_stages&utm_content=e5)
 
 
 —
@@ -144,7 +144,7 @@ If you are ready for guided practice, the Purpose Activation Toolkit offers four
 
 Optional: if you would like a structured, paid self-assessment of four domains of your inner life, the Inner Alignment Audit is available in the Truth J Blue store: https://www.truthjblue.com/audit
 
-**Button/link:** [See the Purpose Activation Toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit?utm_source=lm04_growth_spurt&utm_medium=email&utm_campaign=lm04_growth_spurt&utm_content=e7)
+**Button/link:** [See the Purpose Activation Toolkit](https://store.truthjblue.com/product/purpose-activation-toolkit?utm_source=lm04_growth_stages&utm_medium=email&utm_campaign=lm04_growth_stages&utm_content=e7)
 
 
 —

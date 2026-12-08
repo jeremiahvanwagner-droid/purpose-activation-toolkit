@@ -5,7 +5,7 @@ title: Personal Growth Stage Assessment
 subtitle: A 24-statement self-assessment across three stages: Discovery, Development and Formulation.
 kicker: Self-Assessment
 format_label: 24-Statement Assessment
-motif: spurt
+motif: stages
 hook: Growth comes in spurts. Know which stage you are in before you decide what to do next.
 version: 1.0
 date: December 2026

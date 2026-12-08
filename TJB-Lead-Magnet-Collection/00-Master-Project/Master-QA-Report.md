@@ -3,10 +3,10 @@
 > **DRAFT v1.0 — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
 ## Honest summary
-- 12 lead magnets built; 185 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.
+- 12 lead magnets built; 184 registered files; 227 PDF pages across 24 PDFs, **every page of both editions viewed** on contact sheets (52 dpi). A last round of small CSS fixes was made after that review; its pagination was re-verified by page counts and a near-empty-page scan for all 24 PDFs, and LM-04, LM-06 and LM-09 were re-viewed. LM-10 and LM-12 were then re-viewed in full, both editions, in a later pass.
 - Automated checks (`scripts/qa.py`) found **no release blockers** in the final run. Warnings are context checks (e.g. the word 'treat' in a not-a-treatment disclaimer).
 - Scores below are **builder self-scores** against the rubric and are expected to be confirmed or lowered by an independent reviewer.
-- Target is ≥ 90 / 100. 12 of 12 meet it as builder self-scores. **LM-04 carries a release hold regardless of its score** because of the open IP/attribution question (A-04); a score cannot clear that.
+- Target is ≥ 90 / 100. 12 of 12 meet it as builder self-scores. **LM-04's rename (A-04, Option C) is applied**; it still needs two checks before release: the founder confirms the stages and 24 statements are original, and LOGOS reads the rewritten text.
 - The LM-12 booking link, a human check of the citations (web-checked, two page ranges unconfirmed), BSB vs WEB, and a human proofread remain open (A-15, A-16, A-03, A-18).
 
 ## Scores
@@ -16,7 +16,7 @@
 | LM-01 | Purpose Discovery Checklist | 12 | 10 | 1791 | 5.8 | 94 | 0 | 0 |
 | LM-02 | Inner-Work Reflection Guide | 12 | 10 | 1500 | 7.3 | 94 | 0 | 0 |
 | LM-03 | Seven Questions Beyond the Surface | 10 | 8 | 1133 | 5.0 | 94 | 0 | 0 |
-| LM-04 | Personal Growth SPURT Assessment | 10 | 8 | 1324 | 6.1 | 91 | 0 | 1 |
+| LM-04 | Personal Growth Stage Assessment | 10 | 8 | 1265 | 5.6 | 93 | 0 | 1 |
 | LM-05 | You Were Created to Serve — Companion Worksheet | 11 | 10 | 1052 | 7.5 | 93 | 0 | 0 |
 | LM-06 | Five Indicators of Inner Misalignment | 11 | 8 | 1466 | 7.6 | 92 | 0 | 1 |
 | LM-07 | Mindset Reset Challenge | 10 | 8 | 1126 | 7.2 | 92 | 0 | 1 |
@@ -34,7 +34,7 @@ Accuracy and sourcing 20 · Instructional design 15 · Voice and brand complianc
 |---|---|
 | Fabricated sources | None found: every external source located in PubMed/DOI/publisher/library records on 2026-12-07; two page ranges flagged (A-16) |
 | Wrong Bible references | Scripture pulled programmatically from WEB data; every reference resolved by the build |
-| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 held for review (A-04) |
+| Misrepresented curriculum | LM-04 and LM-05 use titles/stages only; LM-04 renamed to remove program-IP dependencies (A-04, Option C) |
 | Wrong entity ownership | No ownership claims; A-06 open |
 | Restricted disclosure | No private Notion content reproduced; internal audit notes kept in internal folders |
 | Unsupported health or income claims | Scans clean; safety notes present |

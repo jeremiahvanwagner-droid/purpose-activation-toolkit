@@ -24,7 +24,7 @@ Every source cited in a manuscript, with its verification status. **On 2026-12-0
 | LM-04 | Bandura (1977), Psychological Review 84(2), 191–215 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | LM-04 | Lally et al. (2010), Eur J Soc Psychol 40(6), 998–1009 | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | LM-04 | Proverbs 21:5; Psalm 139:23-24; Ecclesiastes 4:9-10; Habakkuk 2:2 (WEB) | Programmatic WEB; refs verified |
-| LM-04 | Internal: Growth SPURT abstract/timeline (2018–19), Purpose Unleashed Instructor Guide (2025) | Read from Drive; internal program documents |
+| LM-04 | Internal: Truth J Blue's own three-stage structure and 24 statements, written for this guide. Earlier program documents were read for IP screening only; none of their text is used. | Read from Drive; internal |
 | LM-05 | Gollwitzer (1999), American Psychologist 54(7) | Checked 2026-12-07 by web search against PubMed/DOI/publisher or library records: authors, title, journal, volume/issue and pages match. Abstract-level only; full text not read. |
 | LM-05 | Internal: 'You Were Created to Serve' manuscript, Drive file 1mAsaiQSmtF8cLla1HJR-m9medvOK3T3u; live landing page copy in repo | Read in full for structure; no text reproduced |
 | LM-05 | Ephesians 2:10; Romans 12:6-8; 1 Peter 4:10; Romans 15:1-2; Philippians 2:4 (WEB) | Programmatic WEB; refs verified |
@@ -83,10 +83,9 @@ Every source cited in a manuscript, with its verification status. **On 2026-12-0
 - Laddering originated in consumer research; the guide notes this and uses it as a reflection aid only.
 - Seven is a design choice (memorable, completable in a week), not a research-derived number.
 
-### LM-04 Personal Growth SPURT Assessment
-- IP/attribution: the Growth SPURT lesson list matches the seventeen success principles popularised by Napoleon Hill (Think and Grow Rich), and the 'Lesson and Scripture breakdown' document uses KJV text and Hill-derived principle definitions. LM-04 uses NONE of that text; the statements are original. Legal/IP review is required before any public reuse of the lesson materials.
-- The 2018–19 program documents describe graduation bonuses, income streams, debit cards, and an MLM-like distribution plan. None of this is reproduced; it would conflict with the no-income-claims rule.
-- SPURT's expansion ('Success Principle Understanding Reformative Training') appears in the program documents. Confirm it is still the official expansion before the guide is published.
+### LM-04 Personal Growth Stage Assessment
+- IP/attribution (Option C applied 2026-12-08, A-04): the guide no longer uses the earlier program's name or acronym and does not mention Napoleon Hill. Earlier program lesson materials (which use Hill-derived principle definitions and King James text) were reviewed for screening only; no text, definitions or scripture breakdown from them is used. Founder to confirm that the three stages and the 24 statements are Truth J Blue's own wording, not drawn from legacy lesson exercises.
+- Earlier program documents describe graduation bonuses, income streams and a distribution plan. None of it is reproduced; it would conflict with the no-income-claims rule.
 - The 24-statement assessment is not psychometrically validated; the guide says so.
 
 ### LM-05 You Were Created to Serve — Companion Worksheet

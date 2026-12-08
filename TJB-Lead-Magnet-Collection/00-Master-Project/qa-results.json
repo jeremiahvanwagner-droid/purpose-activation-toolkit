@@ -452,7 +452,7 @@
         {
           "name": "Digital: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2023 words"
+          "detail": "1965 words"
         },
         {
           "name": "Print: tagged PDF, title metadata, fonts embedded (8 pages)",
@@ -462,7 +462,7 @@
         {
           "name": "Print: text is extractable (accessibility)",
           "pass": true,
-          "detail": "2000 words"
+          "detail": "1942 words"
         },
         {
           "name": "Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox)",
@@ -475,9 +475,9 @@
           "detail": "psychometrically"
         },
         {
-          "name": "Readability: Flesch-Kincaid grade 6.1 (target 9 or lower for a general audience)",
+          "name": "Readability: Flesch-Kincaid grade 5.6 (target 9 or lower for a general audience)",
           "pass": true,
-          "detail": "665 words of running prose, 11.7 words per sentence"
+          "detail": "627 words of running prose, 11.4 words per sentence"
         }
       ],
       "blockers": [],
@@ -489,8 +489,8 @@
       "spelling_unknown": [
         "psychometrically"
       ],
-      "fk_grade": 6.1,
-      "words": 1324
+      "fk_grade": 5.6,
+      "words": 1265
     },
     "LM-05": {
       "code": "LM-05",

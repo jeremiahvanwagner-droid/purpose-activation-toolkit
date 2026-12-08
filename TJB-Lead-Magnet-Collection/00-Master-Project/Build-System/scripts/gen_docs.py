@@ -352,7 +352,7 @@ COMMON = [("Accuracy and sourcing", 1, "Citations were checked by web search at 
           ("Technical delivery", 1, "Live links could not be requested from the sandbox (proxy-blocked); links were matched against the production repo only."),
           ("Completeness", 1, "No independent human proofread has been performed yet.")]
 SPECIFIC = {
- "LM-04": [("Governance and claims safety", 3, "IP/attribution review pending: Growth SPURT lesson materials resemble Napoleon Hill's principles. No such text is used, but reuse of the program name and lineage needs founder/legal confirmation.")],
+ "LM-04": [("Governance and claims safety", 1, "Option C applied (A-04): no program name or Hill reference remains. Still needed: the founder confirms the three stages and 24 statements are Truth J Blue's own wording, and LOGOS reads the rewritten text.")],
  "LM-05": [("Accuracy and sourcing", 1, "Chapter prompts derive from chapter titles; founder should read them against the chapters. eBook audit findings (page-count conflict, 'journey' x6, Foreword typo) are unresolved by design: the eBook must not be rewritten without approval.")],
  "LM-06": [("Governance and claims safety", 2, "Health-adjacent content (Indicator 5 and safety box) needs LOGOS review for claims safety.")],
  "LM-07": [("Governance and claims safety", 1, "Mindset Labs prices and approvals are unrecorded; the guide deliberately points to the store generally.")],

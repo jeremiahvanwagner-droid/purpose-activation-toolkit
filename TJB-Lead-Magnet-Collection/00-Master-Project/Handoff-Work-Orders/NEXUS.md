@@ -6,7 +6,7 @@ Read first: `Go-Live-Runbook.md` (gates), `Approval-Register.md`, `Handoff-Index
 
 ## Tasks
 1. Route every open item in `Approval-Register.md` to its owner and track it to closure; `GHL-Build-Pack/approval-tracker.csv` is the same list as a tracker (add decided_by, date and notes as items close).
-2. Confirm each gate (G0-G5) before PATHWAY switches a wave on; keep LM-04 on hold until A-04 closes.
+2. Confirm each gate (G0-G5) before PATHWAY switches a wave on; LM-04 (Wave 2) goes live only after its two checks (founder confirms the 24 statements are original; LOGOS reads the rewritten text, A-04).
 3. Collect test results and sign-offs in one place.
 
 ## Do not

@@ -1,8 +1,8 @@
-# LM-04 · Quality Assurance Report — Personal Growth SPURT Assessment
+# LM-04 · Quality Assurance Report — Personal Growth Stage Assessment
 
 > **DRAFT — pending Truth J Blue approval. Not for publication, sending or scheduling.**
 
-**Builder self-score: 91 / 100 — AT OR ABOVE 90 target.** This is the author's preliminary rubric score and **must be confirmed by an independent reviewer** (LOGOS for facts and voice; a human proofreader).
+**Builder self-score: 93 / 100 — AT OR ABOVE 90 target.** This is the author's preliminary rubric score and **must be confirmed by an independent reviewer** (LOGOS for facts and voice; a human proofreader).
 
 ## Rubric
 | Category | Score |
@@ -13,7 +13,7 @@
 | Visual design and accessibility | 14 / 15 |
 | Marketing readiness | 10 / 10 |
 | Technical delivery | 9 / 10 |
-| Governance and claims safety | 7 / 10 |
+| Governance and claims safety | 9 / 10 |
 | Completeness | 4 / 5 |
 
 ### Deductions and why
@@ -21,7 +21,7 @@
 - **Voice and brand compliance (−2):** Scripture is quoted in WEB (public domain); the Voice Guide default is BSB, which could not be retrieved from the sandbox. Founder decision needed.
 - **Technical delivery (−1):** Live links could not be requested from the sandbox (proxy-blocked); links were matched against the production repo only.
 - **Completeness (−1):** No independent human proofread has been performed yet.
-- **Governance and claims safety (−3):** IP/attribution review pending: Growth SPURT lesson materials resemble Napoleon Hill's principles. No such text is used, but reuse of the program name and lineage needs founder/legal confirmation.
+- **Governance and claims safety (−1):** Option C applied (A-04): no program name or Hill reference remains. Still needed: the founder confirms the three stages and 24 statements are Truth J Blue's own wording, and LOGOS reads the rewritten text.
 - **Visual design and accessibility (−1):** Contact-sheet review at 52 dpi only; not yet checked on a phone or with a screen reader
 
 ## Automatic release blockers
@@ -60,12 +60,12 @@ Blocker list tracked: fabricated sources · wrong Bible references · misreprese
 | Term scan: 'free' price statements need approval (check context) | PASS |  |
 | Scripture: 4 passages resolved from verified WEB cache and present in PDF | PASS |  |
 | Digital: tagged PDF, title metadata, fonts embedded (10 pages) | PASS | tagged=True title=True unembedded=0 |
-| Digital: text is extractable (accessibility) | PASS | 2023 words |
+| Digital: text is extractable (accessibility) | PASS | 1965 words |
 | Print: tagged PDF, title metadata, fonts embedded (8 pages) | PASS | tagged=True title=True unembedded=0 |
-| Print: text is extractable (accessibility) | PASS | 2000 words |
+| Print: text is extractable (accessibility) | PASS | 1942 words |
 | Links: 6 distinct URLs (manuscript, marketing, nurture) all trace to the production repo (live reachability not testable from sandbox) | PASS |  |
 | Spelling: no unknown lowercase words | PASS | psychometrically |
-| Readability: Flesch-Kincaid grade 6.1 (target 9 or lower for a general audience) | PASS | 665 words of running prose, 11.7 words per sentence |
+| Readability: Flesch-Kincaid grade 5.6 (target 9 or lower for a general audience) | PASS | 627 words of running prose, 11.4 words per sentence |
 
 ## Visual inspection
 Every page of the Digital and Print PDFs was rendered at 52 dpi to contact sheets and reviewed by the builder (a person should still open each file on a phone and with a screen reader). Digital pages: 10. Print pages: 8.
