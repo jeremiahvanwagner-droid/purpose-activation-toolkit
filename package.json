@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.7",
-    "next": "15.5.25",
+    "next": "15.5.29",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "^0.0.1"
@@ -25,6 +25,8 @@
   },
   "overrides": {
     "postcss": "8.5.28",
-    "nanoid": "3.3.19"
+    "nanoid": "3.3.19",
+    "source-map-js": "1.2.2",
+    "sharp": "0.35.6"
   }
 }
