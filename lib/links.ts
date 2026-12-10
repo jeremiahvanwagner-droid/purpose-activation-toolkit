@@ -11,8 +11,11 @@
 export const COMMUNITY_URL = "https://www.skool.com/divine-path-walkers-8031";
 
 /** Beyond the Veil — the property the Inner Alignment Audit comes from.
- *  Deliberately NOT the community link; these are two different places. */
-export const BEYOND_THE_VEIL_URL = "https://beyondtheveil.support";
+ *  Deliberately NOT the community link; these are two different places.
+ *  On this site since 2026-12-10 (public/beyond-the-veil, vendored from the
+ *  Astro repo); the old Beyond the Veil domain expired and was not
+ *  renewed. Same site, so link it without target="_blank". */
+export const BEYOND_THE_VEIL_URL = "https://www.truthjblue.com/beyond-the-veil";
 
 /** The GHL payment link the $247 Toolkit is sold through. This id is also how
  *  a transaction is recognised as a Toolkit purchase (it arrives on the payment

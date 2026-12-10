@@ -35,6 +35,9 @@ const BRAND_PAGES = [
   // HTML in public/created-to-serve, served at this clean URL by the rewrite
   // in next.config.mjs; canonical on www and indexable.
   "/created-to-serve",
+  // The Beyond the Veil mentorship page, moved here from the expired
+  // the old Beyond the Veil domain on 2026-12-10. Vendored static HTML, same rewrite.
+  "/beyond-the-veil",
 ];
 
 const STORE_COLLECTIONS = [

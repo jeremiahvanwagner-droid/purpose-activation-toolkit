@@ -45,7 +45,7 @@ export default function StoreFooter({ base }: { base: string }) {
             <ul className="st-foot-links">
               <li><a href={SITE_URL}>truthjblue.com</a></li>
               <li><a href={`${SITE_URL}/toolkit`}>Sign in to the Toolkit</a></li>
-              <li><a href={BEYOND_THE_VEIL_URL} target="_blank" rel="noreferrer">Beyond the Veil</a></li>
+              <li><a href={BEYOND_THE_VEIL_URL}>Beyond the Veil</a></li>
               <li><a href={COMMUNITY_URL} target="_blank" rel="noreferrer">Divine Path Walkers community</a></li>
               <li><a href={`${SITE_URL}/legal#privacy`}>Privacy</a></li>
               <li><a href={`${SITE_URL}/legal#terms`}>Terms</a></li>

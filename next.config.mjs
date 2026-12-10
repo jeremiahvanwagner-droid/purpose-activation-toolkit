@@ -29,7 +29,8 @@ const nextConfig = {
   },
 
   /**
-   * The brand-site pages (/start, /books, /about, /connect, /legal) are
+   * The brand-site pages (/start, /books, /about, /connect, /legal,
+   * /beyond-the-veil) are
    * static HTML built by the Astro repo (truthjblue-website) and vendored
    * into public/. That repo has no Vercel project of its own, and this
    * project owns truthjblue.com — so this is how those pages get a URL.
@@ -42,7 +43,10 @@ const nextConfig = {
    * deliberately untouched.
    *
    * To update the brand pages: build tjb-website (npm run build), re-copy
-   * dist/{about,books,connect,legal,start,_astro} into public/, commit.
+   * dist/{about,books,connect,legal,start,beyond-the-veil,_astro} into
+   * public/, commit. Diff first: the vendored pages have been edited here
+   * since the Astro repo's last build (legal, start), so a blind re-copy
+   * rolls those edits back.
    */
   /**
    * The Divine Alignment Scorecard was a real offer roughly six months ago.
@@ -85,7 +89,7 @@ const nextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
-        ...['start', 'books', 'about', 'connect', 'legal'].map(
+        ...['start', 'books', 'about', 'connect', 'legal', 'beyond-the-veil'].map(
           (p) => ({ source: `/${p}`, destination: `/${p}/index.html` })
         ),
         // The public eBook funnel uses the native HighLevel form and checkout.

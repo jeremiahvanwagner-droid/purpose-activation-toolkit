@@ -329,7 +329,7 @@ export default function Landing() {
             <a href="/created-to-serve">Free eBook</a>
             <Link href="https://store.truthjblue.com/product/inner-alignment-audit">Inner Alignment Audit</Link>
             <a href="/toolkit">Enter the Toolkit</a>
-            <a href={BEYOND_THE_VEIL_URL} target="_blank" rel="noreferrer">Beyond the Veil</a>
+            <a href={BEYOND_THE_VEIL_URL}>Beyond the Veil</a>
           </div>
           <p className="mk-foot-fine">
             © Truth J Blue LLC · Divine Path Walkers.
