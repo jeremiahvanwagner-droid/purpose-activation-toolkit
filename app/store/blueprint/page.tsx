@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import AuditRunner from "@/components/AuditRunner";
 import Paywall, { type PaywallProduct } from "@/components/Paywall";
+import { scoreAudit } from "@/lib/content/innerAlignmentAudit";
 import { DAB_PRODUCT_ID, useEntitlement } from "@/lib/entitlements";
 import {
   BLUEPRINT_CHECKOUT_URL,
@@ -87,8 +89,11 @@ function Blueprint() {
   const all = useResponses();
   const [doc, setDoc] = useState<BlueprintDoc | null>(null);
   const [failed, setFailed] = useState(false);
+  const [enteringAnswers, setEnteringAnswers] = useState(false);
+  const answerProgress = scoreAudit(all);
 
   useEffect(() => {
+    if (enteringAnswers) return;
     const supa = getSupabase();
     if (!supa) return;
     let cancel = false;
@@ -117,7 +122,35 @@ function Blueprint() {
       cancel = true;
       clearTimeout(timer);
     };
-  }, [all]);
+  }, [all, enteringAnswers]);
+
+  if (enteringAnswers) {
+    return (
+      <div className="canvas-inner">
+        <header>
+          <div className="eyebrow">Truth J Blue · Your Blueprint</div>
+          <h1 className="page-title">Answer the Blueprint questions</h1>
+          <p className="lede">Answer all {answerProgress.total} statements to open your report. These questions are included with your Blueprint.</p>
+        </header>
+        <AuditRunner />
+        <section className="card">
+          <p aria-live="polite">{answerProgress.answered} of {answerProgress.total} answered</p>
+          <button
+            className="btn gold"
+            type="button"
+            disabled={!answerProgress.complete}
+            onClick={() => {
+              setDoc(null);
+              setFailed(false);
+              setEnteringAnswers(false);
+            }}
+          >
+            Open my Blueprint
+          </button>
+        </section>
+      </div>
+    );
+  }
 
   if (failed) {
     return (
@@ -145,16 +178,12 @@ function Blueprint() {
           <span className="tag">One step first</span>
           <h2>{doc.emptyTitle}</h2>
           <div className="body-copy">
-            <p>{doc.emptyBody}</p>
-            <p>{doc.emptyNext}</p>
+            <p>Complete the statements here to create your personalized report. Your Blueprint purchase includes these questions.</p>
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 6 }}>
-            <Link className="btn gold" href={PAID_AUDIT_PATH}>
-              Open your Audit
-            </Link>
-            <Link className="btn ghost" href="https://store.truthjblue.com/product/inner-alignment-audit">
-              Or get the Audit — $97
-            </Link>
+            <button className="btn gold" type="button" onClick={() => setEnteringAnswers(true)}>
+              Answer the Blueprint questions
+            </button>
           </div>
         </section>
       </div>

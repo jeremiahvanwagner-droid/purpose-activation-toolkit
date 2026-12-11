@@ -188,7 +188,7 @@ export const PRODUCTS: ProductMeta[] = [
       "<p>Your Audit shows the numbers; the Blueprint reveals the story behind them. Using your responses, the Alignment Agent generates a personalised written Blueprint that interprets your four domain scores, identifies root patterns and blockages, and outlines a practical 7-day plan to begin shifting into deeper alignment.</p><p>You’ll receive a beautifully structured document you can pray through, journal with, and return to whenever you feel yourself drifting off-course.</p>",
     steps: [
       "Secure checkout on HighLevel, our payments platform.",
-      "Open your Blueprint at truthjblue.com/store/blueprint and sign in with the same email — it is written from your Audit answers.",
+      "Open your Blueprint at truthjblue.com/store/blueprint with the email you used at checkout. If you still need to answer the questions, you can complete them in your Blueprint.",
       "Read it, save it as a PDF, and walk the seven days.",
     ],
   },
